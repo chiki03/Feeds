@@ -1,5 +1,135 @@
 [
   {
+    "date": "2026-11-29",
+    "added": "2026-11-29T05:44:32Z",
+    "title": "29 nov. : votations, budget de l'UE, Espagne",
+    "lede": "Les Suisses votent sur quatre objets, l'Espagne tient des législatives décisives, l'UE reste sans accord sur son budget et la France se mobilise contre les violences faites aux femmes.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Après l'échec du sommet de Bruxelles, un accord sur le budget de l'UE en décembre reste incertain, selon Euronews.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/11/28/budget-de-lue-le-sommet-chaotique-de-bruxelles-laisse-un-accord-de-decembre-incertain"
+          },
+          {
+            "text": "L'Espagne retient son souffle à la veille d'élections législatives à l'enjeu majeur pour le gouvernement de Pedro Sánchez.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261128-l-espagne-retient-son-souffle-%C3%A0-la-veille-de-l%C3%A9gislatives-%C3%A0-l-enjeu-majeur"
+          },
+          {
+            "text": "Guerre en Ukraine : Volodymyr Zelensky interdit la diffusion d'informations sur l'impact des frappes russes, tandis que Moscou affirme avoir intercepté plus de 1200 drones ukrainiens.",
+            "source": "France 24",
+            "link": "https://france24.com/fr/europe/20261128-en-direct-la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens"
+          },
+          {
+            "text": "En Albanie, des manifestants ont réclamé à Tirana la démission du Premier ministre Edi Rama ; des heurts ont eu lieu avec la police.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/11/28/albanie-manifestations-a-tirana-pour-la-demission-de-rama-heurts-avec-la-police"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Partout en France, des rassemblements ont eu lieu samedi contre les violences faites aux femmes.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes"
+          },
+          {
+            "text": "Dans l'affaire des fuites au ministère de l'Intérieur, l'ancien chef de cabinet de Marine Le Pen a fait l'objet d'une perquisition.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh"
+          },
+          {
+            "text": "À Biarritz, des affrontements ont éclaté aux abords d'un banquet du Canon français ; des policiers ont été blessés.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261128-affrontements-en-marge-d-un-banquet-du-canon-fran%C3%A7ais-%C3%A0-biarritz-un-policier-bless%C3%A9"
+          },
+          {
+            "text": "La France et sept autres pays appellent à des élections législatives et présidentielle en Palestine début 2027.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Les Suisses se prononcent ce dimanche sur quatre objets : le financement de la 13e rente AVS par une hausse de la TVA, l'imposition des couples mariés, les exportations de matériel de guerre et l'interdiction des feux d'artifice privés.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29430068.html"
+          },
+          {
+            "text": "Les groupes parlementaires auditionnent les deux candidats UDC, ouvrant la phase décisive de l'élection au Conseil fédéral du 9 décembre.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Réuni à Winterthour, Le Centre a dit non à de nouvelles centrales nucléaires en vue des votations du 28 février.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Selon SkiNow, 46 des 168 domaines skiables suisses étaient déjà ouverts, totalement ou partiellement, samedi.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "L'agence S&P a relevé à « stable » la perspective de la note souveraine de la Hongrie.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/11/28/sp-releve-a-stable-la-perspective-de-la-note-souveraine-de-la-hongrie"
+          },
+          {
+            "text": "OpenAI contre-attaque en justice contre Apple, qu'il accuse de vol de secrets commerciaux.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/11/28/openai-contre-attaque-apple-en-justice-laccuse-de-vol-de-secrets-commerciaux"
+          },
+          {
+            "text": "Sur ordre des autorités belges, Google a suspendu la construction d'un centre de données en Belgique.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261128-google-halts-construction-of-belgian-data-centre-on-authorities-order"
+          },
+          {
+            "text": "En Manche, l'effondrement mystérieux de la sole inquiète pêcheurs et restaurateurs.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261128-en-manche-le-myst%C3%A9rieux-effondrement-de-la-sole-inqui%C3%A8te-p%C3%AAcheurs-et-restaurateurs"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "une votation",
+        "en Suisse, un scrutin où le peuple se prononce directement sur un texte"
+      ],
+      [
+        "un objet (de votation)",
+        "chacun des textes soumis au vote le même jour"
+      ],
+      [
+        "une perquisition",
+        "une fouille d'un lieu ordonnée par la justice pour trouver des preuves"
+      ],
+      [
+        "les législatives",
+        "les élections qui désignent les députés du Parlement"
+      ],
+      [
+        "la note souveraine",
+        "l'évaluation, par une agence, de la capacité d'un État à rembourser sa dette"
+      ]
+    ]
+  },
+  {
     "date": "2026-11-28",
     "added": "2026-11-28T05:44:22Z",
     "title": "28 nov. : récession, mer Noire, crack à Genève",
@@ -2653,274 +2783,6 @@
       [
         "atteindre de nouveaux sommets",
         "pour un indice boursier, monter à un niveau jamais atteint"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "added": "2026-11-08T05:43:46Z",
-    "title": "8 nov. : Cracovie, Mélenchon, Thomas Aeschi",
-    "lede": "Une fusillade fait six morts à Cracovie, Jean-Luc Mélenchon lance sa campagne au Bourget pendant une nouvelle journée de manifestations, et l'UDC Thomas Aeschi se porte candidat au Conseil fédéral.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Pologne : un homme « fasciné par l'extrême droite », selon le gouvernement polonais, a tué six personnes dans une fusillade à Cracovie. Le tireur a été interpellé.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261107-fusillade-pologne-au-moins-cinq-morts-plusieurs-bless%C3%A9s-tireur-interpell%C3%A9"
-          },
-          {
-            "text": "Ukraine : des frappes russes nocturnes qualifiées de « massives » ont touché Kiev et sa région, notamment un pont et des infrastructures énergétiques, alors que Kiev se prépare à des pourparlers avec la Russie et les États-Unis.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261107-ukraine-un-pont-et-des-infrastructures-touch%C3%A9es-par-des-frappes-russes-%C3%A0-kiev-et-sa-r%C3%A9gion"
-          },
-          {
-            "text": "Fausses alertes à la bombe visant des compagnies aériennes : la France ouvre une enquête pour savoir s'il existe un « lien avec des puissances étrangères ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261107-fausses-alertes-%C3%A0-la-bombe-enqu%C3%AAte-ouverte-en-france-sur-un-lien-avec-des-puissances-%C3%A9trang%C3%A8res"
-          },
-          {
-            "text": "Pays-Bas : des militants occupent le chantier d'un centre de données de Microsoft à Amsterdam.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261107-des-militants-occupent-le-chantier-d-un-centre-de-donn%C3%A9es-microsoft-%C3%A0-amsterdam"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Nouvelle journée de mobilisation samedi : 250 000 manifestants selon l'intersyndicale de la jeunesse, 146 000 selon le ministère de l'Intérieur.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261107-en-direct-nouvelle-journ%C3%A9e-de-mobilisation-en-france-pour-faire-pression-sur-le-gouvernement"
-          },
-          {
-            "text": "Selon Euronews, la participation à ces manifestations est en « net recul » par rapport aux journées précédentes.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/07/france-nouvelle-journee-de-manifestations-ce-samedi"
-          },
-          {
-            "text": "Présidentielle 2027 : au Bourget, Jean-Luc Mélenchon fait une « nouvelle démonstration de force » ; les insoumis, écrit France 24, « s'y voient déjà ». Il promet notamment d'abaisser l'âge de départ à la retraite.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261107-france-presidentielle-2027-nouvelle-demonstration-de-force-de-jean-luc-melenchon-meeting-le-bourget-victoire"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Le chef du groupe UDC Thomas Aeschi veut succéder à Guy Parmelin au Conseil fédéral, a-t-il déclaré au SonntagsBlick. Il se dit prêt à reprendre le dossier de l'asile, aujourd'hui géré par Beat Jans.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Élections fédérales 2027 : le PS valaisan vise trois des huit sièges du canton au Conseil national, et le coprésident du PS Cédric Wermuth sera candidat en Argovie malgré son déménagement à Lucerne.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Genève : le Reflet d'Or du GIFF (Geneva International Film Festival) récompense « La Gradiva » de la Française Marine Atlan. Lundi, la présidente du CICR Mirjana Spoljaric ouvrira la Semaine des droits humains de l'Université de Genève.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Le Musée national de Prangins (VD) expose dès vendredi les lauréats du Swiss Press Photo et du World Press Photo 2025.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "Le FMI met en garde contre un nouvel assouplissement des règles budgétaires de la zone euro.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/06/le-fmi-met-en-garde-contre-un-nouvel-assouplissement-des-regles-budgetaires-de-la-zone-eur"
-          },
-          {
-            "text": "Après la chute des valeurs liées à l'intelligence artificielle, France 24 analyse les effets financiers et économiques multiples de cette « correction ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261106-la-correction-de-l-ia-un-mouvement-aux-effets-financiers-et-%C3%A9conomiques-multiples"
-          },
-          {
-            "text": "Allemagne : la production industrielle progresse, portée par le secteur automobile.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261106-auto-sector-propels-growth-in-german-factory-output"
-          },
-          {
-            "text": "Les entreprises suisses prévoient des hausses de salaires de 1 % pour 2027, sur fond d'incertitudes concernant l'inflation.",
-            "source": "Le Temps",
-            "link": "https://www.letemps.ch/economie/les-entreprises-suisses-prevoient-des-augmentations-salariales-de-1-pour-2027-tandis-que-des-incertitudes-planent-sur-l-inflation"
-          },
-          {
-            "text": "Comme les voitures, les motos chinoises partent à la conquête du marché européen.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261107-just-like-cars-chinese-motorcycles-out-to-conquer-europe"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "une fusillade",
-        "une série de coups de feu tirés sur des personnes"
-      ],
-      [
-        "un tireur interpellé",
-        "l'auteur des tirs arrêté par la police"
-      ],
-      [
-        "une démonstration de force",
-        "une manifestation destinée à montrer sa puissance ou son soutien"
-      ],
-      [
-        "briguer un siège",
-        "se porter candidat à une fonction"
-      ],
-      [
-        "l'intersyndicale",
-        "le regroupement de plusieurs syndicats qui agissent ensemble"
-      ],
-      [
-        "un assouplissement",
-        "le fait de rendre des règles moins strictes"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-07",
-    "added": "2026-11-07T05:49:42Z",
-    "title": "7 nov. : Ukraine, programme de LFI, Bourses en baisse",
-    "lede": "Le bilan d'une frappe russe dans le sud de l'Ukraine s'alourdit, LFI dévoile son programme pour 2027 et les marchés européens reculent après les élections de mi-mandat américaines.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Le bilan de la frappe russe de lundi sur un point de distribution d'aide dans le sud de l'Ukraine est monté à 50 morts.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261106-ukraine-le-bilan-de-la-frappe-russe-de-lundi-dans-le-sud-monte-%C3%A0-50-morts"
-          },
-          {
-            "text": "À Madrid, Volodymyr Zelensky lance un appel urgent à l'aide pour sauver le réseau électrique ukrainien.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/06/a-madrid-zelensky-lance-un-appel-urgent-a-laide-pour-sauver-le-reseau-electrique-ukrainien"
-          },
-          {
-            "text": "Une nouvelle vague de fausses alertes à la bombe agite l'Europe ; l'Irlande soupçonne une « campagne coordonnée ».",
-            "source": "France 24",
-            "link": "https://france24.com/fr/info-en-continu/20261106-une-nouvelle-vague-de-fausses-alertes-%C3%A0-la-bombe-agite-l-europe"
-          },
-          {
-            "text": "Après l'accident ferroviaire en Espagne, le Parquet européen enquête sur d'éventuelles fraudes.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/06/apres-la-collision-durda-en-espagne-le-parquet-europeen-enquete-sur-deventuelles-fraudes"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "La France insoumise présente son programme pour la présidentielle de 2027, fidèle à sa volonté de rupture.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261106-france-insoumise-jean-luc-melenchon-presente-programme-presidentielle-2027-fidele-volonte-rupture-lfi"
-          },
-          {
-            "text": "Jordan Bardella accuse LFI de « tentation totalitaire » parce qu'elle veut « fermer » la chaîne CNews.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261106-bardella-accuse-lfi-de-tentation-totalitaire-en-voulant-fermer-cnews"
-          },
-          {
-            "text": "Selon France 24, la campagne présidentielle d'Édouard Philippe et de Gabriel Attal, héritiers du macronisme, patine.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261106-france-edouard-philippe-gabriel-attal-la-campagne-presidentielle-2027-des-heritiers-du-macronisme-patine"
-          },
-          {
-            "text": "Des manifestants blessés, par l'intermédiaire de leurs avocats, veulent porter plainte contre le ministre de l'Intérieur pour violences policières.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/france/20261106-wounded-french-protesters-to-sue-interior-minister-over-police-brutality"
-          },
-          {
-            "text": "La France se prépare à de nouvelles manifestations : des Gilets jaunes appellent à la « désobéissance de masse ».",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261107-france-braces-for-protests-as-yellow-vests-urge-mass-disobedience"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "La Suisse reprend les transferts de demandeurs d'asile vers l'Italie.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/suisse/2026/article/asile-la-suisse-reprend-les-transferts-vers-l-italie-29408059.html"
-          },
-          {
-            "text": "Le gouvernement suisse réduit de près de moitié le financement de Swissinfo.",
-            "source": "Swissinfo (EN)",
-            "link": "https://swissinfo.ch/eng/swiss-politics/swiss-government-cuts-swissinfo-funding-by-nearly-half/92326127"
-          },
-          {
-            "text": "Hockey sur glace : aux Mondiaux, les Suissesses s'inclinent 7-0 face aux États-Unis.",
-            "source": "RTS",
-            "link": "https://rts.ch/sport/2026/article/mondiaux-dames-la-suisse-s-incline-7-0-face-aux-etats-unis-29408136.html"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "Les marchés européens sont en forte baisse : la politique américaine plombe les valeurs de la tech et de l'IA.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/am%C3%A9riques/20261106-forte-baisse-des-march%C3%A9s-en-europe-la-politique-am%C3%A9ricaine-plombe-la-tech-et-l-ia"
-          },
-          {
-            "text": "La Bourse de Paris a terminé dans le rouge, dans un climat d'aversion pour le risque.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261106-la-bourse-de-paris-termine-dans-le-rouge-dans-un-climat-d-aversion-pour-le-risque"
-          },
-          {
-            "text": "Pékin menace l'UE de représailles face à ses projets de protection du marché européen.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/06/pekin-menace-lue-de-represailles-face-a-ses-projets-de-protection-du-marche"
-          },
-          {
-            "text": "Pénurie de logements : la RTS passe en revue les solutions trouvées à l'étranger qui pourraient inspirer la Suisse.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/economie/2026/article/penurie-de-logements-les-pistes-de-l-etranger-pour-la-suisse-29407513.html"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "un bilan",
-        "le nombre total de victimes d'un événement"
-      ],
-      [
-        "une fausse alerte",
-        "un avertissement de danger qui se révèle sans fondement"
-      ],
-      [
-        "la désobéissance",
-        "le refus délibéré d'obéir aux règles ou aux autorités"
-      ],
-      [
-        "l'aversion pour le risque",
-        "la tendance à éviter les placements jugés dangereux"
-      ],
-      [
-        "des représailles",
-        "des mesures prises pour riposter à une action jugée hostile"
-      ],
-      [
-        "patiner",
-        "ne pas avancer, piétiner"
       ]
     ]
   }
