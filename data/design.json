@@ -1,5 +1,113 @@
 [
   {
+    "title": "A retro-styled tactile beauty salon in Dubai",
+    "link": "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai",
+    "source": "Dezeen",
+    "date": "2026-11-30",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "Design studio H2R drew on retro design to create a beauty salon interior with sculptural details and touchable surfaces.",
+    "terms": [
+      [
+        "retro",
+        "imitating styles from the recent past"
+      ],
+      [
+        "sculptural",
+        "having the shaped, three-dimensional quality of sculpture"
+      ]
+    ]
+  },
+  {
+    "title": "Pebbles and objects shaped by use",
+    "link": "https://mouthprint.com/e/worn-into-shape",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "A visual piece picked by Sidebar about how a pebble gets its shape through contact, and how collected objects take shape the same way.",
+    "terms": [
+      [
+        "worn",
+        "changed in shape by long use or rubbing"
+      ],
+      [
+        "tactile",
+        "related to the sense of touch"
+      ]
+    ]
+  },
+  {
+    "title": "An engineer says AI made him faster",
+    "link": "https://veszelovszki.com/a/tpe/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "A post shared on Sidebar in which the author says AI makes him about a hundred times faster and has changed how he works.",
+    "terms": [
+      [
+        "productivity",
+        "how much work someone gets done"
+      ],
+      [
+        "hyperbole",
+        "deliberate exaggeration for effect"
+      ]
+    ]
+  },
+  {
+    "title": "A VS Code tool for design.md files",
+    "link": "https://christianoliff.com/blog/design-md-vs-code-extension/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "A code editor extension that adds checking, autocomplete and a live preview for design.md files that describe a design system.",
+    "terms": [
+      [
+        "linting",
+        "automatically checking code or text for errors"
+      ],
+      [
+        "design system",
+        "a shared set of rules and components for a product's look"
+      ]
+    ]
+  },
+  {
+    "title": "Sheba wants cats to adore their owners",
+    "link": "https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/",
+    "source": "Creative Review",
+    "date": "",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "A social media campaign by AMV BBDO for the cat food brand Sheba, built around a feeding challenge to bring aloof cats closer to their owners.",
+    "terms": [
+      [
+        "aloof",
+        "distant and not friendly"
+      ],
+      [
+        "social campaign",
+        "advertising designed for social media platforms"
+      ]
+    ]
+  },
+  {
+    "title": "AI exposed old cracks in creative work",
+    "link": "https://www.creativereview.co.uk/ai-exposed-cracks-creative-industry-mike-teevee-report/",
+    "source": "Creative Review",
+    "date": "",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "A report by production company MikeTeevee with in-house agency teams finds that many worries blamed on AI already existed in the industry.",
+    "terms": [
+      [
+        "in-house agency",
+        "a company's own internal creative team"
+      ],
+      [
+        "expose",
+        "to reveal something that was hidden"
+      ]
+    ]
+  },
+  {
     "title": "Apple Music's identity is made by sound",
     "link": "https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/",
     "source": "Creative Review",
@@ -32,6 +140,42 @@
       [
         "definition",
         "how clearly something is specified or outlined"
+      ]
+    ]
+  },
+  {
+    "title": "Cutting AI-written code in product design",
+    "link": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
+    "source": "UX Collective",
+    "date": "2026-11-28",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "A designer explains how he sharply reduced the amount of code an AI assistant writes for him, by building a process led by humans.",
+    "terms": [
+      [
+        "human-led",
+        "directed and controlled by people rather than machines"
+      ],
+      [
+        "workflow",
+        "the sequence of steps used to get work done"
+      ]
+    ]
+  },
+  {
+    "title": "Japan's ever-growing calendar of anniversaries",
+    "link": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093",
+    "source": "UX Collective",
+    "date": "2026-11-28",
+    "added": "2026-11-30T05:53:26Z",
+    "summary": "An essay on how Japan has thousands of registered commemorative days and keeps importing new ones.",
+    "terms": [
+      [
+        "anniversary",
+        "a date that marks an event each year"
+      ],
+      [
+        "commemorate",
+        "to honour or remember something publicly"
       ]
     ]
   },
@@ -932,150 +1076,6 @@
       [
         "explainer",
         "a piece that makes a complex topic easy to understand"
-      ]
-    ]
-  },
-  {
-    "title": "In making things, we make ourselves",
-    "link": "https://justinjay.wang/in-making-things-we-make-ourselves/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-22T05:50:00Z",
-    "summary": "An essay on the idea that the act of making things also shapes who we are.",
-    "terms": [
-      [
-        "maker",
-        "a person who builds or creates things"
-      ],
-      [
-        "shape",
-        "to influence how something develops"
-      ]
-    ]
-  },
-  {
-    "title": "A technical wiki page on squircles",
-    "link": "https://linebender.org/wiki/curves/squircle/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-22T05:50:00Z",
-    "summary": "A wiki page about squircles, the rounded shapes between a square and a circle.",
-    "terms": [
-      [
-        "squircle",
-        "a shape between a square and a circle"
-      ],
-      [
-        "curve",
-        "a line that bends smoothly"
-      ]
-    ]
-  },
-  {
-    "title": "Evan Edward's seductive Miami Beach apartment",
-    "link": "https://www.dezeen.com/2026/11/21/evan-edward-miami-beach-pied-a-terre-apartment-renovation",
-    "source": "Dezeen",
-    "date": "2026-11-21",
-    "added": "2026-11-23T05:48:11Z",
-    "summary": "Evan Edward has renovated a Miami Beach apartment used as a pied-à-terre, with an interior described as seductive.",
-    "terms": [
-      [
-        "pied-à-terre",
-        "a small second home kept in a city for short stays"
-      ],
-      [
-        "renovation",
-        "repairing and updating an existing building or room"
-      ]
-    ]
-  },
-  {
-    "title": "When AI removed the slow middle",
-    "link": "https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32",
-    "source": "UX Collective",
-    "date": "2026-11-21",
-    "added": "2026-11-22T05:50:00Z",
-    "summary": "Wira Indra Kusuma argues that AI has cut out the slow middle stage of building things, and with it the people who used to decide what counts as correct.",
-    "terms": [
-      [
-        "judge",
-        "a person who decides whether something is right or good"
-      ],
-      [
-        "collapse",
-        "to fall in or shrink suddenly"
-      ]
-    ]
-  },
-  {
-    "title": "Dezeen launches its 20x20 project",
-    "link": "https://www.dezeen.com/2026/11/21/dezeen-20x20-this-week/",
-    "source": "Dezeen",
-    "date": "2026-11-21",
-    "added": "2026-11-22T05:50:00Z",
-    "summary": "A weekly roundup noting that Dezeen launched its Dezeen 20x20 project this week.",
-    "terms": [
-      [
-        "launch",
-        "to introduce something new to the public"
-      ],
-      [
-        "roundup",
-        "a summary of recent news"
-      ]
-    ]
-  },
-  {
-    "title": "What building a website means in 2026",
-    "link": "https://blog.jim-nielsen.com/2026/making-websites-in-2026/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-21T05:46:46Z",
-    "summary": "Jim Nielsen reflects on how AI website builders quietly choose third-party backends and credit systems for you, and why those hidden dependencies matter.",
-    "terms": [
-      [
-        "dependency",
-        "something your project relies on to work"
-      ],
-      [
-        "opaque",
-        "hard to see into or understand"
-      ]
-    ]
-  },
-  {
-    "title": "Squircles are coming to the web",
-    "link": "https://jespervos.com/craft/squircles",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-21T05:46:46Z",
-    "summary": "A guide to squircles, the smooth shape between a square and a circle, explaining that browsers are starting to support them and how designers can get ready.",
-    "terms": [
-      [
-        "squircle",
-        "a shape halfway between a square and a circle"
-      ],
-      [
-        "corner radius",
-        "how rounded the corners of a shape are"
-      ]
-    ]
-  },
-  {
-    "title": "Exactitudes: twenty years of social types",
-    "link": "https://exactitudes.com/collectie/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-21T05:46:46Z",
-    "summary": "A long-running photography project that records more than 3,000 social types, grouping people who dress and pose in strikingly similar ways.",
-    "terms": [
-      [
-        "typology",
-        "a system for sorting things into types"
-      ],
-      [
-        "uniformity",
-        "the state of being the same or alike"
       ]
     ]
   }

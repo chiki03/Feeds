@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 05:44:34 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 05:53:26 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>30 nov. : Espagne, votations, Sarkozy</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-30.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-30.html</guid>
-<pubDate>Mon, 30 Nov 2026 05:45:34 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>En Espagne, la droite et l'extrême droite obtiennent la majorité absolue, les Suisses rejettent la hausse de TVA pour la 13e rente AVS mais assouplissent la loi sur le matériel de guerre, et la justice rend sa décision en appel dans l'affaire du financement libyen visant Nicolas Sarkozy.
 
@@ -41,6 +41,78 @@ SUISSE
 • En Asie, les marchés boursiers poursuivent leur hausse, portés par le redressement des valeurs technologiques. (France 24 (EN): https://www.france24.com/en/live-news/20261130-asian-markets-extend-gains-as-tech-firms-build-on-recovery)
 
 Mots clés : la majorité absolue — plus de la moitié des sièges d'une assemblée ; un déclassement (de zone) — le changement d'affectation d'un terrain dans le plan d'urbanisme ; la réclusion à perpétuité — une peine de prison sans limite de durée ; assouplir une loi — rendre ses règles moins strictes ; une cour d'appel — un tribunal qui rejuge une affaire déjà jugée en première instance</description>
+</item>
+<item>
+<title>A retro-styled tactile beauty salon in Dubai</title>
+<link>https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Design studio H2R drew on retro design to create a beauty salon interior with sculptural details and touchable surfaces.
+
+Key terms: retro — imitating styles from the recent past; sculptural — having the shaped, three-dimensional quality of sculpture
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Pebbles and objects shaped by use</title>
+<link>https://mouthprint.com/e/worn-into-shape</link>
+<guid isPermaLink="true">https://mouthprint.com/e/worn-into-shape</guid>
+<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
+<category>Sidebar</category>
+<description>A visual piece picked by Sidebar about how a pebble gets its shape through contact, and how collected objects take shape the same way.
+
+Key terms: worn — changed in shape by long use or rubbing; tactile — related to the sense of touch
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>An engineer says AI made him faster</title>
+<link>https://veszelovszki.com/a/tpe/</link>
+<guid isPermaLink="true">https://veszelovszki.com/a/tpe/</guid>
+<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
+<category>Sidebar</category>
+<description>A post shared on Sidebar in which the author says AI makes him about a hundred times faster and has changed how he works.
+
+Key terms: productivity — how much work someone gets done; hyperbole — deliberate exaggeration for effect
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>A VS Code tool for design.md files</title>
+<link>https://christianoliff.com/blog/design-md-vs-code-extension/</link>
+<guid isPermaLink="true">https://christianoliff.com/blog/design-md-vs-code-extension/</guid>
+<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
+<category>Sidebar</category>
+<description>A code editor extension that adds checking, autocomplete and a live preview for design.md files that describe a design system.
+
+Key terms: linting — automatically checking code or text for errors; design system — a shared set of rules and components for a product's look
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Sheba wants cats to adore their owners</title>
+<link>https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/</link>
+<guid isPermaLink="true">https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/</guid>
+<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
+<category>Creative Review</category>
+<description>A social media campaign by AMV BBDO for the cat food brand Sheba, built around a feeding challenge to bring aloof cats closer to their owners.
+
+Key terms: aloof — distant and not friendly; social campaign — advertising designed for social media platforms
+
+Source: Creative Review</description>
+</item>
+<item>
+<title>AI exposed old cracks in creative work</title>
+<link>https://www.creativereview.co.uk/ai-exposed-cracks-creative-industry-mike-teevee-report/</link>
+<guid isPermaLink="true">https://www.creativereview.co.uk/ai-exposed-cracks-creative-industry-mike-teevee-report/</guid>
+<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
+<category>Creative Review</category>
+<description>A report by production company MikeTeevee with in-house agency teams finds that many worries blamed on AI already existed in the industry.
+
+Key terms: in-house agency — a company's own internal creative team; expose — to reveal something that was hidden
+
+Source: Creative Review</description>
 </item>
 <item>
 <title>29 nov. : votations, budget de l'UE, Espagne</title>
@@ -133,6 +205,30 @@ SUISSE
 • Selon Blue News, la compagnie Swiss veut recruter quelque 700 membres du personnel de cabine pour 2027. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : une récession — un recul de l'activité économique pendant au moins deux trimestres de suite ; la perspective (d'une note) — l'indication par une agence de notation de l'évolution probable de la note d'un pays ; un témoin assisté — dans une enquête, une personne ni simple témoin ni mise en examen, qui a droit à un avocat ; un cessez-le-feu — l'arrêt des tirs et des combats convenu entre belligérants ; germanophobe — hostile à l'Allemagne ou aux Allemands ; une lettre d'intention — un document par lequel des parties s'engagent à négocier ou coopérer, sans obligation définitive</description>
+</item>
+<item>
+<title>Cutting AI-written code in product design</title>
+<link>https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f</link>
+<guid isPermaLink="true">https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f</guid>
+<pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>A designer explains how he sharply reduced the amount of code an AI assistant writes for him, by building a process led by humans.
+
+Key terms: human-led — directed and controlled by people rather than machines; workflow — the sequence of steps used to get work done
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Japan's ever-growing calendar of anniversaries</title>
+<link>https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093</link>
+<guid isPermaLink="true">https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093</guid>
+<pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>An essay on how Japan has thousands of registered commemorative days and keeps importing new ones.
+
+Key terms: anniversary — a date that marks an event each year; commemorate — to honour or remember something publicly
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>What AI work is doing to designers</title>
@@ -939,34 +1035,10 @@ Key terms: wealth — a large amount of money or possessions; explainer — a pi
 Source: Sidebar</description>
 </item>
 <item>
-<title>In making things, we make ourselves</title>
-<link>https://justinjay.wang/in-making-things-we-make-ourselves/</link>
-<guid isPermaLink="true">https://justinjay.wang/in-making-things-we-make-ourselves/</guid>
-<pubDate>Sun, 22 Nov 2026 05:50:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay on the idea that the act of making things also shapes who we are.
-
-Key terms: maker — a person who builds or creates things; shape — to influence how something develops
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>A technical wiki page on squircles</title>
-<link>https://linebender.org/wiki/curves/squircle/</link>
-<guid isPermaLink="true">https://linebender.org/wiki/curves/squircle/</guid>
-<pubDate>Sun, 22 Nov 2026 05:50:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>A wiki page about squircles, the rounded shapes between a square and a circle.
-
-Key terms: squircle — a shape between a square and a circle; curve — a line that bends smoothly
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>21 nov. : Missiles en Pologne, Villepin, Bourses et IA</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-21.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-21.html</guid>
-<pubDate>Sat, 21 Nov 2026 06:01:00 +0000</pubDate>
+<pubDate>Sat, 21 Nov 2026 05:45:21 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Deux missiles russes tombent en Pologne alors que Kiev subit de nouvelles frappes, Dominique de Villepin se lance dans la course à l'Élysée, et les doutes sur l'IA font chuter les Bourses mondiales.
 
@@ -995,78 +1067,6 @@ SUISSE
 • Nestlé inaugure un centre de recherche appliquée à Orbe (VD), tandis que Partners Group rachète l'équipementier sportif américain Rawlings. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : une provocation — un acte destiné à pousser l'autre à réagir, souvent de façon hostile ; la légitime défense — le droit de se défendre face à une attaque, reconnu par la loi ; un ticket (électoral) — en Suisse, la liste des candidats qu'un parti présente pour une élection ; un fonds activiste — un investisseur qui achète des actions pour pousser une entreprise à changer de stratégie ; la rentabilité — la capacité d'une activité à rapporter plus d'argent qu'elle n'en coûte ; un rapprochement — le fait de se rapprocher, de renouer des liens plus étroits</description>
-</item>
-<item>
-<title>Evan Edward's seductive Miami Beach apartment</title>
-<link>https://www.dezeen.com/2026/11/21/evan-edward-miami-beach-pied-a-terre-apartment-renovation</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/21/evan-edward-miami-beach-pied-a-terre-apartment-renovation</guid>
-<pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Evan Edward has renovated a Miami Beach apartment used as a pied-à-terre, with an interior described as seductive.
-
-Key terms: pied-à-terre — a small second home kept in a city for short stays; renovation — repairing and updating an existing building or room
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>When AI removed the slow middle</title>
-<link>https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32</link>
-<guid isPermaLink="true">https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32</guid>
-<pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>Wira Indra Kusuma argues that AI has cut out the slow middle stage of building things, and with it the people who used to decide what counts as correct.
-
-Key terms: judge — a person who decides whether something is right or good; collapse — to fall in or shrink suddenly
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Dezeen launches its 20x20 project</title>
-<link>https://www.dezeen.com/2026/11/21/dezeen-20x20-this-week/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/21/dezeen-20x20-this-week/</guid>
-<pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A weekly roundup noting that Dezeen launched its Dezeen 20x20 project this week.
-
-Key terms: launch — to introduce something new to the public; roundup — a summary of recent news
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>What building a website means in 2026</title>
-<link>https://blog.jim-nielsen.com/2026/making-websites-in-2026/</link>
-<guid isPermaLink="true">https://blog.jim-nielsen.com/2026/making-websites-in-2026/</guid>
-<pubDate>Sat, 21 Nov 2026 05:46:46 +0000</pubDate>
-<category>Sidebar</category>
-<description>Jim Nielsen reflects on how AI website builders quietly choose third-party backends and credit systems for you, and why those hidden dependencies matter.
-
-Key terms: dependency — something your project relies on to work; opaque — hard to see into or understand
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Squircles are coming to the web</title>
-<link>https://jespervos.com/craft/squircles</link>
-<guid isPermaLink="true">https://jespervos.com/craft/squircles</guid>
-<pubDate>Sat, 21 Nov 2026 05:46:46 +0000</pubDate>
-<category>Sidebar</category>
-<description>A guide to squircles, the smooth shape between a square and a circle, explaining that browsers are starting to support them and how designers can get ready.
-
-Key terms: squircle — a shape halfway between a square and a circle; corner radius — how rounded the corners of a shape are
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Exactitudes: twenty years of social types</title>
-<link>https://exactitudes.com/collectie/</link>
-<guid isPermaLink="true">https://exactitudes.com/collectie/</guid>
-<pubDate>Sat, 21 Nov 2026 05:46:46 +0000</pubDate>
-<category>Sidebar</category>
-<description>A long-running photography project that records more than 3,000 social types, grouping people who dress and pose in strikingly similar ways.
-
-Key terms: typology — a system for sorting things into types; uniformity — the state of being the same or alike
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>20 nov. : Kyiv à Berlin, Anthropic en Bourse, Finma</title>
