@@ -6,7 +6,7 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 05:52:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:34:12 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>1er déc. : Sarkozy, Estonie, Clariant</title>
@@ -40,7 +40,13 @@ SUISSE
 • L'Union européenne s'oppose aux restrictions américaines envisagées sur les ventes de puces électroniques à la Chine. (France 24 (EN): https://www.france24.com/en/technology/20261201-eu-us-curbs-chip-sales-china)
 • Après la victoire du Parti populaire en Espagne, France 24 relève un sentiment de déclassement dans la population, malgré une économie dynamique. (France 24: https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261130-victoire-du-pp-en-espagne-un-sentiment-de-d%C3%A9classement-malgr%C3%A9-une-%C3%A9conomie-dynamique)
 
-Mots clés : un pourvoi en cassation — un recours devant la plus haute juridiction, qui vérifie l'application du droit ; une peine ferme — une peine de prison qui doit réellement être exécutée, sans sursis ; s'ingérer — se mêler des affaires d'autrui sans y être invité ; un sabotage — une action secrète visant à détruire ou à empêcher un fonctionnement ; un ticket — en Suisse, la liste des candidats proposés par un parti pour une élection ; le déclassement — le sentiment de perdre sa position sociale</description>
+IA ET SANTÉ
+• Assurance maladie : le canton de Genève veut créer une intelligence artificielle destinée aux assurés. (RTS: https://www.rts.ch/info/regions/geneve/2026/article/assurance-maladie-geneve-veut-creer-une-ia-pour-les-assures-29431090.html)
+• Selon la RTS, 42 % des Suisses utilisent déjà l'IA pour s'auto-diagnostiquer. (RTS: https://www.rts.ch/info/sante/2026/article/sante-42-des-suisses-utilisent-l-ia-pour-s-auto-diagnostiquer-29404052.html)
+• IA et santé : la Suisse veut rendre plus fiables les données biomédicales utilisées par ces outils. (RTS: https://www.rts.ch/info/sciences-tech/2026/article/ia-et-sante-la-suisse-veut-fiabiliser-les-donnees-biomedicales-29342696.html)
+• L'Europe mise sur la santé numérique, mais Euronews se demande si les patients en profitent réellement. (Euronews: https://fr.euronews.com/2026/11/25/europe-mise-sur-la-sante-numerique-mais-les-patients-en-profitent-ils)
+
+Mots clés : un pourvoi en cassation — un recours devant la plus haute juridiction, qui vérifie l'application du droit ; une peine ferme — une peine de prison qui doit réellement être exécutée, sans sursis ; s'ingérer — se mêler des affaires d'autrui sans y être invité ; un sabotage — une action secrète visant à détruire ou à empêcher un fonctionnement ; un ticket — en Suisse, la liste des candidats proposés par un parti pour une élection ; le déclassement — le sentiment de perdre sa position sociale ; un auto-diagnostic — le fait d'identifier soi-même sa maladie, sans passer par un médecin</description>
 </item>
 <item>
 <title>Why AI is changing who judges design</title>
