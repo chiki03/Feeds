@@ -1,5 +1,95 @@
 [
   {
+    "title": "Why AI is changing who judges design",
+    "link": "https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32",
+    "source": "UX Collective",
+    "date": "",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "An essay arguing that AI has collapsed the slow middle of the design process, shifting the role of judging work away from the user.",
+    "terms": [
+      [
+        "judge",
+        "to form an opinion about the quality of something"
+      ],
+      [
+        "collapse",
+        "to shrink suddenly or fall apart"
+      ]
+    ]
+  },
+  {
+    "title": "A look back at UI style guides",
+    "link": "https://aresluna.org/ui-style-guides/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "A piece about user interface style guides, the documents that set rules for how software should look and behave, shared on Sidebar.",
+    "terms": [
+      [
+        "style guide",
+        "a set of rules for consistent design or writing"
+      ],
+      [
+        "user interface",
+        "the screens and controls people use to operate software"
+      ]
+    ]
+  },
+  {
+    "title": "Josh Comeau's playful button sounds",
+    "link": "https://buttons.joshwcomeau.com/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "An interactive page by Josh Comeau exploring sounds for buttons, linked on Sidebar.",
+    "terms": [
+      [
+        "sound design",
+        "creating audio that supports a product or experience"
+      ],
+      [
+        "interactive",
+        "responding to what the user does"
+      ]
+    ]
+  },
+  {
+    "title": "Rosemaund gives English whisky a gangster twist",
+    "link": "https://www.creativereview.co.uk/rosemaund-english-whisky-branding-guy-ritchie-the-gentlemen/",
+    "source": "Creative Review",
+    "date": "",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "A Herefordshire distillery's in-house branding brings a Guy Ritchie-style flavour to English whisky, as the drink gains protected status.",
+    "terms": [
+      [
+        "in-house",
+        "done by a company's own staff rather than an agency"
+      ],
+      [
+        "protected status",
+        "a legal label that only products from a certain place can use"
+      ]
+    ]
+  },
+  {
+    "title": "Cricket Wireless turns voicemails into vinyl",
+    "link": "https://www.creativereview.co.uk/cricket-wireless-vinyl-voicemails-argonaut/",
+    "source": "Creative Review",
+    "date": "",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "Agency Argonaut created an activation for Cricket Wireless that presses customers' voicemails onto one-off vinyl records, tapping into the comeback of physical media.",
+    "terms": [
+      [
+        "activation",
+        "a marketing event or experience that gets people to interact with a brand"
+      ],
+      [
+        "one-off",
+        "made only once; unique"
+      ]
+    ]
+  },
+  {
     "title": "A retro-styled tactile beauty salon in Dubai",
     "link": "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai",
     "source": "Dezeen",
@@ -288,6 +378,24 @@
     ]
   },
   {
+    "title": "SketchUp plugin links models and product schedules",
+    "link": "https://www.dezeen.com/2026/11/27/programa-extension-sketchup-models-and-product-schedules-one-workflow/",
+    "source": "Dezeen",
+    "date": "2026-11-27",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "Programa has released an extension that connects SketchUp 3D models with interior product schedules, so designers can manage both in a single workflow.",
+    "terms": [
+      [
+        "product schedule",
+        "a list of every item specified for a project, with details like size and supplier"
+      ],
+      [
+        "workflow",
+        "the sequence of steps used to get a piece of work done"
+      ]
+    ]
+  },
+  {
     "title": "A beginner's guide to usability testing",
     "link": "https://www.nngroup.com/articles/usability-testing-101/",
     "source": "Nielsen Norman Group",
@@ -450,6 +558,24 @@
     ]
   },
   {
+    "title": "The AI illusion, examined",
+    "link": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
+    "source": "Sidebar",
+    "date": "2026-11-26",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "An essay titled The AI Illusion, picked by Sidebar, questioning how AI appears to people and what is really going on behind it.",
+    "terms": [
+      [
+        "illusion",
+        "something that seems real but is not"
+      ],
+      [
+        "perception",
+        "the way something is seen or understood"
+      ]
+    ]
+  },
+  {
     "title": "Illustrated A.G. Cook book embodies PC Music",
     "link": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
     "source": "It's Nice That",
@@ -536,6 +662,24 @@
       [
         "premium",
         "high-quality and expensive, aimed at a top-end market"
+      ]
+    ]
+  },
+  {
+    "title": "Abi Tucker's folk-inspired artworks",
+    "link": "https://www.itsnicethat.com/articles/abi-tucker-art-discover-251126",
+    "source": "It's Nice That",
+    "date": "2026-11-25",
+    "added": "2026-12-01T05:52:17Z",
+    "summary": "It's Nice That features artist Abi Tucker, whose work draws on folklore.",
+    "terms": [
+      [
+        "folkloric",
+        "related to traditional stories and customs of a community"
+      ],
+      [
+        "motif",
+        "a repeated image or idea in a work of art"
       ]
     ]
   },
@@ -932,150 +1076,6 @@
       [
         "neoclassical",
         "a style copying ancient Greek and Roman buildings"
-      ]
-    ]
-  },
-  {
-    "title": "Neri&Hu pick AMAA for Dezeen 20x20",
-    "link": "https://www.dezeen.com/2026/11/23/amaa-interview-dezeen-20x20-nerihu/",
-    "source": "Dezeen",
-    "date": "2026-11-23",
-    "added": "2026-11-24T05:53:19Z",
-    "summary": "An interview with the studio AMAA, chosen by Neri&Hu as the most influential architect of the next 20 years for Dezeen's 20x20 project.",
-    "terms": [
-      [
-        "influential",
-        "having a strong effect on others"
-      ],
-      [
-        "nominate",
-        "to put someone forward for an honour"
-      ]
-    ]
-  },
-  {
-    "title": "Netflix celebrates the thrill of bingeing",
-    "link": "https://www.creativereview.co.uk/netflix-cinematic-ad-campaign-mother/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-23T05:48:11Z",
-    "summary": "Netflix has a new cinematic ad campaign, made with the agency Mother, about the excitement of binge-watching.",
-    "terms": [
-      [
-        "binge",
-        "to watch many episodes in one go"
-      ],
-      [
-        "cinematic",
-        "looking like a film made for the cinema"
-      ]
-    ]
-  },
-  {
-    "title": "Maritime identity for a Rotterdam bistro",
-    "link": "https://www.creativereview.co.uk/andstudio-maritime-inspired-identity-rotterdam-bistro-werf/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-23T05:48:11Z",
-    "summary": "Andstudio has designed a brand identity inspired by the sea and shipping for Werf, a bistro in Rotterdam.",
-    "terms": [
-      [
-        "maritime",
-        "connected with the sea and ships"
-      ],
-      [
-        "visual identity",
-        "the logo, colours and type that make a brand recognisable"
-      ]
-    ]
-  },
-  {
-    "title": "DNCO's new Natural History Museum wayfinding",
-    "link": "https://www.creativereview.co.uk/dnco-wayfinding-natural-history-museum/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-23T05:48:11Z",
-    "summary": "Design studio DNCO has created a wayfinding system to help visitors find their way around the Natural History Museum.",
-    "terms": [
-      [
-        "wayfinding",
-        "signs and cues that help people navigate a place"
-      ],
-      [
-        "signage",
-        "a set of signs used in one place"
-      ]
-    ]
-  },
-  {
-    "title": "Seven things AI quietly killed at work",
-    "link": "https://uxdesign.cc/seven-things-ai-killed-while-you-were-measuring-productivity-b4499232ac3d",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-11-23T05:48:11Z",
-    "summary": "An essay listing seven things the author believes AI has eroded while companies focused on measuring productivity gains.",
-    "terms": [
-      [
-        "productivity",
-        "how much work gets done in a given time"
-      ],
-      [
-        "erode",
-        "to wear away slowly"
-      ]
-    ]
-  },
-  {
-    "title": "Jony Ive and Margaret Calvert design museum posters",
-    "link": "https://www.dezeen.com/2026/11/22/jony-ive-margaret-calvert-posters-decade-london-design-museum-kensington/",
-    "source": "Dezeen",
-    "date": "2026-11-22",
-    "added": "2026-11-23T05:48:11Z",
-    "summary": "Designers including Jony Ive and Margaret Calvert have created posters marking ten years of the Design Museum in Kensington, London.",
-    "terms": [
-      [
-        "poster",
-        "a large printed sheet with images or text, put up on a wall"
-      ],
-      [
-        "milestone",
-        "an important point or anniversary in a history"
-      ]
-    ]
-  },
-  {
-    "title": "Eight furniture pieces shaped by New York life",
-    "link": "https://www.dezeen.com/2026/11/22/eight-furniture-designs-informed-by-life-in-new-york-city/",
-    "source": "Dezeen",
-    "date": "2026-11-22",
-    "added": "2026-11-23T05:48:11Z",
-    "summary": "A Dezeen roundup of eight furniture designs that take their cues from living in New York City.",
-    "terms": [
-      [
-        "roundup",
-        "a collection of short items on one theme"
-      ],
-      [
-        "informed by",
-        "influenced or shaped by"
-      ]
-    ]
-  },
-  {
-    "title": "How rich is a billionaire, really?",
-    "link": "https://www.thehowpage.com/economics/billionaire-wealth",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-22T05:50:00Z",
-    "summary": "An explainer that tries to show how large a billionaire's wealth really is.",
-    "terms": [
-      [
-        "wealth",
-        "a large amount of money or possessions"
-      ],
-      [
-        "explainer",
-        "a piece that makes a complex topic easy to understand"
       ]
     ]
   }

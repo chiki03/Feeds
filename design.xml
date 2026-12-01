@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 05:43:34 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 05:52:17 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>1er déc. : Sarkozy, Estonie, Clariant</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-01.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-01.html</guid>
-<pubDate>Tue, 01 Dec 2026 05:44:32 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 05:53:17 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Condamné en appel dans l'affaire du financement libyen, Nicolas Sarkozy annonce un pourvoi en cassation, l'Estonie ferme sa frontière avec la Russie, et le chimiste bâlois Clariant annonce le rachat de l'américain Ashland.
 
@@ -41,6 +41,66 @@ SUISSE
 • Après la victoire du Parti populaire en Espagne, France 24 relève un sentiment de déclassement dans la population, malgré une économie dynamique. (France 24: https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261130-victoire-du-pp-en-espagne-un-sentiment-de-d%C3%A9classement-malgr%C3%A9-une-%C3%A9conomie-dynamique)
 
 Mots clés : un pourvoi en cassation — un recours devant la plus haute juridiction, qui vérifie l'application du droit ; une peine ferme — une peine de prison qui doit réellement être exécutée, sans sursis ; s'ingérer — se mêler des affaires d'autrui sans y être invité ; un sabotage — une action secrète visant à détruire ou à empêcher un fonctionnement ; un ticket — en Suisse, la liste des candidats proposés par un parti pour une élection ; le déclassement — le sentiment de perdre sa position sociale</description>
+</item>
+<item>
+<title>Why AI is changing who judges design</title>
+<link>https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32</link>
+<guid isPermaLink="true">https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32</guid>
+<pubDate>Tue, 01 Dec 2026 05:52:17 +0000</pubDate>
+<category>UX Collective</category>
+<description>An essay arguing that AI has collapsed the slow middle of the design process, shifting the role of judging work away from the user.
+
+Key terms: judge — to form an opinion about the quality of something; collapse — to shrink suddenly or fall apart
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>A look back at UI style guides</title>
+<link>https://aresluna.org/ui-style-guides/</link>
+<guid isPermaLink="true">https://aresluna.org/ui-style-guides/</guid>
+<pubDate>Tue, 01 Dec 2026 05:52:17 +0000</pubDate>
+<category>Sidebar</category>
+<description>A piece about user interface style guides, the documents that set rules for how software should look and behave, shared on Sidebar.
+
+Key terms: style guide — a set of rules for consistent design or writing; user interface — the screens and controls people use to operate software
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Josh Comeau's playful button sounds</title>
+<link>https://buttons.joshwcomeau.com/</link>
+<guid isPermaLink="true">https://buttons.joshwcomeau.com/</guid>
+<pubDate>Tue, 01 Dec 2026 05:52:17 +0000</pubDate>
+<category>Sidebar</category>
+<description>An interactive page by Josh Comeau exploring sounds for buttons, linked on Sidebar.
+
+Key terms: sound design — creating audio that supports a product or experience; interactive — responding to what the user does
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Rosemaund gives English whisky a gangster twist</title>
+<link>https://www.creativereview.co.uk/rosemaund-english-whisky-branding-guy-ritchie-the-gentlemen/</link>
+<guid isPermaLink="true">https://www.creativereview.co.uk/rosemaund-english-whisky-branding-guy-ritchie-the-gentlemen/</guid>
+<pubDate>Tue, 01 Dec 2026 05:52:17 +0000</pubDate>
+<category>Creative Review</category>
+<description>A Herefordshire distillery's in-house branding brings a Guy Ritchie-style flavour to English whisky, as the drink gains protected status.
+
+Key terms: in-house — done by a company's own staff rather than an agency; protected status — a legal label that only products from a certain place can use
+
+Source: Creative Review</description>
+</item>
+<item>
+<title>Cricket Wireless turns voicemails into vinyl</title>
+<link>https://www.creativereview.co.uk/cricket-wireless-vinyl-voicemails-argonaut/</link>
+<guid isPermaLink="true">https://www.creativereview.co.uk/cricket-wireless-vinyl-voicemails-argonaut/</guid>
+<pubDate>Tue, 01 Dec 2026 05:52:17 +0000</pubDate>
+<category>Creative Review</category>
+<description>Agency Argonaut created an activation for Cricket Wireless that presses customers' voicemails onto one-off vinyl records, tapping into the comeback of physical media.
+
+Key terms: activation — a marketing event or experience that gets people to interact with a brand; one-off — made only once; unique
+
+Source: Creative Review</description>
 </item>
 <item>
 <title>30 nov. : Espagne, votations, Sarkozy</title>
@@ -370,6 +430,18 @@ SUISSE
 Mots clés : une passe d'armes — un échange vif et polémique entre deux adversaires ; le 49.3 — l'article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée ; succéder à quelqu'un — prendre sa place dans une fonction après son départ ; une infiltration — l'entrée discrète de personnes dans un groupe pour l'influencer de l'intérieur ; le fret — le transport de marchandises</description>
 </item>
 <item>
+<title>SketchUp plugin links models and product schedules</title>
+<link>https://www.dezeen.com/2026/11/27/programa-extension-sketchup-models-and-product-schedules-one-workflow/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/11/27/programa-extension-sketchup-models-and-product-schedules-one-workflow/</guid>
+<pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Programa has released an extension that connects SketchUp 3D models with interior product schedules, so designers can manage both in a single workflow.
+
+Key terms: product schedule — a list of every item specified for a project, with details like size and supplier; workflow — the sequence of steps used to get a piece of work done
+
+Source: Dezeen</description>
+</item>
+<item>
 <title>A beginner's guide to usability testing</title>
 <link>https://www.nngroup.com/articles/usability-testing-101/</link>
 <guid isPermaLink="true">https://www.nngroup.com/articles/usability-testing-101/</guid>
@@ -512,6 +584,18 @@ SUISSE
 Mots clés : hausser le ton — parler plus fermement pour marquer son mécontentement ; une zone d'exclusion aérienne — un espace où le survol par des aéronefs est interdit ; une perquisition — une fouille d'un lieu ordonnée par la justice pour y chercher des preuves ; un cartel — une entente illégale entre entreprises pour fixer les prix ou se partager un marché ; un droit de douane — une taxe prélevée sur des marchandises importées ; l'hébergement d'urgence — un logement temporaire offert aux personnes sans abri</description>
 </item>
 <item>
+<title>The AI illusion, examined</title>
+<link>https://voiceinthemachine.com/2026/11/26/the-ai-illusion/</link>
+<guid isPermaLink="true">https://voiceinthemachine.com/2026/11/26/the-ai-illusion/</guid>
+<pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
+<category>Sidebar</category>
+<description>An essay titled The AI Illusion, picked by Sidebar, questioning how AI appears to people and what is really going on behind it.
+
+Key terms: illusion — something that seems real but is not; perception — the way something is seen or understood
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>Illustrated A.G. Cook book embodies PC Music</title>
 <link>https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126</link>
 <guid isPermaLink="true">https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126</guid>
@@ -604,6 +688,18 @@ SUISSE
 • Allemagne : le moral des entreprises s'est de nouveau amélioré en novembre. (France 24 (EN): https://www.france24.com/en/live-news/20261124-german-business-morale-rises-again-in-november)
 
 Mots clés : être renvoyé en procès — être envoyé devant un tribunal pour y être jugé ; une rétractation — le fait de revenir sur une déclaration faite auparavant ; un détournement de fonds publics — l'utilisation illégale d'argent public à des fins non prévues ; requérir une peine — pour le procureur, demander au tribunal une sanction précise ; violer l'espace aérien — pénétrer sans autorisation dans le ciel d'un autre pays ; des fonds propres — l'argent qui appartient à l'entreprise et à ses actionnaires, et non à ses créanciers</description>
+</item>
+<item>
+<title>Abi Tucker's folk-inspired artworks</title>
+<link>https://www.itsnicethat.com/articles/abi-tucker-art-discover-251126</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/abi-tucker-art-discover-251126</guid>
+<pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>It's Nice That features artist Abi Tucker, whose work draws on folklore.
+
+Key terms: folkloric — related to traditional stories and customs of a community; motif — a repeated image or idea in a work of art
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>A typeface that slants backwards</title>
@@ -938,70 +1034,10 @@ Key terms: set design — creating the scenery and structures on a stage; neocla
 Source: Dezeen</description>
 </item>
 <item>
-<title>Neri&amp;Hu pick AMAA for Dezeen 20x20</title>
-<link>https://www.dezeen.com/2026/11/23/amaa-interview-dezeen-20x20-nerihu/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/23/amaa-interview-dezeen-20x20-nerihu/</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>An interview with the studio AMAA, chosen by Neri&amp;Hu as the most influential architect of the next 20 years for Dezeen's 20x20 project.
-
-Key terms: influential — having a strong effect on others; nominate — to put someone forward for an honour
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Netflix celebrates the thrill of bingeing</title>
-<link>https://www.creativereview.co.uk/netflix-cinematic-ad-campaign-mother/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/netflix-cinematic-ad-campaign-mother/</guid>
-<pubDate>Mon, 23 Nov 2026 05:48:11 +0000</pubDate>
-<category>Creative Review</category>
-<description>Netflix has a new cinematic ad campaign, made with the agency Mother, about the excitement of binge-watching.
-
-Key terms: binge — to watch many episodes in one go; cinematic — looking like a film made for the cinema
-
-Source: Creative Review</description>
-</item>
-<item>
-<title>Maritime identity for a Rotterdam bistro</title>
-<link>https://www.creativereview.co.uk/andstudio-maritime-inspired-identity-rotterdam-bistro-werf/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/andstudio-maritime-inspired-identity-rotterdam-bistro-werf/</guid>
-<pubDate>Mon, 23 Nov 2026 05:48:11 +0000</pubDate>
-<category>Creative Review</category>
-<description>Andstudio has designed a brand identity inspired by the sea and shipping for Werf, a bistro in Rotterdam.
-
-Key terms: maritime — connected with the sea and ships; visual identity — the logo, colours and type that make a brand recognisable
-
-Source: Creative Review</description>
-</item>
-<item>
-<title>DNCO's new Natural History Museum wayfinding</title>
-<link>https://www.creativereview.co.uk/dnco-wayfinding-natural-history-museum/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/dnco-wayfinding-natural-history-museum/</guid>
-<pubDate>Mon, 23 Nov 2026 05:48:11 +0000</pubDate>
-<category>Creative Review</category>
-<description>Design studio DNCO has created a wayfinding system to help visitors find their way around the Natural History Museum.
-
-Key terms: wayfinding — signs and cues that help people navigate a place; signage — a set of signs used in one place
-
-Source: Creative Review</description>
-</item>
-<item>
-<title>Seven things AI quietly killed at work</title>
-<link>https://uxdesign.cc/seven-things-ai-killed-while-you-were-measuring-productivity-b4499232ac3d</link>
-<guid isPermaLink="true">https://uxdesign.cc/seven-things-ai-killed-while-you-were-measuring-productivity-b4499232ac3d</guid>
-<pubDate>Mon, 23 Nov 2026 05:48:11 +0000</pubDate>
-<category>UX Collective</category>
-<description>An essay listing seven things the author believes AI has eroded while companies focused on measuring productivity gains.
-
-Key terms: productivity — how much work gets done in a given time; erode — to wear away slowly
-
-Source: UX Collective</description>
-</item>
-<item>
 <title>22 nov. : Ukraine, Ruffin se retire, départ de Lagarde</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-22.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-22.html</guid>
-<pubDate>Sun, 22 Nov 2026 06:01:00 +0000</pubDate>
+<pubDate>Sun, 22 Nov 2026 05:45:22 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Des bombardements russes meurtriers frappent l'Ukraine, jusqu'à la ville natale de Volodymyr Zelensky, tandis qu'en France François Ruffin renonce à la présidentielle et qu'en Suisse le ticket UDC pour le Conseil fédéral essuie les critiques de la presse romande.
 
@@ -1031,42 +1067,6 @@ SUISSE
 • Aux États-Unis, un accord de plusieurs milliards de dollars met fin aux litiges sur le désherbant Roundup. (France 24: https://www.france24.com/fr/info-en-continu/20261121-etats-unis-un-accord-de-plusieurs-milliards-de-dollars-met-fin-aux-litiges-sur-le-roundup)
 
 Mots clés : fustiger — critiquer très sévèrement, condamner publiquement ; retirer sa candidature — renoncer à se présenter à une élection ; un complot — un projet secret préparé contre quelqu'un ; un encadrement — un ensemble de règles qui fixent des limites à une activité ; un départ anticipé — le fait de quitter un poste avant la fin prévue du mandat ; le second tour — le deuxième vote d'une élection, entre les candidats arrivés en tête</description>
-</item>
-<item>
-<title>Jony Ive and Margaret Calvert design museum posters</title>
-<link>https://www.dezeen.com/2026/11/22/jony-ive-margaret-calvert-posters-decade-london-design-museum-kensington/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/22/jony-ive-margaret-calvert-posters-decade-london-design-museum-kensington/</guid>
-<pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Designers including Jony Ive and Margaret Calvert have created posters marking ten years of the Design Museum in Kensington, London.
-
-Key terms: poster — a large printed sheet with images or text, put up on a wall; milestone — an important point or anniversary in a history
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Eight furniture pieces shaped by New York life</title>
-<link>https://www.dezeen.com/2026/11/22/eight-furniture-designs-informed-by-life-in-new-york-city/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/22/eight-furniture-designs-informed-by-life-in-new-york-city/</guid>
-<pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A Dezeen roundup of eight furniture designs that take their cues from living in New York City.
-
-Key terms: roundup — a collection of short items on one theme; informed by — influenced or shaped by
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>How rich is a billionaire, really?</title>
-<link>https://www.thehowpage.com/economics/billionaire-wealth</link>
-<guid isPermaLink="true">https://www.thehowpage.com/economics/billionaire-wealth</guid>
-<pubDate>Sun, 22 Nov 2026 05:50:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>An explainer that tries to show how large a billionaire's wealth really is.
-
-Key terms: wealth — a large amount of money or possessions; explainer — a piece that makes a complex topic easy to understand
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>21 nov. : Missiles en Pologne, Villepin, Bourses et IA</title>
@@ -1439,39 +1439,6 @@ SUISSE
 • La Chine a dépassé dès octobre la barre des 1 000 milliards de dollars d'excédent commercial sur l'année. (France 24: https://www.france24.com/fr/info-en-continu/20261110-la-chine-passe-la-marque-des-1-000-milliards-de-dollars-d-exc%C3%A9dent-commercial-d%C3%A8s-octobre)
 
 Mots clés : l'austérité — une politique de réduction stricte des dépenses publiques ; une coupe budgétaire — une réduction des moyens financiers accordés ; se porter candidat — se présenter officiellement à une élection ; un sondage — une enquête d'opinion auprès d'un échantillon de personnes ; la flexibilité — la capacité à faire des concessions, à s'adapter ; payer la facture — supporter le coût d'une situation</description>
-</item>
-<item>
-<title>10 nov. : Abou Dhabi, Smic, Just Eat</title>
-<link>https://chiki03.github.io/Feeds/actu/2026-11-10.html</link>
-<guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-10.html</guid>
-<pubDate>Tue, 10 Nov 2026 05:45:00 +0000</pubDate>
-<category>Le point du jour</category>
-<description>Les pourparlers sur l'Ukraine s'ouvrent à Abou Dhabi sous médiation américaine, la France avance la hausse du Smic pour apaiser la colère sociale, et Just Eat supprime 373 contrats en Suisse.
-
-EUROPE
-• Ukraine : les pourparlers entre la Russie et l'Ukraine, sous médiation des États-Unis, doivent commencer à Abou Dhabi. (France 24 (EN): https://www.france24.com/en/live-news/20261110-us-mediated-talks-with-russia-and-ukraine-to-start-in-abu-dhabi)
-• Les Européens demandent à être pleinement représentés à ces négociations sur l'Ukraine. (Euronews: https://fr.euronews.com/2026/11/09/leurope-veut-etre-pleinement-representee-aux-pourparlers-ukraine-a-abu-dhabi)
-• Selon un rapport de l'UE, un réseau russe a utilisé les réseaux sociaux pour imputer les émeutes en France à l'immigration. (France 24 (EN): https://www.france24.com/en/france/20261109-russian-network-used-social-media-to-blame-french-riots-on-immigration-eu-report-says)
-• L'Union européenne veut durcir l'encadrement du marketing d'influence. (France 24 (EN): https://france24.com/en/live-news/20261109-eu-to-crack-down-on-influencer-marketing)
-
-FRANCE
-• Pour tenter de calmer la contestation sociale, le Premier ministre Sébastien Lecornu avance la revalorisation du Smic : il passera à 1 502 euros net au 1er décembre, soit 24 euros de plus par mois. L'exécutif s'en félicite, les syndicats râlent et le patronat se désole. (France 24: https://www.france24.com/fr/france/20261109-smic-port%C3%A9-%C3%A0-1-502-euros-net-d%C3%A9cembre-soit-24-euros-de-plus-par-mois)
-• Le gouvernement prolonge aussi la prime carburant et souhaite étendre la défiscalisation des heures supplémentaires. (France 24: https://www.france24.com/fr/info-en-continu/20261109-le-gouvernement-prolonge-la-prime-carburant-et-veut-%C3%A9tendre-la-d%C3%A9fiscalisation-des-heures-suppl%C3%A9mentaires)
-• Le ministre des Affaires étrangères Jean-Noël Barrot accuse les Gardiens de la révolution iraniens d'être derrière des cyberattaques visant les réfrigérateurs de supermarchés. (France 24 (EN): https://www.france24.com/en/europe/20261109-iran-revolutionary-guards-behind-cyberattacks-on-supermarket-fridges-says-french-fm-barrot)
-• Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle. (France 24 (EN): https://www.france24.com/en/france/20261109-french-judo-star-teddy-riner-announces-bid-for-presidency)
-
-SUISSE
-• La Confédération prépare une base légale permettant aux exploitants du secteur de l'énergie de défendre leurs installations contre le sabotage et les drones. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
-• Zurich : un incendie s'est déclaré lundi soir dans un centre fédéral d'asile ; quatre personnes ont été hospitalisées après avoir inhalé de la fumée. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
-• Genève : le seul recours ayant été retiré, les travaux des patinoires du Trèfle-Blanc à Lancy peuvent commencer. La fin du chantier est attendue au plus tôt en 2032. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
-
-ÉCONOMIE
-• Just Eat supprime 373 contrats en Suisse, dont 193 de salariés, dans le cadre d'un passage à un modèle logistique hybride. (RTS: https://www.rts.ch/info/economie/2026/article/just-eat-supprime-373-contrats-de-travail-en-suisse-29410835.html)
-• Le pétrole recule lundi sur des espoirs de désescalade au Moyen-Orient ; Donald Trump juge « très improbable » une reprise de la guerre avec l'Iran. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
-• La Bourse de Paris termine en hausse, soutenue par la baisse des prix du brut, tandis que Wall Street clôture nettement dans le vert grâce au regain d'intérêt pour l'IA. (France 24: https://www.france24.com/fr/info-en-continu/20261109-la-bourse-de-paris-termine-en-hausse-avec-la-baisse-des-prix-du-brut)
-• Porté par le boom de l'intelligence artificielle, l'excédent commercial de la Chine dépasse 1 000 milliards de dollars. (Euronews: https://fr.euronews.com/2026/11/10/excedent-commercial-chinois-depasse-1-000-milliards-de-dollars-grace-au-boom-de-lia)
-
-Mots clés : des pourparlers — des discussions officielles en vue d'un accord ; avancer une mesure — la mettre en œuvre plus tôt que prévu ; la défiscalisation — l'exonération d'impôt d'un revenu ; un recours — une démarche en justice pour contester une décision ; la désescalade — la baisse progressive des tensions ; un excédent commercial — quand un pays exporte plus qu'il n'importe</description>
 </item>
 </channel>
 </rss>
