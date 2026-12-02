@@ -1,5 +1,131 @@
 [
   {
+    "title": "Who draws the frames in between?",
+    "link": "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe",
+    "source": "UX Collective",
+    "date": "",
+    "added": "2026-12-02T05:56:45Z",
+    "summary": "An essay titled \"Who draws the in-betweens?\", borrowing an animation term to ask who does the in-between work in design.",
+    "terms": [
+      [
+        "in-betweens",
+        "the drawings animators make between key poses"
+      ],
+      [
+        "key frame",
+        "a main drawing that marks the start or end of a movement"
+      ]
+    ]
+  },
+  {
+    "title": "Trimming the space above capital letters",
+    "link": "https://www.carmenansio.com/articles/text-box-trim/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-02T05:56:45Z",
+    "summary": "An article about trimming the extra space above capital letters in web text, linked to the CSS text-box-trim feature.",
+    "terms": [
+      [
+        "leading",
+        "the vertical space between lines of text"
+      ],
+      [
+        "cap height",
+        "the height of a capital letter above the baseline"
+      ]
+    ]
+  },
+  {
+    "title": "The art of playing a supporting role",
+    "link": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-02T05:56:45Z",
+    "summary": "A Microsoft Design article on the art of playing a supporting role.",
+    "terms": [
+      [
+        "supporting role",
+        "a part that helps the main one rather than leading"
+      ],
+      [
+        "unobtrusive",
+        "not attracting unnecessary attention"
+      ]
+    ]
+  },
+  {
+    "title": "A collection of signs from around the world",
+    "link": "https://signsofthe.world/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-02T05:56:45Z",
+    "summary": "Signs of the World, a site shared on Sidebar, centred on signs found around the world.",
+    "terms": [
+      [
+        "signage",
+        "signs considered as a group, especially in public spaces"
+      ],
+      [
+        "wayfinding",
+        "systems that help people find their way around a place"
+      ]
+    ]
+  },
+  {
+    "title": "Design Doha Biennial aims to energise the city",
+    "link": "https://www.dezeen.com/2026/12/01/design-doha-biennial-2026/",
+    "source": "Dezeen",
+    "date": "2026-12-01",
+    "added": "2026-12-02T05:56:45Z",
+    "summary": "The director of Design Doha Biennial 2026, Fahad Al Obaidly, describes the event as a \"city activator\" for Doha.",
+    "terms": [
+      [
+        "biennial",
+        "an event that takes place every two years"
+      ],
+      [
+        "activator",
+        "something that sets activity in motion"
+      ]
+    ]
+  },
+  {
+    "title": "December's design events worth a visit",
+    "link": "https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/",
+    "source": "Dezeen",
+    "date": "2026-12-01",
+    "added": "2026-12-02T05:56:45Z",
+    "summary": "The Dezeen Events Guide selects architecture and design events taking place around the world in December.",
+    "terms": [
+      [
+        "events guide",
+        "a listing that helps readers choose what to attend"
+      ],
+      [
+        "design fair",
+        "a trade show where designers and brands display new work"
+      ]
+    ]
+  },
+  {
+    "title": "Nostalgic branding for a family pizza joint",
+    "link": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+    "source": "It's Nice That",
+    "date": "2026-12-01",
+    "added": "2026-12-02T05:56:45Z",
+    "summary": "Studio Saint-Urbain created the identity for Masani Pizza in Queens, a restaurant bought by food influencer Mike Chau and named after his children. It mixes New York nostalgia with a hand-drawn wordmark and family illustrations, while keeping a modified version of the old storefront sign.",
+    "terms": [
+      [
+        "wordmark",
+        "a logo made only of a name set in distinctive lettering"
+      ],
+      [
+        "nostalgia",
+        "a fond longing for the past"
+      ]
+    ]
+  },
+  {
     "title": "Why AI is changing who judges design",
     "link": "https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32",
     "source": "UX Collective",
@@ -950,132 +1076,6 @@
       [
         "typeface",
         "a family of letter designs"
-      ]
-    ]
-  },
-  {
-    "title": "Designers must grow alongside AI",
-    "link": "https://uxdesign.cc/otherwise-youre-just-a-machine-a9d3b21179b5",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-11-24T05:53:19Z",
-    "summary": "An essay arguing that as AI gets better at design, designers should keep building craft, taste, instinct and business skills instead of leaning on tools.",
-    "terms": [
-      [
-        "craft",
-        "skill built through careful practice"
-      ],
-      [
-        "taste",
-        "the ability to judge what is good or fitting"
-      ]
-    ]
-  },
-  {
-    "title": "The trouble with artist biopics",
-    "link": "https://www.itsnicethat.com/articles/artist-biopics-gary-grimes-culture-column-231126",
-    "source": "It's Nice That",
-    "date": "2026-11-23",
-    "added": "2026-11-26T05:48:26Z",
-    "summary": "A culture column by Gary Grimes on why turning real artists' lives into films is so often a risky undertaking.",
-    "terms": [
-      [
-        "biopic",
-        "a film telling the life story of a real person"
-      ],
-      [
-        "poisoned chalice",
-        "something that seems attractive but brings trouble"
-      ]
-    ]
-  },
-  {
-    "title": "The coming era of personal software",
-    "link": "https://jakub.kr/writing/the-era-of-personal-software",
-    "source": "Sidebar",
-    "date": "2026-11-23",
-    "added": "2026-11-26T05:48:26Z",
-    "summary": "Argues that custom-built software will become cheap enough to replace much of the off-the-shelf software people use today.",
-    "terms": [
-      [
-        "bespoke",
-        "made for one specific person or client"
-      ],
-      [
-        "off-the-shelf",
-        "ready-made and sold to everyone, not customized"
-      ]
-    ]
-  },
-  {
-    "title": "Paris Photo makes the case for photobooks",
-    "link": "https://www.itsnicethat.com/features/paris-photo-2026-photobooks-photography-spotlight-231126",
-    "source": "It's Nice That",
-    "date": "2026-11-23",
-    "added": "2026-11-24T05:53:19Z",
-    "summary": "A reflection on Paris Photo 2026 arguing that photobooks still matter, followed by the writer's favourite photobooks of the year.",
-    "terms": [
-      [
-        "photobook",
-        "a book whose main content is a photographer's pictures"
-      ],
-      [
-        "art fair",
-        "an event where galleries show and sell artworks"
-      ]
-    ]
-  },
-  {
-    "title": "Casey Roarty's graphics for Chicken Shop Date",
-    "link": "https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126",
-    "source": "It's Nice That",
-    "date": "2026-11-23",
-    "added": "2026-11-24T05:53:19Z",
-    "summary": "A profile of designer Casey Roarty, including his tenth-anniversary brand refresh and final-series poster for the Chicken Shop Date interview show.",
-    "terms": [
-      [
-        "brand refresh",
-        "an update to a brand's look without fully replacing it"
-      ],
-      [
-        "minimal",
-        "using very few elements, plain and simple"
-      ]
-    ]
-  },
-  {
-    "title": "IKEA's 2027 colour of the year",
-    "link": "https://www.dezeen.com/2026/11/23/ikeas-color-of-the-year-2027-wild-fig/",
-    "source": "Dezeen",
-    "date": "2026-11-23",
-    "added": "2026-11-24T05:53:19Z",
-    "summary": "IKEA has named a colour of the year for 2027, which the headline says unexpectedly fits in.",
-    "terms": [
-      [
-        "colour of the year",
-        "a shade a company picks to represent the coming year's trends"
-      ],
-      [
-        "palette",
-        "a set of colours used together"
-      ]
-    ]
-  },
-  {
-    "title": "Sturdy designs J Cole's neoclassical stage set",
-    "link": "https://www.dezeen.com/2026/11/23/sturdy-j-cole-the-fall-off-world-tour-set-design/",
-    "source": "Dezeen",
-    "date": "2026-11-23",
-    "added": "2026-11-24T05:53:19Z",
-    "summary": "Design studio Sturdy has created a stage set for J Cole's tour based on a neoclassical landmark from the rapper's hometown.",
-    "terms": [
-      [
-        "set design",
-        "creating the scenery and structures on a stage"
-      ],
-      [
-        "neoclassical",
-        "a style copying ancient Greek and Roman buildings"
       ]
     ]
   }

@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 05:49:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:56:55 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>2 déc. : frappes sur Kiev, Warren Buffett, UDC</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-02.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-02.html</guid>
-<pubDate>Wed, 02 Dec 2026 05:50:43 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 05:57:45 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La Russie frappe Kiev en plein jour tandis que Washington évoque des progrès dans les pourparlers, le monde de la finance salue la mémoire de Warren Buffett, et en Suisse le ticket de l'UDC pour le Conseil fédéral peine à convaincre.
 
@@ -43,10 +43,58 @@ SUISSE
 Mots clés : arraisonner — arrêter et contrôler un navire en mer ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; une primaire — une élection interne qui désigne le candidat d'un camp politique ; une OQTF — une obligation de quitter le territoire français, décidée par l'administration ; la collégialité — en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix ; une immatriculation — l'enregistrement officiel d'un véhicule, qui lui donne sa plaque</description>
 </item>
 <item>
+<title>Who draws the frames in between?</title>
+<link>https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe</link>
+<guid isPermaLink="true">https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe</guid>
+<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
+<category>UX Collective</category>
+<description>An essay titled "Who draws the in-betweens?", borrowing an animation term to ask who does the in-between work in design.
+
+Key terms: in-betweens — the drawings animators make between key poses; key frame — a main drawing that marks the start or end of a movement
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Trimming the space above capital letters</title>
+<link>https://www.carmenansio.com/articles/text-box-trim/</link>
+<guid isPermaLink="true">https://www.carmenansio.com/articles/text-box-trim/</guid>
+<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
+<category>Sidebar</category>
+<description>An article about trimming the extra space above capital letters in web text, linked to the CSS text-box-trim feature.
+
+Key terms: leading — the vertical space between lines of text; cap height — the height of a capital letter above the baseline
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>The art of playing a supporting role</title>
+<link>https://microsoft.design/articles/the-art-of-playing-a-supporting-role/</link>
+<guid isPermaLink="true">https://microsoft.design/articles/the-art-of-playing-a-supporting-role/</guid>
+<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
+<category>Sidebar</category>
+<description>A Microsoft Design article on the art of playing a supporting role.
+
+Key terms: supporting role — a part that helps the main one rather than leading; unobtrusive — not attracting unnecessary attention
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>A collection of signs from around the world</title>
+<link>https://signsofthe.world/</link>
+<guid isPermaLink="true">https://signsofthe.world/</guid>
+<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
+<category>Sidebar</category>
+<description>Signs of the World, a site shared on Sidebar, centred on signs found around the world.
+
+Key terms: signage — signs considered as a group, especially in public spaces; wayfinding — systems that help people find their way around a place
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>1er déc. : Sarkozy, Estonie, Clariant</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-01.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-01.html</guid>
-<pubDate>Tue, 01 Dec 2026 05:53:17 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Condamné en appel dans l'affaire du financement libyen, Nicolas Sarkozy annonce un pourvoi en cassation, l'Estonie ferme sa frontière avec la Russie, et le chimiste bâlois Clariant annonce le rachat de l'américain Ashland.
 
@@ -81,6 +129,42 @@ IA ET SANTÉ
 • L'Europe mise sur la santé numérique, mais Euronews se demande si les patients en profitent réellement. (Euronews: https://fr.euronews.com/2026/11/25/europe-mise-sur-la-sante-numerique-mais-les-patients-en-profitent-ils)
 
 Mots clés : un pourvoi en cassation — un recours devant la plus haute juridiction, qui vérifie l'application du droit ; une peine ferme — une peine de prison qui doit réellement être exécutée, sans sursis ; s'ingérer — se mêler des affaires d'autrui sans y être invité ; un sabotage — une action secrète visant à détruire ou à empêcher un fonctionnement ; un ticket — en Suisse, la liste des candidats proposés par un parti pour une élection ; le déclassement — le sentiment de perdre sa position sociale ; un auto-diagnostic — le fait d'identifier soi-même sa maladie, sans passer par un médecin</description>
+</item>
+<item>
+<title>Design Doha Biennial aims to energise the city</title>
+<link>https://www.dezeen.com/2026/12/01/design-doha-biennial-2026/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/01/design-doha-biennial-2026/</guid>
+<pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>The director of Design Doha Biennial 2026, Fahad Al Obaidly, describes the event as a "city activator" for Doha.
+
+Key terms: biennial — an event that takes place every two years; activator — something that sets activity in motion
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>December's design events worth a visit</title>
+<link>https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/</guid>
+<pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>The Dezeen Events Guide selects architecture and design events taking place around the world in December.
+
+Key terms: events guide — a listing that helps readers choose what to attend; design fair — a trade show where designers and brands display new work
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Nostalgic branding for a family pizza joint</title>
+<link>https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226</guid>
+<pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>Studio Saint-Urbain created the identity for Masani Pizza in Queens, a restaurant bought by food influencer Mike Chau and named after his children. It mixes New York nostalgia with a hand-drawn wordmark and family illustrations, while keeping a modified version of the old storefront sign.
+
+Key terms: wordmark — a logo made only of a name set in distinctive lettering; nostalgia — a fond longing for the past
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>Why AI is changing who judges design</title>
@@ -956,22 +1040,10 @@ Key terms: brand refresh — an update to a brand's look without a full redesign
 Source: It's Nice That</description>
 </item>
 <item>
-<title>Designers must grow alongside AI</title>
-<link>https://uxdesign.cc/otherwise-youre-just-a-machine-a9d3b21179b5</link>
-<guid isPermaLink="true">https://uxdesign.cc/otherwise-youre-just-a-machine-a9d3b21179b5</guid>
-<pubDate>Tue, 24 Nov 2026 05:53:19 +0000</pubDate>
-<category>UX Collective</category>
-<description>An essay arguing that as AI gets better at design, designers should keep building craft, taste, instinct and business skills instead of leaning on tools.
-
-Key terms: craft — skill built through careful practice; taste — the ability to judge what is good or fitting
-
-Source: UX Collective</description>
-</item>
-<item>
 <title>23 nov. : Ukraine, enquête RN, ticket UDC</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-23.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-23.html</guid>
-<pubDate>Mon, 23 Nov 2026 06:01:00 +0000</pubDate>
+<pubDate>Mon, 23 Nov 2026 05:44:41 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Les frappes russes font de nouvelles victimes en Ukraine, l'enquête sur des fuites au profit du RN emporte le préfet Moutouh, et la COP31 s'achève sans accord, au grand regret de la Suisse.
 
@@ -1000,78 +1072,6 @@ SUISSE
 • Marine Le Pen s'en prend à David Lisnard et à son projet de « broyer » le code du travail. (France 24: https://www.france24.com/fr/info-en-continu/20261122-le-pen-attaque-lisnard-et-son-projet-de-broyer-le-code-du-travail)
 
 Mots clés : une perquisition — une fouille d'un lieu ordonnée par la justice pour trouver des preuves ; être relevé de ses fonctions — perdre son poste, être écarté de ses responsabilités ; le vote utile — voter pour le candidat qui a le plus de chances de gagner plutôt que pour son préféré ; une règle d'or — un principe budgétaire qui interdit ou limite le déficit public ; l'austérité — une politique de fortes économies dans les dépenses publiques ; un ticket — une liste de candidats proposés par un parti pour une élection</description>
-</item>
-<item>
-<title>The trouble with artist biopics</title>
-<link>https://www.itsnicethat.com/articles/artist-biopics-gary-grimes-culture-column-231126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/artist-biopics-gary-grimes-culture-column-231126</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A culture column by Gary Grimes on why turning real artists' lives into films is so often a risky undertaking.
-
-Key terms: biopic — a film telling the life story of a real person; poisoned chalice — something that seems attractive but brings trouble
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>The coming era of personal software</title>
-<link>https://jakub.kr/writing/the-era-of-personal-software</link>
-<guid isPermaLink="true">https://jakub.kr/writing/the-era-of-personal-software</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>Argues that custom-built software will become cheap enough to replace much of the off-the-shelf software people use today.
-
-Key terms: bespoke — made for one specific person or client; off-the-shelf — ready-made and sold to everyone, not customized
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Paris Photo makes the case for photobooks</title>
-<link>https://www.itsnicethat.com/features/paris-photo-2026-photobooks-photography-spotlight-231126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/features/paris-photo-2026-photobooks-photography-spotlight-231126</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A reflection on Paris Photo 2026 arguing that photobooks still matter, followed by the writer's favourite photobooks of the year.
-
-Key terms: photobook — a book whose main content is a photographer's pictures; art fair — an event where galleries show and sell artworks
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Casey Roarty's graphics for Chicken Shop Date</title>
-<link>https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/casey-roarty-graphic-design-discover-231126</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A profile of designer Casey Roarty, including his tenth-anniversary brand refresh and final-series poster for the Chicken Shop Date interview show.
-
-Key terms: brand refresh — an update to a brand's look without fully replacing it; minimal — using very few elements, plain and simple
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>IKEA's 2027 colour of the year</title>
-<link>https://www.dezeen.com/2026/11/23/ikeas-color-of-the-year-2027-wild-fig/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/23/ikeas-color-of-the-year-2027-wild-fig/</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>IKEA has named a colour of the year for 2027, which the headline says unexpectedly fits in.
-
-Key terms: colour of the year — a shade a company picks to represent the coming year's trends; palette — a set of colours used together
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Sturdy designs J Cole's neoclassical stage set</title>
-<link>https://www.dezeen.com/2026/11/23/sturdy-j-cole-the-fall-off-world-tour-set-design/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/23/sturdy-j-cole-the-fall-off-world-tour-set-design/</guid>
-<pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Design studio Sturdy has created a stage set for J Cole's tour based on a neoclassical landmark from the rapper's hometown.
-
-Key terms: set design — creating the scenery and structures on a stage; neoclassical — a style copying ancient Greek and Roman buildings
-
-Source: Dezeen</description>
 </item>
 <item>
 <title>22 nov. : Ukraine, Ruffin se retire, départ de Lagarde</title>
