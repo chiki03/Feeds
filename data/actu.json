@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-02",
+    "added": "2026-12-02T05:49:43Z",
+    "title": "2 déc. : frappes sur Kiev, Warren Buffett, UDC",
+    "lede": "La Russie frappe Kiev en plein jour tandis que Washington évoque des progrès dans les pourparlers, le monde de la finance salue la mémoire de Warren Buffett, et en Suisse le ticket de l'UDC pour le Conseil fédéral peine à convaincre.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "La Russie a frappé l'Ukraine en plein jour : au moins cinq personnes ont été tuées à Kiev.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261201-la-russie-frappe-l-ukraine-en-plein-jour-au-moins-cinq-morts-%C3%A0-kiev"
+          },
+          {
+            "text": "Les alliés occidentaux de l'Ukraine envisagent d'arraisonner davantage de pétroliers russes, afin de perturber la « flotte fantôme » de Moscou.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261201-ukraine-russie-en-direct-volodymyr-zelensky-rencontre-commandant-supreme-otan-europe"
+          },
+          {
+            "text": "L'émissaire américain Jared Kushner fait état de « progrès très positifs » dans les pourparlers de paix sur l'Ukraine.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks"
+          },
+          {
+            "text": "Le nouveau budget russe consacre à la guerre en Ukraine 35 % des dépenses, un record.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/01/nouveau-budget-russe-35-des-depenses-record-pour-la-guerre-en-ukraine"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Primaire du centre et de la droite : les candidats ne parviennent pas à s'entendre, et « les divergences demeurent », déplore le président du Sénat Gérard Larcher.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher"
+          },
+          {
+            "text": "Après l'accord entre La France insoumise et Les Écologistes pour 2027, France 24 se demande si les concessions faites sur la politique internationale seront respectées.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier"
+          },
+          {
+            "text": "Robert Ménard a été condamné pour avoir refusé de marier un ressortissant algérien visé par une OQTF.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/01/robert-menard-condamne-pour-avoir-refuse-de-marier-un-ressortissant-algerien-sous-oqtf"
+          },
+          {
+            "text": "Fonctionnaires et salariés du privé se sont de nouveau mobilisés pour obtenir de meilleurs salaires.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261201-fonctionnaires-et-salari%C3%A9s-du-priv%C3%A9-se-mobilisent-pour-de-meilleurs-salaires"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Succession de Guy Parmelin : selon un sondage de 20 Minuten et Tamedia, deux tiers des personnes interrogées souhaiteraient un autre candidat que Thomas Aeschi et Michael Graber, les deux candidats officiels de l'UDC.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Ce ticket composé de deux Alémaniques a provoqué une dizaine de démissions au sein de l'UDC vaudoise, selon la section cantonale.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Le PLR recommande d'élire l'un des deux candidats officiels de l'UDC et attend du futur élu qu'il respecte le principe de collégialité.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "À Lugano, un centre d'opérations tactiques dirigé par la police tessinoise gère depuis mardi la sécurité de la conférence ministérielle de l'OSCE.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "L'investisseur américain Warren Buffett, figure légendaire de la finance qui a dirigé Berkshire Hathaway pendant des décennies, est mort à 96 ans.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway"
+          },
+          {
+            "text": "Dans la zone euro, l'inflation a ralenti en novembre, à 3,7 % sur un an.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261201-zone-euro-l-inflation-ralentit-en-novembre-%C3%A0-3-7-sur-un-an-1"
+          },
+          {
+            "text": "En Suisse, les immatriculations de voitures électriques ont bondi de 52,5 % en novembre, alors que le total des nouvelles immatriculations a aussi progressé.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Après deux années de recul, la situation des PME horlogères suisses plutôt haut de gamme s'est stabilisée en 2026, selon un baromètre présenté à Neuchâtel.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "arraisonner",
+        "arrêter et contrôler un navire en mer"
+      ],
+      [
+        "une flotte fantôme",
+        "des navires aux propriétaires opaques utilisés pour contourner des sanctions"
+      ],
+      [
+        "une primaire",
+        "une élection interne qui désigne le candidat d'un camp politique"
+      ],
+      [
+        "une OQTF",
+        "une obligation de quitter le territoire français, décidée par l'administration"
+      ],
+      [
+        "la collégialité",
+        "en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix"
+      ],
+      [
+        "une immatriculation",
+        "l'enregistrement officiel d'un véhicule, qui lui donne sa plaque"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-01",
     "added": "2026-12-01T05:43:32Z",
     "title": "1er déc. : Sarkozy, Estonie, Clariant",
@@ -2679,140 +2813,6 @@
       [
         "comparaître",
         "se présenter devant un tribunal"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "added": "2026-11-11T05:44:14Z",
-    "title": "11 nov. : Abou Dhabi, Riner et Zemmour, OIT",
-    "lede": "Les pourparlers entre l'Ukraine et la Russie se poursuivent à Abou Dhabi, la course à la présidentielle française s'anime avec Teddy Riner et Éric Zemmour, et à Genève le personnel de l'OIT se mobilise contre les coupes.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Ukraine-Russie : la première journée de pourparlers à Abou Dhabi, sous médiation américaine, a été « constructive » et « substantielle », selon Volodymyr Zelensky. Les discussions se poursuivent ce mercredi.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261110-en-direct-ukraine-russie-negociations-directes-abu-dhabi-%C3%A9mirats-witkoff-kushner"
-          },
-          {
-            "text": "Selon Washington, Kyiv et Moscou feraient preuve d'une « légère flexibilité territoriale ». Les États-Unis plaident aussi pour un « nouveau » cadre de sécurité avec l'Europe.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/10/guerre-en-ukraine-kyiv-et-moscou-montreraient-une-legere-flexibilite-territoriale-selon-wa"
-          },
-          {
-            "text": "Le Royaume-Uni a arrêté un militaire américain soupçonné d'espionnage au profit de la Russie.",
-            "source": "France 24",
-            "link": "https://france24.com/fr/europe/20261110-royaume-uni-arrete-militaire-americain-soup%C3%A7onne-espionnage-russie"
-          },
-          {
-            "text": "L'Union européenne veut qu'il soit plus facile de désactiver les fonctions jugées addictives des applications.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261111-eu-to-make-addictive-app-features-easier-to-switch-off"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Le champion olympique de judo Teddy Riner se lance dans la course à la présidentielle de 2027. Selon un sondage, 22 % des électeurs seraient « prêts » à voter pour lui.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261110-22-des-%C3%A9lecteurs-seraient-pr%C3%AAts-%C3%A0-voter-pour-teddy-riner-en-2027-selon-un-sondage"
-          },
-          {
-            "text": "Éric Zemmour confirme sa candidature à la présidentielle, affirmant vouloir « enrayer le déclin ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261110-%C3%A9ric-zemmour-confirme-candidature-pr%C3%A9sidentielle-enrayer-d%C3%A9clin"
-          },
-          {
-            "text": "Le Rassemblement national tient une piste à l'étranger pour financer sa campagne présidentielle ; selon France 24, deux banques européennes envisagent un prêt d'environ 10 millions d'euros.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/10/presidentielle-le-rn-tient-enfin-une-piste-a-letranger-pour-financer-sa-campagne"
-          },
-          {
-            "text": "Nouvelle journée de mobilisation dans l'éducation, avec des blocages de lycées. Emmanuel Macron a apporté son soutien à une élue atteinte par une bouteille d'essence.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/10/on-ne-se-bat-pas-que-pour-nous-les-lyceens-de-nouveau-dans-la-rue-pour-accentuer-la-pressi"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Genève : près de 300 employés et retraités de l'Organisation internationale du travail (OIT) ont manifesté dans les locaux de l'organisation contre les coupes budgétaires, avec le soutien des syndicats genevois.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Une manifestation contre l'austérité est prévue à Genève le 14 novembre.",
-            "source": "Tribune de Genève",
-            "link": "https://www.tdg.ch/geneve-une-manifestation-contre-lausterite-le-14-novembre-216505642700"
-          },
-          {
-            "text": "La semaine de 45 heures au lieu de 50 pour le personnel infirmier reste dans la course : le Conseil national s'y oppose, mais une commission recommande au Conseil des États de la soutenir.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Une cinquantaine de personnes ont manifesté à Berne contre les coupes annoncées par le Conseil fédéral dans l'offre internationale de la SSR, dont Swissinfo.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "Les Bourses européennes ont terminé la séance de mardi majoritairement en petite hausse.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261110-les-bourses-europ%C3%A9ennes-terminent-majoritairement-en-petite-hausse"
-          },
-          {
-            "text": "Grèves en Europe : selon une analyse, c'est l'Allemagne qui en paierait la plus grosse facture.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/10/greves-en-europe-lallemagne-paierait-la-plus-grosse-facture"
-          },
-          {
-            "text": "Kyriakos Pierrakakis s'est exprimé sur la flambée des prix et sur la succession de Christine Lagarde à la tête de la BCE.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/10/europe-today-pierrakakis-sur-la-flambee-des-prix-et-la-succession-de-lagarde"
-          },
-          {
-            "text": "La Chine a dépassé dès octobre la barre des 1 000 milliards de dollars d'excédent commercial sur l'année.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261110-la-chine-passe-la-marque-des-1-000-milliards-de-dollars-d-exc%C3%A9dent-commercial-d%C3%A8s-octobre"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "l'austérité",
-        "une politique de réduction stricte des dépenses publiques"
-      ],
-      [
-        "une coupe budgétaire",
-        "une réduction des moyens financiers accordés"
-      ],
-      [
-        "se porter candidat",
-        "se présenter officiellement à une élection"
-      ],
-      [
-        "un sondage",
-        "une enquête d'opinion auprès d'un échantillon de personnes"
-      ],
-      [
-        "la flexibilité",
-        "la capacité à faire des concessions, à s'adapter"
-      ],
-      [
-        "payer la facture",
-        "supporter le coût d'une situation"
       ]
     ]
   }
