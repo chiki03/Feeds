@@ -1,5 +1,113 @@
 [
   {
+    "title": "Designing real-time, first-person interfaces",
+    "link": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "A piece by Luke Wroblewski about real-time, first-person user interfaces, picked by Sidebar.",
+    "terms": [
+      [
+        "real-time",
+        "happening instantly, as events occur"
+      ],
+      [
+        "first-person",
+        "seen from the user's own point of view"
+      ]
+    ],
+    "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Treat your AI model as a dependency",
+    "link": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "An essay arguing that the AI model a product relies on should be treated as a dependency, picked by Sidebar.",
+    "terms": [
+      [
+        "dependency",
+        "something your product needs from outside in order to work"
+      ],
+      [
+        "vendor lock-in",
+        "being stuck with one supplier because switching is hard"
+      ]
+    ],
+    "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Bullish on human intelligence",
+    "link": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "A blog post expressing optimism about the value of human intelligence, picked by Sidebar.",
+    "terms": [
+      [
+        "bullish",
+        "confident that something will grow or succeed"
+      ],
+      [
+        "optimism",
+        "a hopeful belief that things will go well"
+      ]
+    ],
+    "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Agenti-quette: manners for AI agents",
+    "link": "https://www.agentiquette.dev/",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "A site called Agenti-quette, a play on 'etiquette' for AI agents, picked by Sidebar.",
+    "terms": [
+      [
+        "etiquette",
+        "the accepted rules of polite behaviour"
+      ],
+      [
+        "portmanteau",
+        "a word made by blending two words together"
+      ]
+    ],
+    "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Dezeen Showroom picks: magnetic-bulb lamp and more",
+    "link": "https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026",
+    "source": "Dezeen",
+    "date": "2026-12-02",
+    "summary": "Dezeen's newsletter of new product releases from its Showroom, led by a lamp whose bulbs attach with magnets.",
+    "terms": [
+      [
+        "product release",
+        "the launch of a new item for sale"
+      ],
+      [
+        "magnetic",
+        "able to stick to metal using a magnet's pull"
+      ]
+    ],
+    "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Xing Xiong interviewed for Dezeen's 20x20",
+    "link": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong",
+    "source": "Dezeen",
+    "date": "2026-12-02",
+    "summary": "An interview with Xing Xiong, published as part of Dezeen's 20x20 interview project and linked to architect Ma Yansong.",
+    "terms": [
+      [
+        "interview series",
+        "a set of conversations published one after another under one name"
+      ],
+      [
+        "practice",
+        "an architect's or designer's professional studio"
+      ]
+    ],
+    "added": "2026-12-03T05:51:51Z"
+  },
+  {
     "title": "Who draws the frames in between?",
     "link": "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe",
     "source": "UX Collective",
@@ -70,6 +178,24 @@
         "systems that help people find their way around a place"
       ]
     ]
+  },
+  {
+    "title": "WePresent on how brands can back creativity",
+    "link": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
+    "source": "It's Nice That",
+    "date": "2026-12-01",
+    "summary": "WePresent shares lessons on how brands can genuinely invest in creativity, illustrated through six of its projects.",
+    "terms": [
+      [
+        "authentically",
+        "in a real and sincere way, not just for show"
+      ],
+      [
+        "publication",
+        "a magazine, book or website that publishes work"
+      ]
+    ],
+    "added": "2026-12-03T05:51:51Z"
   },
   {
     "title": "Design Doha Biennial aims to energise the city",
@@ -950,132 +1076,6 @@
       [
         "pipeline",
         "a chain of automated steps that turns input into output"
-      ]
-    ]
-  },
-  {
-    "title": "New York's new November design week",
-    "link": "https://www.dezeen.com/2026/11/24/new-york-design-events-november-2026/",
-    "source": "Dezeen",
-    "date": "2026-11-24",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "Dezeen reports from a new design week held in New York in November.",
-    "terms": [
-      [
-        "design week",
-        "a festival of exhibitions and events about design in one city"
-      ],
-      [
-        "showcase",
-        "an event that presents new work to the public"
-      ]
-    ]
-  },
-  {
-    "title": "Burberry builds V&A Christmas tree from scrap",
-    "link": "https://www.dezeen.com/2026/11/24/va-christmas-tree-burberry",
-    "source": "Dezeen",
-    "date": "2026-11-24",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "Burberry made a sculptural Christmas tree for the V&A museum from biscuit-tin lids, horse brasses and scrap metal.",
-    "terms": [
-      [
-        "sculptural",
-        "shaped like a work of sculpture"
-      ],
-      [
-        "salvaged",
-        "rescued from waste and reused"
-      ]
-    ]
-  },
-  {
-    "title": "Patterned pavilion for Gerhard Richter in Doha",
-    "link": "https://www.dezeen.com/2026/11/24/gerhard-richters-doha-pavilion-selldorf-architects/",
-    "source": "Dezeen",
-    "date": "2026-11-24",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "A gallery in Doha designed by artist Gerhard Richter with Selldorf Architects is wrapped in strong physical patterns.",
-    "terms": [
-      [
-        "pavilion",
-        "a small, often standalone building for display"
-      ],
-      [
-        "facade",
-        "the outer face of a building"
-      ]
-    ]
-  },
-  {
-    "title": "Five key projects by Kuma&Elsa",
-    "link": "https://www.dezeen.com/2026/11/24/kumaelsa-key-projects-dezeen-awards-emerging-architect/",
-    "source": "Dezeen",
-    "date": "2026-11-24",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "A look at five important projects by Kuma&Elsa, winners of a Dezeen Awards prize for emerging architects.",
-    "terms": [
-      [
-        "emerging",
-        "new and starting to become known"
-      ],
-      [
-        "portfolio",
-        "a collection of someone's work"
-      ]
-    ]
-  },
-  {
-    "title": "Dezeen Awards 2026 party in London",
-    "link": "https://www.dezeen.com/2026/11/24/dezeen-awards-2026-party-london/",
-    "source": "Dezeen",
-    "date": "2026-11-24",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "Architects and designers gathered in London to celebrate at the Dezeen Awards 2026 party.",
-    "terms": [
-      [
-        "ceremony",
-        "a formal event marking an occasion"
-      ],
-      [
-        "accolade",
-        "an award or expression of praise"
-      ]
-    ]
-  },
-  {
-    "title": "Jake Hollings draws with scissors",
-    "link": "https://www.itsnicethat.com/articles/jake-hollings-drawing-with-scissors-art-discover-241126",
-    "source": "It's Nice That",
-    "date": "2026-11-24",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "After a hand operation got in the way of his usual style, artist Jake Hollings changed how he makes work.",
-    "terms": [
-      [
-        "cut-out",
-        "a shape cut from paper or card"
-      ],
-      [
-        "setback",
-        "a problem that slows your progress"
-      ]
-    ]
-  },
-  {
-    "title": "Base Design refreshes Visa's global identity",
-    "link": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
-    "source": "It's Nice That",
-    "date": "2026-11-24",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "Base Design has refreshed Visa's global brand identity, adding a new symbol and a new typeface.",
-    "terms": [
-      [
-        "brand refresh",
-        "an update to a brand's look without a full redesign"
-      ],
-      [
-        "typeface",
-        "a family of letter designs"
       ]
     ]
   }

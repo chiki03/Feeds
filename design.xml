@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 05:49:36 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 05:52:02 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>3 déc. : frappes sur Kiev, Otan, nucléaire</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-03.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-03.html</guid>
-<pubDate>Thu, 03 Dec 2026 05:50:32 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 05:52:51 +0000</pubDate>
 <category>Le point du jour</category>
 <description>De nouvelles frappes russes font au moins 17 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev, l'Otan se réunit à Bruxelles sur fond de divisions, et Emmanuel Macron doit annoncer huit nouveaux réacteurs nucléaires.
 
@@ -43,10 +43,58 @@ SUISSE
 Mots clés : une attaque hybride — une agression qui mêle moyens non militaires (cyberattaques, désinformation, sabotage) pour déstabiliser un pays ; durcir — rendre plus strict, plus sévère ; un réacteur nucléaire — l'installation où se produit la réaction qui fournit l'énergie d'une centrale nucléaire ; plafonner les prix — fixer un niveau maximal que les prix ne peuvent pas dépasser ; percer dans les sondages — progresser nettement et soudainement dans les intentions de vote ; un homologue — une personne qui occupe la même fonction dans un autre pays ou une autre organisation</description>
 </item>
 <item>
+<title>Designing real-time, first-person interfaces</title>
+<link>https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces</link>
+<guid isPermaLink="true">https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces</guid>
+<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
+<category>Sidebar</category>
+<description>A piece by Luke Wroblewski about real-time, first-person user interfaces, picked by Sidebar.
+
+Key terms: real-time — happening instantly, as events occur; first-person — seen from the user's own point of view
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Treat your AI model as a dependency</title>
+<link>https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html</link>
+<guid isPermaLink="true">https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html</guid>
+<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
+<category>Sidebar</category>
+<description>An essay arguing that the AI model a product relies on should be treated as a dependency, picked by Sidebar.
+
+Key terms: dependency — something your product needs from outside in order to work; vendor lock-in — being stuck with one supplier because switching is hard
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Bullish on human intelligence</title>
+<link>https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html</link>
+<guid isPermaLink="true">https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html</guid>
+<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
+<category>Sidebar</category>
+<description>A blog post expressing optimism about the value of human intelligence, picked by Sidebar.
+
+Key terms: bullish — confident that something will grow or succeed; optimism — a hopeful belief that things will go well
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Agenti-quette: manners for AI agents</title>
+<link>https://www.agentiquette.dev/</link>
+<guid isPermaLink="true">https://www.agentiquette.dev/</guid>
+<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
+<category>Sidebar</category>
+<description>A site called Agenti-quette, a play on 'etiquette' for AI agents, picked by Sidebar.
+
+Key terms: etiquette — the accepted rules of polite behaviour; portmanteau — a word made by blending two words together
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>2 déc. : frappes sur Kiev, Warren Buffett, UDC</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-02.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-02.html</guid>
-<pubDate>Wed, 02 Dec 2026 05:57:45 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La Russie frappe Kiev en plein jour tandis que Washington évoque des progrès dans les pourparlers, le monde de la finance salue la mémoire de Warren Buffett, et en Suisse le ticket de l'UDC pour le Conseil fédéral peine à convaincre.
 
@@ -75,6 +123,30 @@ SUISSE
 • Après deux années de recul, la situation des PME horlogères suisses plutôt haut de gamme s'est stabilisée en 2026, selon un baromètre présenté à Neuchâtel. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : arraisonner — arrêter et contrôler un navire en mer ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; une primaire — une élection interne qui désigne le candidat d'un camp politique ; une OQTF — une obligation de quitter le territoire français, décidée par l'administration ; la collégialité — en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix ; une immatriculation — l'enregistrement officiel d'un véhicule, qui lui donne sa plaque</description>
+</item>
+<item>
+<title>Dezeen Showroom picks: magnetic-bulb lamp and more</title>
+<link>https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026</guid>
+<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen's newsletter of new product releases from its Showroom, led by a lamp whose bulbs attach with magnets.
+
+Key terms: product release — the launch of a new item for sale; magnetic — able to stick to metal using a magnet's pull
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Xing Xiong interviewed for Dezeen's 20x20</title>
+<link>https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong</guid>
+<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>An interview with Xing Xiong, published as part of Dezeen's 20x20 interview project and linked to architect Ma Yansong.
+
+Key terms: interview series — a set of conversations published one after another under one name; practice — an architect's or designer's professional studio
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Who draws the frames in between?</title>
@@ -163,6 +235,18 @@ IA ET SANTÉ
 • L'Europe mise sur la santé numérique, mais Euronews se demande si les patients en profitent réellement. (Euronews: https://fr.euronews.com/2026/11/25/europe-mise-sur-la-sante-numerique-mais-les-patients-en-profitent-ils)
 
 Mots clés : un pourvoi en cassation — un recours devant la plus haute juridiction, qui vérifie l'application du droit ; une peine ferme — une peine de prison qui doit réellement être exécutée, sans sursis ; s'ingérer — se mêler des affaires d'autrui sans y être invité ; un sabotage — une action secrète visant à détruire ou à empêcher un fonctionnement ; un ticket — en Suisse, la liste des candidats proposés par un parti pour une élection ; le déclassement — le sentiment de perdre sa position sociale ; un auto-diagnostic — le fait d'identifier soi-même sa maladie, sans passer par un médecin</description>
+</item>
+<item>
+<title>WePresent on how brands can back creativity</title>
+<link>https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226</guid>
+<pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>WePresent shares lessons on how brands can genuinely invest in creativity, illustrated through six of its projects.
+
+Key terms: authentically — in a real and sincere way, not just for show; publication — a magazine, book or website that publishes work
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>Design Doha Biennial aims to energise the city</title>
@@ -988,90 +1072,6 @@ Source: It's Nice That</description>
 Key terms: pixel grid — the grid of screen pixels icons are aligned to; pipeline — a chain of automated steps that turns input into output
 
 Source: Sidebar</description>
-</item>
-<item>
-<title>New York's new November design week</title>
-<link>https://www.dezeen.com/2026/11/24/new-york-design-events-november-2026/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/24/new-york-design-events-november-2026/</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Dezeen reports from a new design week held in New York in November.
-
-Key terms: design week — a festival of exhibitions and events about design in one city; showcase — an event that presents new work to the public
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Burberry builds V&amp;A Christmas tree from scrap</title>
-<link>https://www.dezeen.com/2026/11/24/va-christmas-tree-burberry</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/24/va-christmas-tree-burberry</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Burberry made a sculptural Christmas tree for the V&amp;A museum from biscuit-tin lids, horse brasses and scrap metal.
-
-Key terms: sculptural — shaped like a work of sculpture; salvaged — rescued from waste and reused
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Patterned pavilion for Gerhard Richter in Doha</title>
-<link>https://www.dezeen.com/2026/11/24/gerhard-richters-doha-pavilion-selldorf-architects/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/24/gerhard-richters-doha-pavilion-selldorf-architects/</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A gallery in Doha designed by artist Gerhard Richter with Selldorf Architects is wrapped in strong physical patterns.
-
-Key terms: pavilion — a small, often standalone building for display; facade — the outer face of a building
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Five key projects by Kuma&amp;Elsa</title>
-<link>https://www.dezeen.com/2026/11/24/kumaelsa-key-projects-dezeen-awards-emerging-architect/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/24/kumaelsa-key-projects-dezeen-awards-emerging-architect/</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A look at five important projects by Kuma&amp;Elsa, winners of a Dezeen Awards prize for emerging architects.
-
-Key terms: emerging — new and starting to become known; portfolio — a collection of someone's work
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Dezeen Awards 2026 party in London</title>
-<link>https://www.dezeen.com/2026/11/24/dezeen-awards-2026-party-london/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/24/dezeen-awards-2026-party-london/</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Architects and designers gathered in London to celebrate at the Dezeen Awards 2026 party.
-
-Key terms: ceremony — a formal event marking an occasion; accolade — an award or expression of praise
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Jake Hollings draws with scissors</title>
-<link>https://www.itsnicethat.com/articles/jake-hollings-drawing-with-scissors-art-discover-241126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/jake-hollings-drawing-with-scissors-art-discover-241126</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>After a hand operation got in the way of his usual style, artist Jake Hollings changed how he makes work.
-
-Key terms: cut-out — a shape cut from paper or card; setback — a problem that slows your progress
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Base Design refreshes Visa's global identity</title>
-<link>https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>Base Design has refreshed Visa's global brand identity, adding a new symbol and a new typeface.
-
-Key terms: brand refresh — an update to a brand's look without a full redesign; typeface — a family of letter designs
-
-Source: It's Nice That</description>
 </item>
 <item>
 <title>23 nov. : Ukraine, enquête RN, ticket UDC</title>
