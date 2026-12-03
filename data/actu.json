@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-03",
+    "added": "2026-12-03T05:49:32Z",
+    "title": "3 déc. : frappes sur Kiev, Otan, nucléaire",
+    "lede": "De nouvelles frappes russes font au moins 17 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev, l'Otan se réunit à Bruxelles sur fond de divisions, et Emmanuel Macron doit annoncer huit nouveaux réacteurs nucléaires.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Ukraine : au moins 17 personnes ont été tuées dans des frappes russes, et l'ambassade d'Allemagne à Kiev a été endommagée ; un drone russe s'est écrasé à proximité.",
+            "source": "France 24",
+            "link": "https://france24.com/fr/europe/20261202-ukraine-17-personnes-tu%C3%A9es-dans-des-frappes-russes-l-ambassade-d-allemagne-endommag%C3%A9e"
+          },
+          {
+            "text": "La Russie affirme avoir abattu 852 drones ukrainiens et poursuit ses frappes, qui ont fait au moins six morts.",
+            "source": "France 24",
+            "link": "https://france24.com/fr/europe/20261202-la-russie-continue-ses-frappes-et-dit-avoir-abattu-852-drones-ukrainiens"
+          },
+          {
+            "text": "Réunion de l'Otan à Bruxelles : les alliés affichent des divisions sur l'Ukraine, tandis que l'UE conclut un accord sur les réseaux et donne son feu vert à l'entrée de Chypre dans Schengen.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/02/otan-a-bruxelles-divisions-sur-lukraine-accord-ue-sur-les-reseaux-et-feu-vert-a-chypre-sch"
+          },
+          {
+            "text": "Le secrétaire d'État américain Marco Rubio avertit que la guerre risque de déborder au-delà des frontières ukrainiennes, alors que la Pologne demande à l'Otan de pouvoir abattre des missiles.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+          },
+          {
+            "text": "Face aux attaques hybrides, l'Union européenne veut durcir les conditions d'octroi des visas aux ressortissants russes.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/02/face-aux-attaques-hybrides-lue-veut-durcir-les-visas-pour-les-russes"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Nucléaire : Emmanuel Macron doit annoncer la construction de huit nouveaux réacteurs.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/02/nucleaire-emmanuel-macron-va-annoncer-la-construction-de-huit-nouveaux-reacteurs"
+          },
+          {
+            "text": "En baisse dans les sondages, Gabriel Attal a présenté sa « vision pour la France » en vue de la présidentielle.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle"
+          },
+          {
+            "text": "À droite et au centre, la pression monte pour désigner un candidat commun d'ici janvier, alors que le maire de Cannes David Lisnard perce dans un nouveau sondage.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261202-pr%C3%A9sidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier"
+          },
+          {
+            "text": "Interrogé sur un éventuel retour à l'Élysée, Emmanuel Macron ne dit pas non, tout en ignorant s'il sera « la bonne personne au bon moment ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261202-retour-%C3%A0-l-%C3%A9lys%C3%A9e-macron-ne-dit-pas-non-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Bâle-Ville a fêté Katja Christ (PVL), nouvelle présidente du Conseil national, ainsi que Werner Salzmann (UDC/BE), nouveau président du Conseil des États.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Avant une réunion ministérielle de l'OSCE, le conseiller fédéral Ignazio Cassis s'est entretenu au téléphone avec son homologue russe Sergueï Lavrov.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Succession de Guy Parmelin : le conseiller national Roger Köppel s'inquiète du cap pris par l'UDC.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/succession-parmelin-roger-koppel-s-inquiete-du-cap-de-l-udc-29433637.html"
+          },
+          {
+            "text": "Genève : après un car-jacking mercredi matin, la police a arrêté un suspect une vingtaine de minutes plus tard et retrouvé le véhicule.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "En Suisse, les prix des carburants ont baissé en novembre par rapport à octobre, mais la hausse sur un an reste importante, selon l'Office fédéral de la statistique.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Le fabricant de batteries Leclanché reste silencieux sur son avenir, alors que son directeur avait fixé fin novembre comme échéance pour y voir clair.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "L'Allemagne va plafonner les prix du carburant en 2027, mais une hausse à la pompe reste possible.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/02/allemagne-plafonnement-des-prix-du-carburant-en-2027-mais-hausse-possible-a-la-pompe"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "une attaque hybride",
+        "une agression qui mêle moyens non militaires (cyberattaques, désinformation, sabotage) pour déstabiliser un pays"
+      ],
+      [
+        "durcir",
+        "rendre plus strict, plus sévère"
+      ],
+      [
+        "un réacteur nucléaire",
+        "l'installation où se produit la réaction qui fournit l'énergie d'une centrale nucléaire"
+      ],
+      [
+        "plafonner les prix",
+        "fixer un niveau maximal que les prix ne peuvent pas dépasser"
+      ],
+      [
+        "percer dans les sondages",
+        "progresser nettement et soudainement dans les intentions de vote"
+      ],
+      [
+        "un homologue",
+        "une personne qui occupe la même fonction dans un autre pays ou une autre organisation"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-02",
     "added": "2026-12-02T05:49:43Z",
     "title": "2 déc. : frappes sur Kiev, Warren Buffett, UDC",
@@ -2679,140 +2813,6 @@
       [
         "démissionner",
         "quitter volontairement ses fonctions"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "added": "2026-11-12T05:44:45Z",
-    "title": "12 nov. : prisonniers, primaire à droite, Moody's",
-    "lede": "Les pourparlers d'Abou Dhabi s'achèvent sur un vaste échange de prisonniers entre l'Ukraine et la Russie, Bruno Retailleau propose une primaire de la droite et du centre, et Moody's abaisse sa prévision de croissance pour la France.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Ukraine-Russie : après deux jours de pourparlers à Abou Dhabi, les deux pays ont acté un échange massif de prisonniers.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261111-ukraine-russie-un-%C3%A9change-massif-de-prisonniers-act%C3%A9-apr%C3%A8s-deux-jours-de-pourparlers"
-          },
-          {
-            "text": "Après ces discussions, les émissaires américains doivent rencontrer Vladimir Poutine et Volodymyr Zelensky.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/europe/20261112-live-us-envoys-to-meet-putin-and-zelensky-after-abu-dhabi-talks"
-          },
-          {
-            "text": "Kaja Kallas, cheffe de la diplomatie européenne, affirme que les États-Unis « ne peuvent pas négocier au nom » de l'UE sur une levée des sanctions contre la Russie.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/tv-shows/talking-europe/20261111-exclusive-eu-s-kallas-says-us-can-t-negotiate-on-our-behalf-on-lifting-russia-sanctions"
-          },
-          {
-            "text": "La Russie annonce la mort « soudaine » de son ambassadeur aux États-Unis, Alexandre Darchiev, à 66 ans.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/11/lambassadeur-russe-aux-etats-unis-alexandre-darchiev-meurt-a-66-ans"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Bruno Retailleau propose d'organiser une primaire de la droite et du centre les 31 janvier et 7 février, en vue de la présidentielle.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261111-bruno-retailleau-propose-une-primaire-de-la-droite-et-du-centre-les-31-janvier-et-7-f%C3%A9vrier"
-          },
-          {
-            "text": "Commémorations du 11-Novembre : Emmanuel Macron, Marine Le Pen et Jean-Luc Mélenchon ont rendu hommage, entre mémoire nationale et pacifisme.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/11/11-novembre-entre-memoire-nationale-et-pacifisme-les-hommages-de-macron-le-pen-et-melencho"
-          },
-          {
-            "text": "L'Iran rejette les accusations de la France, qui lui attribue les cyberattaques visant des réfrigérateurs.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/11/iran-rejette-les-accusations-francaises-sur-les-cyberattaques-de-frigos"
-          },
-          {
-            "text": "La Russie interdit d'entrée sur son territoire deux parlementaires et deux journalistes français.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/europe/20261111-russia-bans-two-french-lawmakers-and-two-journalists-from-entry"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Tribunal fédéral : le juge Yves Donzallaz retire sa candidature, et la juge Beatrice van de Graaf est proposée à la réélection par la commission compétente.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Fribourg : six candidats s'affronteront le 29 novembre au deuxième tour de l'élection au Conseil d'État, pour quatre sièges à pourvoir.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Le conseiller national vaudois Michaël Buffat (UDC) comparaîtra le 23 novembre devant le Tribunal correctionnel d'Yverdon ; il est accusé de violences conjugales envers son ex-compagne.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Lausanne : une centaine de personnes ont manifesté devant le siège des Retraites populaires pour réclamer des placements plus responsables et plus transparents.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "L'agence Moody's abaisse à 0,2 % sa prévision de croissance pour la France en 2026.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261111-france-2026-growth-forecast-cut-to-0-2-by-moody-s"
-          },
-          {
-            "text": "Les Bourses européennes ont terminé la séance de mercredi en hausse.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261111-les-bourses-europ%C3%A9ennes-terminent-en-hausse"
-          },
-          {
-            "text": "Influenceurs, IA, « dark patterns » : l'UE veut mieux protéger les consommateurs contre les pièges du numérique.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261111-l-ue-veut-prot%C3%A9ger-les-consommateurs-des-pi%C3%A8ges-du-num%C3%A9rique"
-          },
-          {
-            "text": "L'Allemagne va constituer une réserve stratégique de gaz pour faire face aux situations d'urgence.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261111-germany-to-create-strategic-gas-reserve-to-guard-against-emergencies"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "un échange de prisonniers",
-        "la libération réciproque de détenus entre deux camps"
-      ],
-      [
-        "une primaire",
-        "un vote organisé pour désigner le candidat unique d'un camp politique"
-      ],
-      [
-        "lever des sanctions",
-        "supprimer des mesures de pression économiques ou politiques"
-      ],
-      [
-        "une prévision de croissance",
-        "une estimation de l'évolution future de l'activité économique"
-      ],
-      [
-        "interdire d'entrée",
-        "refuser à quelqu'un l'accès au territoire d'un pays"
-      ],
-      [
-        "comparaître",
-        "se présenter devant un tribunal"
       ]
     ]
   }
