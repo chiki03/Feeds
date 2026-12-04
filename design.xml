@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 05:44:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 05:51:22 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>4 déc. : Kiev, dissuasion nucléaire, Meta</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-04.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-04.html</guid>
-<pubDate>Fri, 04 Dec 2026 05:44:59 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 05:52:22 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Nouvelles frappes meurtrières sur Kiev et tensions diplomatiques avec Moscou, Paris et Copenhague renforcent leur coopération sur la dissuasion nucléaire, et Bruxelles met Meta sous pression.
 
@@ -43,10 +43,58 @@ SUISSE
 Mots clés : convoquer un ambassadeur — l'appeler officiellement pour lui signifier un mécontentement ; la dissuasion nucléaire — la menace d'une riposte atomique pour empêcher une attaque ; une minorité de blocage — un groupe assez nombreux pour empêcher l'adoption d'une décision ; un hypertrucage — une image ou vidéo truquée par l'intelligence artificielle ; anticyclique — qui agit à contre-courant de la conjoncture économique ; un ralliement — le fait de rejoindre un camp ou un candidat</description>
 </item>
 <item>
+<title>Why deleting designs is the key skill</title>
+<link>https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion</link>
+<guid isPermaLink="true">https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion</guid>
+<pubDate>Fri, 04 Dec 2026 05:51:22 +0000</pubDate>
+<category>Sidebar</category>
+<description>An essay arguing that because AI can produce many interface options quickly, the most important design skill becomes deciding which ones to throw away. Picked by Sidebar.
+
+Key terms: discipline — a habit of control practised on purpose; curation — choosing carefully what to keep and show
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Allo, a friendly open-source typeface</title>
+<link>https://allo.joshpuckett.me/</link>
+<guid isPermaLink="true">https://allo.joshpuckett.me/</guid>
+<pubDate>Fri, 04 Dec 2026 05:51:22 +0000</pubDate>
+<category>Sidebar</category>
+<description>A free, open-source type family whose weight, roundness and optical size can be adjusted, and which also includes italics and icons. Picked by Sidebar.
+
+Key terms: typeface — a family of letters sharing one design; optical size — a font setting tuned for how large the text will appear
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Declare: a UI language for AI</title>
+<link>https://davidtemkin.github.io/declarelang/</link>
+<guid isPermaLink="true">https://davidtemkin.github.io/declarelang/</guid>
+<pubDate>Fri, 04 Dec 2026 05:51:22 +0000</pubDate>
+<category>Sidebar</category>
+<description>Introduces Declare, a small language for describing interfaces that people and AI can both use, meant to keep custom interactions alive beyond the prototype stage. Picked by Sidebar.
+
+Key terms: domain-specific language — a programming language made for one particular kind of task; prototype — an early test version of a product
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Soil, seeds and weather for AI agents</title>
+<link>https://infinitegarden.com/articles/soil-seeds-and-weather</link>
+<guid isPermaLink="true">https://infinitegarden.com/articles/soil-seeds-and-weather</guid>
+<pubDate>Fri, 04 Dec 2026 05:51:22 +0000</pubDate>
+<category>Sidebar</category>
+<description>A piece using a gardening metaphor to describe how an AI agent platform can be given limited memory, sensible starting assumptions and the ability to sense and respond. Picked by Sidebar.
+
+Key terms: metaphor — describing one thing in terms of another; bounded — kept within set limits
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>3 déc. : frappes sur Kiev, Otan, nucléaire</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-03.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-03.html</guid>
-<pubDate>Thu, 03 Dec 2026 05:52:51 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>De nouvelles frappes russes font au moins 17 morts en Ukraine et endommagent l'ambassade d'Allemagne à Kiev, l'Otan se réunit à Bruxelles sur fond de divisions, et Emmanuel Macron doit annoncer huit nouveaux réacteurs nucléaires.
 
@@ -75,6 +123,30 @@ SUISSE
 • L'Allemagne va plafonner les prix du carburant en 2027, mais une hausse à la pompe reste possible. (Euronews: https://fr.euronews.com/2026/12/02/allemagne-plafonnement-des-prix-du-carburant-en-2027-mais-hausse-possible-a-la-pompe)
 
 Mots clés : une attaque hybride — une agression qui mêle moyens non militaires (cyberattaques, désinformation, sabotage) pour déstabiliser un pays ; durcir — rendre plus strict, plus sévère ; un réacteur nucléaire — l'installation où se produit la réaction qui fournit l'énergie d'une centrale nucléaire ; plafonner les prix — fixer un niveau maximal que les prix ne peuvent pas dépasser ; percer dans les sondages — progresser nettement et soudainement dans les intentions de vote ; un homologue — une personne qui occupe la même fonction dans un autre pays ou une autre organisation</description>
+</item>
+<item>
+<title>Curator says Arab design has matured</title>
+<link>https://www.dezeen.com/2026/12/03/arab-design-now-2026/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/03/arab-design-now-2026/</guid>
+<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Noura Al Sayeh, curator of the Arab Design Now exhibition, says that Arab design has matured.
+
+Key terms: curator — the person who selects and organises an exhibition; mature — fully developed and confident
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Geometric odes to MetroCards and clocks</title>
+<link>https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226</guid>
+<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A profile of Amsterdam-based Brazilian graphic designer Estefan Richter, whose geometric work reimagines everyday objects like clocks, transit cards and road signs before they disappear. Projects include a zine made for his cat and a tribute to the retired MetroCard.
+
+Key terms: ode — a work created to praise or celebrate something; zine — a small, self-published magazine
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>Designing real-time, first-person interfaces</title>
@@ -157,6 +229,18 @@ SUISSE
 • Après deux années de recul, la situation des PME horlogères suisses plutôt haut de gamme s'est stabilisée en 2026, selon un baromètre présenté à Neuchâtel. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : arraisonner — arrêter et contrôler un navire en mer ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; une primaire — une élection interne qui désigne le candidat d'un camp politique ; une OQTF — une obligation de quitter le territoire français, décidée par l'administration ; la collégialité — en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix ; une immatriculation — l'enregistrement officiel d'un véhicule, qui lui donne sa plaque</description>
+</item>
+<item>
+<title>Choose your design inspiration with care</title>
+<link>https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset/</guid>
+<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Spanish designer Jaume Ramírez talks about expanding his Fragile lighting collection for Marset and his new book on how to design a lamp. He argues that designers should be selective about what inspires them, because it shows up in the object.
+
+Key terms: collection — a group of products designed as a set; inspiration — something that gives you ideas for creative work
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Dezeen Showroom picks: magnetic-bulb lamp and more</title>
@@ -990,46 +1074,10 @@ Key terms: italics — letters that slope to the right for emphasis; inverted �
 Source: It's Nice That</description>
 </item>
 <item>
-<title>The year the web industry gave up</title>
-<link>https://dbushell.com/2026/11/25/web-industry/</link>
-<guid isPermaLink="true">https://dbushell.com/2026/11/25/web-industry/</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>A web developer's essay, under the headline of the web industry giving up this year.
-
-Key terms: to give up — to stop trying; industry — all the companies and people doing one kind of work
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Writing about work when bosses read</title>
-<link>https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185</link>
-<guid isPermaLink="true">https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>An essay asking how honest writing about your job changes when the people reading it can hire or fire you.
-
-Key terms: candid — honest and direct, even when it is uncomfortable; self-censorship — holding back what you think out of fear of consequences
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Visa brand refresh spotlights progress</title>
-<link>https://www.creativereview.co.uk/visa-global-brand-refresh-base-design/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/visa-global-brand-refresh-base-design/</guid>
-<pubDate>Wed, 25 Nov 2026 05:47:16 +0000</pubDate>
-<category>Creative Review</category>
-<description>Creative Review covers Base Design's global brand refresh for Visa, framed around the idea of progress.
-
-Key terms: identity — the visual system that makes a brand recognisable; symbol — a simple mark that stands for a brand
-
-Source: Creative Review</description>
-</item>
-<item>
 <title>24 nov. : Ukraine-Libye, Congrès des maires, Nvidia</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-24.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-24.html</guid>
-<pubDate>Tue, 24 Nov 2026 06:01:00 +0000</pubDate>
+<pubDate>Tue, 24 Nov 2026 05:44:37 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Kiev revendique des frappes contre des navires russes au large de la Libye et appelle à des pourparlers de paix élargis, la France politique se tourne vers le Congrès des maires et 2027, tandis que les Vert-e-s lancent une candidate genevoise au Conseil fédéral.
 
@@ -1058,54 +1106,6 @@ SUISSE
 • Espagne : à l'approche du scrutin, la forte croissance économique du pays ne profite pas à tout le monde, selon France 24. (France 24 (EN): https://www.france24.com/en/live-news/20261124-living-less-well-spain-s-strong-growth-fails-to-benefit-all)
 
 Mots clés : déjouer les pronostics — faire mentir les prévisions, réussir alors qu'on était donné perdant ; une élection anticipée — un scrutin organisé avant la date normalement prévue ; être interpellé — être arrêté et emmené par la police pour être interrogé ; des stocks stratégiques — des réserves constituées par un État pour faire face à une pénurie ; un convoi — un groupe de véhicules qui voyagent ensemble ; faire halte — s'arrêter quelque part au cours d'un voyage</description>
-</item>
-<item>
-<title>Futures thinking as a daily design habit</title>
-<link>https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8</link>
-<guid isPermaLink="true">https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>Revisits the Three Horizons framework as a practical way for design teams to organize their work around what comes next.
-
-Key terms: foresight — the ability to anticipate future needs or events; framework — a structure of ideas used to guide decisions
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Designing for shoppers' AI agents</title>
-<link>https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37</link>
-<guid isPermaLink="true">https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>Looks at how products and marketing must adapt when personal AI assistants compare options and buy things on people's behalf.
-
-Key terms: agentic — able to act on its own to reach a goal; on someone's behalf — acting for someone else, in their place
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Silvana Trevale photographs Venezuelan youth</title>
-<link>https://www.itsnicethat.com/articles/nicer-tuesdays-london-october-silvana-trivale-241126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/nicer-tuesdays-london-october-silvana-trivale-241126</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>Photographer Silvana Trevale talks about capturing the hardships, beauty and hope of young people in Venezuela, from a Nicer Tuesdays talk.
-
-Key terms: portraiture — the art of making pictures of people; resilience — the ability to recover from difficulty
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>A designer's notes on drawing icons</title>
-<link>https://pierre.computer/writing/on-drawing-icons</link>
-<guid isPermaLink="true">https://pierre.computer/writing/on-drawing-icons</guid>
-<pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>A write-up of an icon library drawn at three sizes, and the pipeline that turns the Figma files into React components.
-
-Key terms: pixel grid — the grid of screen pixels icons are aligned to; pipeline — a chain of automated steps that turns input into output
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>23 nov. : Ukraine, enquête RN, ticket UDC</title>
@@ -1446,39 +1446,6 @@ SUISSE
 • Wall Street a terminé orientée en baisse, le secteur des puces étant boudé par les investisseurs. (France 24: https://www.france24.com/fr/info-en-continu/20261113-wall-street-termine-orient%C3%A9e-en-baisse-le-secteur-des-puces-boud%C3%A9)
 
 Mots clés : un ticket (électoral) — en Suisse, la liste des candidats qu'un parti propose pour une élection, par exemple au Conseil fédéral ; l'intersyndicale — l'ensemble des syndicats qui agissent ensemble autour de revendications communes ; l'austérité — une politique de réduction stricte des dépenses publiques ; un plan de relance — un programme de dépenses publiques destiné à soutenir l'économie ; la succession — le fait de remplacer quelqu'un à un poste qu'il quitte ; boudé — délaissé, évité (ici : des actions que les investisseurs n'achètent pas)</description>
-</item>
-<item>
-<title>13 nov. : Ukraine, grève en Espagne, Nvidia</title>
-<link>https://chiki03.github.io/Feeds/actu/2026-11-13.html</link>
-<guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-13.html</guid>
-<pubDate>Fri, 13 Nov 2026 05:45:41 +0000</pubDate>
-<category>Le point du jour</category>
-<description>Les Européens réunis à Dublin réclament leur place dans les négociations sur l'Ukraine, l'Espagne vit sa première grève générale depuis 14 ans, et le patron de Nvidia quitte ses fonctions.
-
-EUROPE
-• Ukraine : Volodymyr Zelensky affirme que l'Europe sera à la table des « prochaines » négociations, alors que des émissaires américains doivent rencontrer Vladimir Poutine et le président ukrainien. (France 24: https://www.france24.com/fr/europe/20261112-en-direct-ukraine-russie-emissaires-americains-rencontre-vladimir-poutine-volodymyr-zelensky)
-• Réunis en sommet à Dublin, les Européens réclament une place à la table des négociations sur l'Ukraine, mais peinent à s'entendre sur qui doit les représenter, selon Le Temps. (Le Temps: https://www.letemps.ch/monde/europe/a-dublin-les-europeens-reclament-une-place-a-la-table-des-negociations-sur-l-ukraine-mais-peinent-a-s-entendre-sur-qui-doit-les-representer)
-• Espagne : première grève générale depuis 14 ans, sur fond de colère contre le coût du logement ; quelque 120 000 manifestants ont défilé à Madrid. (France 24: https://www.france24.com/fr/vid%C3%A9o/20261112-gr%C3%A8ve-g%C3%A9n%C3%A9rale-en-espagne-quelque-120-000-manifestants-ont-d%C3%A9fil%C3%A9-%C3%A0-madrid)
-• Guerre hybride : des milliers d'écoles ont été évacuées en Italie, alors que de fausses alertes à la bombe se multiplient en Europe, notamment au Royaume-Uni. (France 24 (EN): https://www.france24.com/en/video/20261112-thousands-of-schools-evacuated-in-italy-as-bomb-threats-spread-across-europe)
-
-FRANCE
-• Israël interdit l'entrée sur son territoire à Jean-Luc Mélenchon ; Paris dénonce une « décision démagogique ». (France 24: https://www.france24.com/fr/france/20261112-isra%C3%ABl-interdit-entr%C3%A9e-territoire-jean-luc-m%C3%A9lenchon-lfi-gauche-radicale-gaza-colonies)
-• Visé par des accusations d'antisémitisme, Jordan Bardella a porté plainte pour faux et usage de faux. (France 24: https://www.france24.com/fr/france/20261112-france-accusations-antisemitisme-jordan-bardella-a-porte-plainte-pour-faux-et-usage-de-faux)
-• Présidentielle 2027 : le « Made in France » est devenu un enjeu majeur de la campagne. (France 24: https://france24.com/fr/france/20261112-france-presidentielle-2027-le-made-in-france-un-enjeu-devenu-majeur-dans-la-campagne)
-• Les époux Balkany ont été expulsés de leur moulin de Giverny. (France 24: https://www.france24.com/fr/info-en-continu/20261112-les-%C3%A9poux-balkany-expuls%C3%A9s-de-leur-moulin-de-giverny)
-
-SUISSE
-• Le président de la Confédération Guy Parmelin participe au sommet européen de Dublin, présenté par Le Temps comme son dernier sommet. (Le Temps: https://www.letemps.ch/suisse/le-dernier-sommet-de-guy-parmelin)
-• Credit Suisse : l'ancien président Urs Rohner est sanctionné pour fausses déclarations. (RTS: https://www.rts.ch/info/economie/2026/article/credit-suisse-urs-rohner-sanctionne-pour-fausses-declarations-29413976.html)
-• Exportations d'armes : l'industrie juge vital l'assouplissement des règles. (RTS: https://www.rts.ch/info/suisse/2026/article/exportations-d-armes-l-assouplissement-juge-vital-par-l-industrie-29412485.html)
-• Genève : une manifestation contre l'austérité est prévue le 14 novembre. (Tribune de Genève: https://www.tdg.ch/geneve-une-manifestation-contre-lausterite-le-14-novembre-216505642700)
-
-ÉCONOMIE
-• Le patron emblématique de Nvidia, Jensen Huang, démissionne, emporté par un scandale ; selon Le Temps, Colette Kress prend les commandes. (Euronews: https://fr.euronews.com/2026/11/12/le-patron-emblematique-de-nvidia-jensen-huang-demissionne)
-• Wall Street a ouvert en recul, emportée par Nvidia, puis a clôturé en baisse en surmontant le choc. (France 24: https://www.france24.com/fr/info-en-continu/20261112-wall-street-cl%C3%B4ture-en-baisse-surmonte-le-choc-nvidia-1)
-• Franc suisse : le dénouement des opérations de portage (« carry trade ») alimente la hausse du franc, considéré comme valeur refuge. (Swissinfo (EN): https://swissinfo.ch/eng/macroeconomics/swiss-franc-carry-trade-squeeze-adds-fuel-to-haven-rally/92370964)
-
-Mots clés : une grève générale — un arrêt de travail organisé dans tous les secteurs d'un pays ; porter plainte — saisir la justice pour dénoncer une infraction ; l'austérité — une politique de fortes économies dans les dépenses publiques ; une valeur refuge — un placement jugé sûr en période d'incertitude ; une fausse alerte — un avertissement de danger qui se révèle sans fondement ; démissionner — quitter volontairement ses fonctions</description>
 </item>
 </channel>
 </rss>

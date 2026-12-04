@@ -1,5 +1,113 @@
 [
   {
+    "title": "Why deleting designs is the key skill",
+    "link": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "An essay arguing that because AI can produce many interface options quickly, the most important design skill becomes deciding which ones to throw away. Picked by Sidebar.",
+    "terms": [
+      [
+        "discipline",
+        "a habit of control practised on purpose"
+      ],
+      [
+        "curation",
+        "choosing carefully what to keep and show"
+      ]
+    ],
+    "added": "2026-12-04T05:51:22Z"
+  },
+  {
+    "title": "Allo, a friendly open-source typeface",
+    "link": "https://allo.joshpuckett.me/",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "A free, open-source type family whose weight, roundness and optical size can be adjusted, and which also includes italics and icons. Picked by Sidebar.",
+    "terms": [
+      [
+        "typeface",
+        "a family of letters sharing one design"
+      ],
+      [
+        "optical size",
+        "a font setting tuned for how large the text will appear"
+      ]
+    ],
+    "added": "2026-12-04T05:51:22Z"
+  },
+  {
+    "title": "Declare: a UI language for AI",
+    "link": "https://davidtemkin.github.io/declarelang/",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "Introduces Declare, a small language for describing interfaces that people and AI can both use, meant to keep custom interactions alive beyond the prototype stage. Picked by Sidebar.",
+    "terms": [
+      [
+        "domain-specific language",
+        "a programming language made for one particular kind of task"
+      ],
+      [
+        "prototype",
+        "an early test version of a product"
+      ]
+    ],
+    "added": "2026-12-04T05:51:22Z"
+  },
+  {
+    "title": "Soil, seeds and weather for AI agents",
+    "link": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+    "source": "Sidebar",
+    "date": "",
+    "summary": "A piece using a gardening metaphor to describe how an AI agent platform can be given limited memory, sensible starting assumptions and the ability to sense and respond. Picked by Sidebar.",
+    "terms": [
+      [
+        "metaphor",
+        "describing one thing in terms of another"
+      ],
+      [
+        "bounded",
+        "kept within set limits"
+      ]
+    ],
+    "added": "2026-12-04T05:51:22Z"
+  },
+  {
+    "title": "Curator says Arab design has matured",
+    "link": "https://www.dezeen.com/2026/12/03/arab-design-now-2026/",
+    "source": "Dezeen",
+    "date": "2026-12-03",
+    "summary": "Noura Al Sayeh, curator of the Arab Design Now exhibition, says that Arab design has matured.",
+    "terms": [
+      [
+        "curator",
+        "the person who selects and organises an exhibition"
+      ],
+      [
+        "mature",
+        "fully developed and confident"
+      ]
+    ],
+    "added": "2026-12-04T05:51:22Z"
+  },
+  {
+    "title": "Geometric odes to MetroCards and clocks",
+    "link": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+    "source": "It's Nice That",
+    "date": "2026-12-03",
+    "summary": "A profile of Amsterdam-based Brazilian graphic designer Estefan Richter, whose geometric work reimagines everyday objects like clocks, transit cards and road signs before they disappear. Projects include a zine made for his cat and a tribute to the retired MetroCard.",
+    "terms": [
+      [
+        "ode",
+        "a work created to praise or celebrate something"
+      ],
+      [
+        "zine",
+        "a small, self-published magazine"
+      ]
+    ],
+    "added": "2026-12-04T05:51:22Z"
+  },
+  {
     "title": "Designing real-time, first-person interfaces",
     "link": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
     "source": "Sidebar",
@@ -70,6 +178,24 @@
       ]
     ],
     "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Choose your design inspiration with care",
+    "link": "https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset/",
+    "source": "Dezeen",
+    "date": "2026-12-02",
+    "summary": "Spanish designer Jaume Ramírez talks about expanding his Fragile lighting collection for Marset and his new book on how to design a lamp. He argues that designers should be selective about what inspires them, because it shows up in the object.",
+    "terms": [
+      [
+        "collection",
+        "a group of products designed as a set"
+      ],
+      [
+        "inspiration",
+        "something that gives you ideas for creative work"
+      ]
+    ],
+    "added": "2026-12-04T05:51:22Z"
   },
   {
     "title": "Dezeen Showroom picks: magnetic-bulb lamp and more",
@@ -950,132 +1076,6 @@
       [
         "inverted",
         "turned the other way round"
-      ]
-    ]
-  },
-  {
-    "title": "The year the web industry gave up",
-    "link": "https://dbushell.com/2026/11/25/web-industry/",
-    "source": "Sidebar",
-    "date": "2026-11-25",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "A web developer's essay, under the headline of the web industry giving up this year.",
-    "terms": [
-      [
-        "to give up",
-        "to stop trying"
-      ],
-      [
-        "industry",
-        "all the companies and people doing one kind of work"
-      ]
-    ]
-  },
-  {
-    "title": "Writing about work when bosses read",
-    "link": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185",
-    "source": "UX Collective",
-    "date": "2026-11-25",
-    "added": "2026-11-26T05:48:26Z",
-    "summary": "An essay asking how honest writing about your job changes when the people reading it can hire or fire you.",
-    "terms": [
-      [
-        "candid",
-        "honest and direct, even when it is uncomfortable"
-      ],
-      [
-        "self-censorship",
-        "holding back what you think out of fear of consequences"
-      ]
-    ]
-  },
-  {
-    "title": "Visa brand refresh spotlights progress",
-    "link": "https://www.creativereview.co.uk/visa-global-brand-refresh-base-design/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-25T05:47:16Z",
-    "summary": "Creative Review covers Base Design's global brand refresh for Visa, framed around the idea of progress.",
-    "terms": [
-      [
-        "identity",
-        "the visual system that makes a brand recognisable"
-      ],
-      [
-        "symbol",
-        "a simple mark that stands for a brand"
-      ]
-    ]
-  },
-  {
-    "title": "Futures thinking as a daily design habit",
-    "link": "https://uxdesign.cc/futures-thinking-as-an-everyday-design-practice-465146ee6db8",
-    "source": "UX Collective",
-    "date": "2026-11-24",
-    "added": "2026-11-26T05:48:26Z",
-    "summary": "Revisits the Three Horizons framework as a practical way for design teams to organize their work around what comes next.",
-    "terms": [
-      [
-        "foresight",
-        "the ability to anticipate future needs or events"
-      ],
-      [
-        "framework",
-        "a structure of ideas used to guide decisions"
-      ]
-    ]
-  },
-  {
-    "title": "Designing for shoppers' AI agents",
-    "link": "https://uxdesign.cc/designing-ux-for-agentic-commerce-digital-marketing-for-personal-ai-agents-c8c99e1b0b37",
-    "source": "UX Collective",
-    "date": "2026-11-24",
-    "added": "2026-11-26T05:48:26Z",
-    "summary": "Looks at how products and marketing must adapt when personal AI assistants compare options and buy things on people's behalf.",
-    "terms": [
-      [
-        "agentic",
-        "able to act on its own to reach a goal"
-      ],
-      [
-        "on someone's behalf",
-        "acting for someone else, in their place"
-      ]
-    ]
-  },
-  {
-    "title": "Silvana Trevale photographs Venezuelan youth",
-    "link": "https://www.itsnicethat.com/articles/nicer-tuesdays-london-october-silvana-trivale-241126",
-    "source": "It's Nice That",
-    "date": "2026-11-24",
-    "added": "2026-11-26T05:48:26Z",
-    "summary": "Photographer Silvana Trevale talks about capturing the hardships, beauty and hope of young people in Venezuela, from a Nicer Tuesdays talk.",
-    "terms": [
-      [
-        "portraiture",
-        "the art of making pictures of people"
-      ],
-      [
-        "resilience",
-        "the ability to recover from difficulty"
-      ]
-    ]
-  },
-  {
-    "title": "A designer's notes on drawing icons",
-    "link": "https://pierre.computer/writing/on-drawing-icons",
-    "source": "Sidebar",
-    "date": "2026-11-24",
-    "added": "2026-11-26T05:48:26Z",
-    "summary": "A write-up of an icon library drawn at three sizes, and the pipeline that turns the Figma files into React components.",
-    "terms": [
-      [
-        "pixel grid",
-        "the grid of screen pixels icons are aligned to"
-      ],
-      [
-        "pipeline",
-        "a chain of automated steps that turns input into output"
       ]
     ]
   }
