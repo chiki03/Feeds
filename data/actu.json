@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-04",
+    "added": "2026-12-04T05:43:59Z",
+    "title": "4 déc. : Kiev, dissuasion nucléaire, Meta",
+    "lede": "Nouvelles frappes meurtrières sur Kiev et tensions diplomatiques avec Moscou, Paris et Copenhague renforcent leur coopération sur la dissuasion nucléaire, et Bruxelles met Meta sous pression.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Ukraine : une frappe russe a fait dix morts à Kiev, tandis que l'Ukraine a lancé une attaque massive de drones contre la Russie.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
+          },
+          {
+            "text": "L'Allemagne a convoqué l'ambassadeur russe après un drone tombé près de son ambassade à Kiev.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/03/allemagne-lambassadeur-russe-convoque-apres-un-drone-pres-de-lambassade-a-kyiv"
+          },
+          {
+            "text": "Moscou a convoqué à son tour les ambassadeurs britannique et français au sujet d'un appel entre Emmanuel Macron et Andy Burnham sur l'Ukraine, qualifié de « grossier faux ».",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine"
+          },
+          {
+            "text": "L'Union européenne accuse Meta de ne pas protéger les utilisateurs de Facebook et d'Instagram contre les arnaques en ligne ; selon Euronews, l'entreprise devra permettre de signaler un contenu illégal en deux clics.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261203-arnaques-en-ligne-l-ue-accuse-meta-de-ne-pas-prot%C3%A9ger-les-utilisateurs-de-facebook-et-instagram"
+          },
+          {
+            "text": "L'interdiction européenne des hypertrucages (« deepfakes ») à caractère sexuel est entrée en vigueur, après le scandale des images de nus générées par l'IA Grok.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261203-eu-ban-on-sexual-deepfakes-comes-into-effect-after-grok-scandal-over-ai-nudes"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Paris et Copenhague annoncent le renforcement de leur coopération en matière de dissuasion nucléaire, à l'occasion de la visite de la Première ministre danoise Mette Frederiksen.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/03/dissuasion-avancee-emmanuel-macron-recoit-la-premiere-ministre-danoise-mette-frederiksen"
+          },
+          {
+            "text": "Marine Le Pen affirme qu'elle dénoncera la reconnaissance d'un État de Palestine si elle est élue présidente ; elle menace aussi de former une « minorité de blocage » au sein de l'UE avec ses alliés de droite.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261203-france-marine-le-pen-dit-qu-elle-d%C3%A9noncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-%C3%A9lue-pr%C3%A9sidente"
+          },
+          {
+            "text": "Emmanuel Macron lance une réflexion sur la « France 2050 » et estime que la campagne présidentielle n'est pas assez tournée vers l'avenir.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261203-macron-lance-une-r%C3%A9flexion-sur-france-2050-et-critique-la-campagne-pas-assez-tourn%C3%A9e-vers-l-avenir"
+          },
+          {
+            "text": "Porté par les sondages, David Lisnard cherche des « ralliements de conviction » ; le patron du Medef salue sa « philosophie » libérale.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261203-port%C3%A9-par-les-sondages-lisnard-en-qu%C3%AAte-de-ralliements-de-conviction"
+          },
+          {
+            "text": "Assassinat du juge Renaud : la France a été condamnée pour atteinte à la liberté d'expression.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261203-assassinat-du-juge-renaud-la-france-condamn%C3%A9e-pour-atteinte-%C3%A0-la-libert%C3%A9-d-expression"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Incendie de Crans-Montana : Jessica Moretti, copropriétaire du bar Le Constellation, a été auditionnée mercredi pour la cinquième fois ; la confrontation prévue avec son mari a été annulée.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Élection au Conseil fédéral : le conseiller d'État bernois Pierre Alain Schnegg n'exclut pas d'être élu.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-pierre-alain-schnegg-n-exclut-pas-une-election-29432157.html"
+          },
+          {
+            "text": "Genève : une première, les commerces pourront ouvrir deux dimanches de décembre, les 13 et 20.",
+            "source": "Tribune de Genève",
+            "link": "https://www.tdg.ch/geneve-les-commerces-ouvrent-les-13-et-20-decembre-619077706938"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "En Suisse, l'inflation a ralenti à 1,4 % en novembre, une première baisse en quatre mois.",
+            "source": "Le Temps",
+            "link": "https://www.letemps.ch/economie/en-suisse-l-inflation-ralentit-a-1-4-en-novembre-1"
+          },
+          {
+            "text": "Au sommet des Tech Creators à Paris, huit groupes européens unissent leurs forces pour « gagner la course à l'IA » ; Emmanuel Macron appelle l'Europe à accélérer ses investissements face aux États-Unis et à la Chine.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/03/sommet-des-tech-creators-a-paris-huit-groupes-europeens-unissent-leurs-forces-pour-gagner-"
+          },
+          {
+            "text": "Berne : le Grand Conseil a rejeté, par 98 voix contre 53, un fonds anticyclique destiné aux PME exportatrices touchées par des chocs économiques temporaires.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "convoquer un ambassadeur",
+        "l'appeler officiellement pour lui signifier un mécontentement"
+      ],
+      [
+        "la dissuasion nucléaire",
+        "la menace d'une riposte atomique pour empêcher une attaque"
+      ],
+      [
+        "une minorité de blocage",
+        "un groupe assez nombreux pour empêcher l'adoption d'une décision"
+      ],
+      [
+        "un hypertrucage",
+        "une image ou vidéo truquée par l'intelligence artificielle"
+      ],
+      [
+        "anticyclique",
+        "qui agit à contre-courant de la conjoncture économique"
+      ],
+      [
+        "un ralliement",
+        "le fait de rejoindre un camp ou un candidat"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-03",
     "added": "2026-12-03T05:49:32Z",
     "title": "3 déc. : frappes sur Kiev, Otan, nucléaire",
