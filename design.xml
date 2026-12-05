@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 05:48:43 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 05:51:22 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>5 déc. : Russie, hommage aux Invalides, Lagarde</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-05.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-05.html</guid>
-<pubDate>Sat, 05 Dec 2026 05:49:41 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 05:52:09 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Paris et Londres dénoncent une « manœuvre » de Moscou après la convocation de leurs ambassadeurs, la France rend hommage aux victimes de l'attentat raciste des Yvelines, et Christine Lagarde prend la tête du Forum économique mondial.
 
@@ -43,10 +43,34 @@ SUISSE
 Mots clés : convoquer un ambassadeur — le faire venir au ministère des Affaires étrangères pour lui signifier un mécontentement ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; un hommage national — une cérémonie officielle organisée par l'État en mémoire de victimes ; expulser — obliger une personne étrangère à quitter le territoire ; chahuter — perturber quelqu'un par des cris, des huées ou des bousculades ; flamber — augmenter très fortement et rapidement (pour des prix)</description>
 </item>
 <item>
+<title>Should designers work in the code repo?</title>
+<link>https://elchdl.com/notes/essays/designers-in-the-repo/</link>
+<guid isPermaLink="true">https://elchdl.com/notes/essays/designers-in-the-repo/</guid>
+<pubDate>Sat, 05 Dec 2026 05:51:09 +0000</pubDate>
+<category>Sidebar</category>
+<description>An essay asking whether designers will be given access to the code repository where products are built.
+
+Key terms: repository — the place where a project's code is stored and tracked; access — permission to see or use something
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Arc'teryx launches circular platform System 0</title>
+<link>https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher</link>
+<guid isPermaLink="true">https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher</guid>
+<pubDate>Sat, 05 Dec 2026 05:51:09 +0000</pubDate>
+<category>Sidebar</category>
+<description>Arc'teryx has launched System 0, a circular platform whose design was created by the studio Teacher.
+
+Key terms: circular — designed so products are reused or recycled, not thrown away; brand identity — the look and voice that make a brand recognisable
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>4 déc. : Kiev, dissuasion nucléaire, Meta</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-04.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-04.html</guid>
-<pubDate>Fri, 04 Dec 2026 05:52:22 +0000</pubDate>
+<pubDate>Fri, 04 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Nouvelles frappes meurtrières sur Kiev et tensions diplomatiques avec Moscou, Paris et Copenhague renforcent leur coopération sur la dissuasion nucléaire, et Bruxelles met Meta sous pression.
 
@@ -75,6 +99,54 @@ SUISSE
 • Berne : le Grand Conseil a rejeté, par 98 voix contre 53, un fonds anticyclique destiné aux PME exportatrices touchées par des chocs économiques temporaires. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : convoquer un ambassadeur — l'appeler officiellement pour lui signifier un mécontentement ; la dissuasion nucléaire — la menace d'une riposte atomique pour empêcher une attaque ; une minorité de blocage — un groupe assez nombreux pour empêcher l'adoption d'une décision ; un hypertrucage — une image ou vidéo truquée par l'intelligence artificielle ; anticyclique — qui agit à contre-courant de la conjoncture économique ; un ralliement — le fait de rejoindre un camp ou un candidat</description>
+</item>
+<item>
+<title>Why good writers break the rules</title>
+<link>https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e</link>
+<guid isPermaLink="true">https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>An essay arguing that older writing conventions no longer fit today's job market, and asking why writers still follow them.
+
+Key terms: convention — a usual, accepted way of doing something; job market — the supply of jobs and the people looking for them
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>The people holding design systems together</title>
+<link>https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111</link>
+<guid isPermaLink="true">https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>A look at the informal, connecting role certain people play in keeping a design system working across teams.
+
+Key terms: design system — a shared set of rules and components for building products; informal — not official or written down
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Iris van Herpen sculpture at Design Miami</title>
+<link>https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Iris van Herpen has created a sculpture for Perrier-Jouët, presented at Design Miami.
+
+Key terms: design fair — an event where galleries show and sell design pieces; commission — a work made because a client ordered it
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Nine lighting designs on Dezeen Showroom</title>
+<link>https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>A roundup of nine new lighting products featured on Dezeen Showroom.
+
+Key terms: roundup — a short collection of related items; luminaire — a complete light fitting, including the lamp and its housing
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Why deleting designs is the key skill</title>
@@ -157,6 +229,18 @@ SUISSE
 • L'Allemagne va plafonner les prix du carburant en 2027, mais une hausse à la pompe reste possible. (Euronews: https://fr.euronews.com/2026/12/02/allemagne-plafonnement-des-prix-du-carburant-en-2027-mais-hausse-possible-a-la-pompe)
 
 Mots clés : une attaque hybride — une agression qui mêle moyens non militaires (cyberattaques, désinformation, sabotage) pour déstabiliser un pays ; durcir — rendre plus strict, plus sévère ; un réacteur nucléaire — l'installation où se produit la réaction qui fournit l'énergie d'une centrale nucléaire ; plafonner les prix — fixer un niveau maximal que les prix ne peuvent pas dépasser ; percer dans les sondages — progresser nettement et soudainement dans les intentions de vote ; un homologue — une personne qui occupe la même fonction dans un autre pays ou une autre organisation</description>
+</item>
+<item>
+<title>We trust AI, but want someone to blame</title>
+<link>https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8</link>
+<guid isPermaLink="true">https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8</guid>
+<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>The piece finds people use AI more while trusting it less, and that their real worry is who is accountable when it goes wrong.
+
+Key terms: accountable — responsible and expected to explain a result; to place the blame — to say who caused a problem
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>Curator says Arab design has matured</title>
@@ -263,6 +347,18 @@ SUISSE
 • Après deux années de recul, la situation des PME horlogères suisses plutôt haut de gamme s'est stabilisée en 2026, selon un baromètre présenté à Neuchâtel. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : arraisonner — arrêter et contrôler un navire en mer ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; une primaire — une élection interne qui désigne le candidat d'un camp politique ; une OQTF — une obligation de quitter le territoire français, décidée par l'administration ; la collégialité — en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix ; une immatriculation — l'enregistrement officiel d'un véhicule, qui lui donne sa plaque</description>
+</item>
+<item>
+<title>Studio Vacarme's flirtatious visual stories</title>
+<link>https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226</guid>
+<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A profile of Paris studio Vacarme, whose delicate lettering, celestial imagery and dreamy colour shape playful work, including its own magazine and an exhibition identity.
+
+Key terms: celestial — relating to the sky, stars or planets; lettering — letters drawn by hand for one use, not a full font
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>Choose your design inspiration with care</title>
@@ -947,7 +1043,7 @@ Source: Sidebar</description>
 <title>26 nov. : sommet UE, droits de douane, Lisnard</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-26.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-26.html</guid>
-<pubDate>Thu, 26 Nov 2026 06:01:00 +0000</pubDate>
+<pubDate>Thu, 26 Nov 2026 05:45:14 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Les dirigeants européens se retrouvent pour un sommet tendu sur le budget de l'UE et l'aide à l'Ukraine, Washington propose de nouveaux droits de douane visant notamment l'UE et la Suisse, et David Lisnard est réélu à la tête des maires de France.
 
@@ -978,82 +1074,10 @@ SUISSE
 Mots clés : hausser le ton — parler plus fermement pour marquer son mécontentement ; une zone d'exclusion aérienne — un espace où le survol par des aéronefs est interdit ; une perquisition — une fouille d'un lieu ordonnée par la justice pour y chercher des preuves ; un cartel — une entente illégale entre entreprises pour fixer les prix ou se partager un marché ; un droit de douane — une taxe prélevée sur des marchandises importées ; l'hébergement d'urgence — un logement temporaire offert aux personnes sans abri</description>
 </item>
 <item>
-<title>The AI illusion, examined</title>
-<link>https://voiceinthemachine.com/2026/11/26/the-ai-illusion/</link>
-<guid isPermaLink="true">https://voiceinthemachine.com/2026/11/26/the-ai-illusion/</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay titled The AI Illusion, picked by Sidebar, questioning how AI appears to people and what is really going on behind it.
-
-Key terms: illusion — something that seems real but is not; perception — the way something is seen or understood
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Illustrated A.G. Cook book embodies PC Music</title>
-<link>https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>Jacob Hulmston and Martin Uhrecky designed The Soulbreaker Codex, an illustrated, multimedia book about A.G. Cook that captures the spirit of the PC Music label.
-
-Key terms: codex — an old-fashioned word for a bound book; to embody — to express an idea or quality in a visible form
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Gut feelings, machines and design intuition</title>
-<link>https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d</link>
-<guid isPermaLink="true">https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>An essay arguing that intuition is a learnable skill, asking whether AI can develop something like it, and warning about models learning from other models.
-
-Key terms: gut feeling — an instinctive sense that something is right or wrong; intuition — understanding something without conscious reasoning
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Why young designers feel powerless</title>
-<link>https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion/</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>An opinion piece asking how young designers came to believe they cannot change anything, and arguing that they have more power than they think.
-
-Key terms: powerlessness — the feeling of having no ability to change things; op-ed — an article giving the writer's personal opinion
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Turning London billboards into maximalist art</title>
-<link>https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>Artist Fiona Quadri talks about replacing advertising on London billboards with bold, busy artworks.
-
-Key terms: maximalist — using many colours, patterns and details rather than keeping things minimal; billboard — a large outdoor board for posters or adverts
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>ManvsMachine on playful premium motion design</title>
-<link>https://www.itsnicethat.com/articles/nicer-tuesdays-london-october-manvsmachine-261126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/nicer-tuesdays-london-october-manvsmachine-261126</guid>
-<pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A look at how the studio ManvsMachine brings humour into serious, high-end motion design projects, from its Nicer Tuesdays talk.
-
-Key terms: motion design — graphic design that moves, such as animated titles and ads; premium — high-quality and expensive, aimed at a top-end market
-
-Source: It's Nice That</description>
-</item>
-<item>
 <title>25 nov. : Ukraine, Sarkozy-Bruni, BYD en France</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-25.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-25.html</guid>
-<pubDate>Wed, 25 Nov 2026 06:01:00 +0000</pubDate>
+<pubDate>Wed, 25 Nov 2026 05:45:13 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Vladimir Poutine accuse Kiev de continuer à frapper les raffineries russes, Nicolas Sarkozy et Carla Bruni sont renvoyés en procès, et le chinois BYD choisit la France pour sa première usine d'Europe de l'Ouest.
 
@@ -1082,30 +1106,6 @@ SUISSE
 • Allemagne : le moral des entreprises s'est de nouveau amélioré en novembre. (France 24 (EN): https://www.france24.com/en/live-news/20261124-german-business-morale-rises-again-in-november)
 
 Mots clés : être renvoyé en procès — être envoyé devant un tribunal pour y être jugé ; une rétractation — le fait de revenir sur une déclaration faite auparavant ; un détournement de fonds publics — l'utilisation illégale d'argent public à des fins non prévues ; requérir une peine — pour le procureur, demander au tribunal une sanction précise ; violer l'espace aérien — pénétrer sans autorisation dans le ciel d'un autre pays ; des fonds propres — l'argent qui appartient à l'entreprise et à ses actionnaires, et non à ses créanciers</description>
-</item>
-<item>
-<title>Abi Tucker's folk-inspired artworks</title>
-<link>https://www.itsnicethat.com/articles/abi-tucker-art-discover-251126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/abi-tucker-art-discover-251126</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>It's Nice That features artist Abi Tucker, whose work draws on folklore.
-
-Key terms: folkloric — related to traditional stories and customs of a community; motif — a repeated image or idea in a work of art
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>A typeface that slants backwards</title>
-<link>https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A look inside Yury Ostromentsky's Backslanted, a series of typefaces that lean the opposite way to italics.
-
-Key terms: italics — letters that slope to the right for emphasis; inverted — turned the other way round
-
-Source: It's Nice That</description>
 </item>
 <item>
 <title>24 nov. : Ukraine-Libye, Congrès des maires, Nvidia</title>

@@ -1,5 +1,113 @@
 [
   {
+    "title": "Should designers work in the code repo?",
+    "link": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "An essay asking whether designers will be given access to the code repository where products are built.",
+    "terms": [
+      [
+        "repository",
+        "the place where a project's code is stored and tracked"
+      ],
+      [
+        "access",
+        "permission to see or use something"
+      ]
+    ]
+  },
+  {
+    "title": "Arc'teryx launches circular platform System 0",
+    "link": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "Arc'teryx has launched System 0, a circular platform whose design was created by the studio Teacher.",
+    "terms": [
+      [
+        "circular",
+        "designed so products are reused or recycled, not thrown away"
+      ],
+      [
+        "brand identity",
+        "the look and voice that make a brand recognisable"
+      ]
+    ]
+  },
+  {
+    "title": "Why good writers break the rules",
+    "link": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e",
+    "source": "UX Collective",
+    "date": "2026-12-04",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "An essay arguing that older writing conventions no longer fit today's job market, and asking why writers still follow them.",
+    "terms": [
+      [
+        "convention",
+        "a usual, accepted way of doing something"
+      ],
+      [
+        "job market",
+        "the supply of jobs and the people looking for them"
+      ]
+    ]
+  },
+  {
+    "title": "The people holding design systems together",
+    "link": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111",
+    "source": "UX Collective",
+    "date": "2026-12-04",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "A look at the informal, connecting role certain people play in keeping a design system working across teams.",
+    "terms": [
+      [
+        "design system",
+        "a shared set of rules and components for building products"
+      ],
+      [
+        "informal",
+        "not official or written down"
+      ]
+    ]
+  },
+  {
+    "title": "Iris van Herpen sculpture at Design Miami",
+    "link": "https://www.dezeen.com/2026/12/04/iris-van-herpen-perrier-jouet-design-miami/",
+    "source": "Dezeen",
+    "date": "2026-12-04",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "Iris van Herpen has created a sculpture for Perrier-Jouët, presented at Design Miami.",
+    "terms": [
+      [
+        "design fair",
+        "an event where galleries show and sell design pieces"
+      ],
+      [
+        "commission",
+        "a work made because a client ordered it"
+      ]
+    ]
+  },
+  {
+    "title": "Nine lighting designs on Dezeen Showroom",
+    "link": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom/",
+    "source": "Dezeen",
+    "date": "2026-12-04",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "A roundup of nine new lighting products featured on Dezeen Showroom.",
+    "terms": [
+      [
+        "roundup",
+        "a short collection of related items"
+      ],
+      [
+        "luminaire",
+        "a complete light fitting, including the lamp and its housing"
+      ]
+    ]
+  },
+  {
     "title": "Why deleting designs is the key skill",
     "link": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
     "source": "Sidebar",
@@ -70,6 +178,24 @@
       ]
     ],
     "added": "2026-12-04T05:51:22Z"
+  },
+  {
+    "title": "We trust AI, but want someone to blame",
+    "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
+    "source": "UX Collective",
+    "date": "2026-12-03",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "The piece finds people use AI more while trusting it less, and that their real worry is who is accountable when it goes wrong.",
+    "terms": [
+      [
+        "accountable",
+        "responsible and expected to explain a result"
+      ],
+      [
+        "to place the blame",
+        "to say who caused a problem"
+      ]
+    ]
   },
   {
     "title": "Curator says Arab design has matured",
@@ -178,6 +304,24 @@
       ]
     ],
     "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Studio Vacarme's flirtatious visual stories",
+    "link": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+    "source": "It's Nice That",
+    "date": "2026-12-02",
+    "added": "2026-12-05T05:51:09Z",
+    "summary": "A profile of Paris studio Vacarme, whose delicate lettering, celestial imagery and dreamy colour shape playful work, including its own magazine and an exhibition identity.",
+    "terms": [
+      [
+        "celestial",
+        "relating to the sky, stars or planets"
+      ],
+      [
+        "lettering",
+        "letters drawn by hand for one use, not a full font"
+      ]
+    ]
   },
   {
     "title": "Choose your design inspiration with care",
@@ -932,150 +1076,6 @@
       [
         "narrative",
         "the story told about something"
-      ]
-    ]
-  },
-  {
-    "title": "The AI illusion, examined",
-    "link": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
-    "source": "Sidebar",
-    "date": "2026-11-26",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "An essay titled The AI Illusion, picked by Sidebar, questioning how AI appears to people and what is really going on behind it.",
-    "terms": [
-      [
-        "illusion",
-        "something that seems real but is not"
-      ],
-      [
-        "perception",
-        "the way something is seen or understood"
-      ]
-    ]
-  },
-  {
-    "title": "Illustrated A.G. Cook book embodies PC Music",
-    "link": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
-    "source": "It's Nice That",
-    "date": "2026-11-26",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "Jacob Hulmston and Martin Uhrecky designed The Soulbreaker Codex, an illustrated, multimedia book about A.G. Cook that captures the spirit of the PC Music label.",
-    "terms": [
-      [
-        "codex",
-        "an old-fashioned word for a bound book"
-      ],
-      [
-        "to embody",
-        "to express an idea or quality in a visible form"
-      ]
-    ]
-  },
-  {
-    "title": "Gut feelings, machines and design intuition",
-    "link": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
-    "source": "UX Collective",
-    "date": "2026-11-26",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "An essay arguing that intuition is a learnable skill, asking whether AI can develop something like it, and warning about models learning from other models.",
-    "terms": [
-      [
-        "gut feeling",
-        "an instinctive sense that something is right or wrong"
-      ],
-      [
-        "intuition",
-        "understanding something without conscious reasoning"
-      ]
-    ]
-  },
-  {
-    "title": "Why young designers feel powerless",
-    "link": "https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion/",
-    "source": "Dezeen",
-    "date": "2026-11-26",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "An opinion piece asking how young designers came to believe they cannot change anything, and arguing that they have more power than they think.",
-    "terms": [
-      [
-        "powerlessness",
-        "the feeling of having no ability to change things"
-      ],
-      [
-        "op-ed",
-        "an article giving the writer's personal opinion"
-      ]
-    ]
-  },
-  {
-    "title": "Turning London billboards into maximalist art",
-    "link": "https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126",
-    "source": "It's Nice That",
-    "date": "2026-11-26",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "Artist Fiona Quadri talks about replacing advertising on London billboards with bold, busy artworks.",
-    "terms": [
-      [
-        "maximalist",
-        "using many colours, patterns and details rather than keeping things minimal"
-      ],
-      [
-        "billboard",
-        "a large outdoor board for posters or adverts"
-      ]
-    ]
-  },
-  {
-    "title": "ManvsMachine on playful premium motion design",
-    "link": "https://www.itsnicethat.com/articles/nicer-tuesdays-london-october-manvsmachine-261126",
-    "source": "It's Nice That",
-    "date": "2026-11-26",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "A look at how the studio ManvsMachine brings humour into serious, high-end motion design projects, from its Nicer Tuesdays talk.",
-    "terms": [
-      [
-        "motion design",
-        "graphic design that moves, such as animated titles and ads"
-      ],
-      [
-        "premium",
-        "high-quality and expensive, aimed at a top-end market"
-      ]
-    ]
-  },
-  {
-    "title": "Abi Tucker's folk-inspired artworks",
-    "link": "https://www.itsnicethat.com/articles/abi-tucker-art-discover-251126",
-    "source": "It's Nice That",
-    "date": "2026-11-25",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "It's Nice That features artist Abi Tucker, whose work draws on folklore.",
-    "terms": [
-      [
-        "folkloric",
-        "related to traditional stories and customs of a community"
-      ],
-      [
-        "motif",
-        "a repeated image or idea in a work of art"
-      ]
-    ]
-  },
-  {
-    "title": "A typeface that slants backwards",
-    "link": "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126",
-    "source": "It's Nice That",
-    "date": "2026-11-25",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "A look inside Yury Ostromentsky's Backslanted, a series of typefaces that lean the opposite way to italics.",
-    "terms": [
-      [
-        "italics",
-        "letters that slope to the right for emphasis"
-      ],
-      [
-        "inverted",
-        "turned the other way round"
       ]
     ]
   }
