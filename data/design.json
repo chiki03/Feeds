@@ -1,5 +1,59 @@
 [
   {
+    "title": "Can machines have gut feelings?",
+    "link": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "An essay on how AI is starting to imitate intuition, a kind of knowing people have long undervalued.",
+    "terms": [
+      [
+        "gut feeling",
+        "an instinctive sense without clear reasoning"
+      ],
+      [
+        "intuition",
+        "understanding something without conscious thought"
+      ]
+    ]
+  },
+  {
+    "title": "Mapping every licensed dog in NYC",
+    "link": "https://everydog.nyc/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "A map project showing dog license counts across New York City neighbourhoods, including which breeds cluster where.",
+    "terms": [
+      [
+        "data visualisation",
+        "showing information as charts or maps"
+      ],
+      [
+        "breed",
+        "a particular type of dog or animal"
+      ]
+    ]
+  },
+  {
+    "title": "Interiors inspired by Pantone's Aqua Splash",
+    "link": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/",
+    "source": "Dezeen",
+    "date": "2026-12-05",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "A lookbook of eight home interiors that share the mood of Aqua Splash, Pantone's new Colour of the Year.",
+    "terms": [
+      [
+        "lookbook",
+        "a collection of images showing a style or theme"
+      ],
+      [
+        "colour of the year",
+        "a shade chosen annually to set design trends"
+      ]
+    ]
+  },
+  {
     "title": "Should designers work in the code repo?",
     "link": "https://elchdl.com/notes/essays/designers-in-the-repo/",
     "source": "Sidebar",
@@ -32,6 +86,24 @@
       [
         "brand identity",
         "the look and voice that make a brand recognisable"
+      ]
+    ]
+  },
+  {
+    "title": "SharkNinja's hairdryer gets two handles",
+    "link": "https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/",
+    "source": "Dezeen",
+    "date": "2026-12-04",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "SharkNinja has redesigned the hairdryer with two handles instead of the usual one.",
+    "terms": [
+      [
+        "ergonomics",
+        "designing products to fit the human body comfortably"
+      ],
+      [
+        "reinvent",
+        "to change something so much it seems new"
       ]
     ]
   },
@@ -180,6 +252,60 @@
     "added": "2026-12-04T05:51:22Z"
   },
   {
+    "title": "A restaurant that slowly rotates",
+    "link": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
+    "source": "Dezeen",
+    "date": "2026-12-03",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "Bompas & Parr has created The Gastrolabe, a restaurant with surfaces that rotate in opposite directions, which they call a 'carousel of conviviality'.",
+    "terms": [
+      [
+        "contra-rotating",
+        "turning in opposite directions"
+      ],
+      [
+        "conviviality",
+        "a friendly, lively, sociable atmosphere"
+      ]
+    ]
+  },
+  {
+    "title": "Alex Webb's vivid street photography",
+    "link": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
+    "source": "It's Nice That",
+    "date": "2026-12-03",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "A look at Alex Webb's photographs, which capture the colourful, messy life of cities.",
+    "terms": [
+      [
+        "street photography",
+        "candid pictures of everyday life in public places"
+      ],
+      [
+        "chronicle",
+        "a detailed record of events over time"
+      ]
+    ]
+  },
+  {
+    "title": "Grassroots design versus top-down control",
+    "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b",
+    "source": "UX Collective",
+    "date": "2026-12-03",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "Argues that adaptable grassroots systems outlast top-down control, and asks whether AI language models will help or hurt democratic design decisions.",
+    "terms": [
+      [
+        "grassroots",
+        "coming from ordinary people rather than leaders"
+      ],
+      [
+        "autocracy",
+        "rule by one person with total power"
+      ]
+    ]
+  },
+  {
     "title": "We trust AI, but want someone to blame",
     "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
     "source": "UX Collective",
@@ -304,6 +430,42 @@
       ]
     ],
     "added": "2026-12-03T05:51:51Z"
+  },
+  {
+    "title": "Inside the relaunch of Life magazine",
+    "link": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+    "source": "It's Nice That",
+    "date": "2026-12-02",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "An interview with Life's director of photography, Eve Lyons, about relaunching the magazine and carrying its 90-year legacy forward.",
+    "terms": [
+      [
+        "relaunch",
+        "to start something again in a new form"
+      ],
+      [
+        "legacy",
+        "what is handed down from the past"
+      ]
+    ]
+  },
+  {
+    "title": "Why cutting junior designers backfires",
+    "link": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
+    "source": "UX Collective",
+    "date": "2026-12-02",
+    "added": "2026-12-06T05:51:14Z",
+    "summary": "Argues that cutting designers, especially junior ones, removes the training ground where design judgment is built.",
+    "terms": [
+      [
+        "training ground",
+        "a place where skills are learned through practice"
+      ],
+      [
+        "judgment",
+        "the ability to make good decisions"
+      ]
+    ]
   },
   {
     "title": "Studio Vacarme's flirtatious visual stories",
@@ -914,168 +1076,6 @@
       [
         "workflow",
         "the sequence of steps used to get a piece of work done"
-      ]
-    ]
-  },
-  {
-    "title": "A beginner's guide to usability testing",
-    "link": "https://www.nngroup.com/articles/usability-testing-101/",
-    "source": "Nielsen Norman Group",
-    "date": "2026-11-27",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "Explains usability testing: watching people try realistic tasks with an interface to spot problems and ideas for improvement. It argues anyone on a product team can learn to run it.",
-    "terms": [
-      [
-        "usability",
-        "how easy and pleasant something is to use"
-      ],
-      [
-        "realistic task",
-        "an activity that mirrors what real users actually need to do"
-      ]
-    ]
-  },
-  {
-    "title": "Kelly Wearstler picks Kiki Goti for 20x20",
-    "link": "https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler",
-    "source": "Dezeen",
-    "date": "2026-11-27",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "An interview with designer Kiki Goti, chosen by Kelly Wearstler for Dezeen's 20x20 project naming the most influential designers of the next 20 years.",
-    "terms": [
-      [
-        "influential",
-        "having a strong effect on how others think or work"
-      ],
-      [
-        "to nominate",
-        "to formally put someone forward for an honour"
-      ]
-    ]
-  },
-  {
-    "title": "Vitra Design Museum shows Geoffrey Bawa",
-    "link": "https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum",
-    "source": "Dezeen",
-    "date": "2026-11-27",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "The Vitra Design Museum has unveiled an exhibition about Geoffrey Bawa, the Sri Lankan architect.",
-    "terms": [
-      [
-        "to unveil",
-        "to show something to the public for the first time"
-      ],
-      [
-        "exhibition",
-        "a public display of works of art or design"
-      ]
-    ]
-  },
-  {
-    "title": "How a solo designer uses AI",
-    "link": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-    "source": "UX Collective",
-    "date": "2026-11-27",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "A designer working alone at a B2B company describes which AI tools helped, and which didn't, for prototyping, usability testing, research synthesis and feedback.",
-    "terms": [
-      [
-        "B2B",
-        "business-to-business: selling to companies, not consumers"
-      ],
-      [
-        "synthesis",
-        "combining many findings into a clear overall picture"
-      ]
-    ]
-  },
-  {
-    "title": "Kiln brands weight-loss product Reset",
-    "link": "https://www.creativereview.co.uk/kiln-studio-identity-weight-loss-product-reset/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "Studio Kiln has designed the identity for Reset, a new weight-loss product, built around a friendly block-like character.",
-    "terms": [
-      [
-        "visual identity",
-        "the logo, colours, type and imagery that make a brand recognisable"
-      ],
-      [
-        "brand character",
-        "a mascot or figure that represents a brand"
-      ]
-    ]
-  },
-  {
-    "title": "Designers should work in the real codebase",
-    "link": "https://mattstromawn.com/writing/mirror-mode/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "An essay arguing that designers should work directly in the production code while also keeping a separate sandbox for prototyping.",
-    "terms": [
-      [
-        "codebase",
-        "all the source code of a software product"
-      ],
-      [
-        "sandbox",
-        "a safe space for experimenting without affecting the real product"
-      ]
-    ]
-  },
-  {
-    "title": "AI slop as an accessibility problem",
-    "link": "https://www.soren.work/writing/the-slopnami-is-an-accessibility-problem/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "Argues that automation which saves the sender time often costs the receiver time, and that disabled people have the least room to absorb that cost.",
-    "terms": [
-      [
-        "slop",
-        "low-quality content produced in large amounts, often by AI"
-      ],
-      [
-        "accessibility",
-        "how easily people with disabilities can use something"
-      ]
-    ]
-  },
-  {
-    "title": "A survival guide to AI design slop",
-    "link": "https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "An essay on how AI has changed UX design in unpredictable ways this year, with advice for designers on coping.",
-    "terms": [
-      [
-        "survival guide",
-        "practical advice for getting through a difficult situation"
-      ],
-      [
-        "unpredictable",
-        "impossible to know in advance"
-      ]
-    ]
-  },
-  {
-    "title": "Are we really building better products?",
-    "link": "https://medium.com/design-bootcamp/are-we-actually-building-better-things-the-great-software-bazaar-c2494d208934",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-27T05:48:09Z",
-    "summary": "Argues that in today's crowded software market the winning product may be the one with the best story, not the best solution.",
-    "terms": [
-      [
-        "bazaar",
-        "a busy market with many sellers"
-      ],
-      [
-        "narrative",
-        "the story told about something"
       ]
     ]
   }

@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 05:44:33 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 05:51:14 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>6 déc. : visas russes, fin du 49.3 ?, Just Eat</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-06.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-06.html</guid>
-<pubDate>Sun, 06 Dec 2026 05:45:00 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:52:14 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Paris va réduire de moitié les visas touristiques accordés aux Russes, Yaël Braun-Pivet propose de supprimer le 49.3 et, en Suisse, les livreurs de Just Eat font grève contre des licenciements massifs.
 
@@ -43,10 +43,34 @@ SUISSE
 Mots clés : le 49.3 — article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée ; un vote de confiance — un vote par lequel les députés approuvent ou non la politique du gouvernement ; élargir sa base électorale — attirer de nouveaux électeurs au-delà de ses soutiens habituels ; un licenciement collectif — le renvoi d'un grand nombre d'employés en même temps ; un travailleur indépendant — une personne qui travaille à son compte, sans contrat de salarié ; la déstabilisation — le fait d'affaiblir un pays ou un système en y semant le désordre</description>
 </item>
 <item>
+<title>Can machines have gut feelings?</title>
+<link>https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d</link>
+<guid isPermaLink="true">https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d</guid>
+<pubDate>Sun, 06 Dec 2026 05:51:14 +0000</pubDate>
+<category>Sidebar</category>
+<description>An essay on how AI is starting to imitate intuition, a kind of knowing people have long undervalued.
+
+Key terms: gut feeling — an instinctive sense without clear reasoning; intuition — understanding something without conscious thought
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Mapping every licensed dog in NYC</title>
+<link>https://everydog.nyc/</link>
+<guid isPermaLink="true">https://everydog.nyc/</guid>
+<pubDate>Sun, 06 Dec 2026 05:51:14 +0000</pubDate>
+<category>Sidebar</category>
+<description>A map project showing dog license counts across New York City neighbourhoods, including which breeds cluster where.
+
+Key terms: data visualisation — showing information as charts or maps; breed — a particular type of dog or animal
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>5 déc. : Russie, hommage aux Invalides, Lagarde</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-05.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-05.html</guid>
-<pubDate>Sat, 05 Dec 2026 05:52:09 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Paris et Londres dénoncent une « manœuvre » de Moscou après la convocation de leurs ambassadeurs, la France rend hommage aux victimes de l'attentat raciste des Yvelines, et Christine Lagarde prend la tête du Forum économique mondial.
 
@@ -75,6 +99,18 @@ SUISSE
 • Les Suisses prévoient de dépenser moins pour leurs cadeaux de Noël cette année. (Swissinfo (EN): https://www.swissinfo.ch/eng/various/christmas-presents-the-swiss-will-spend-less-lets-cut-back-on-spending/92483682)
 
 Mots clés : convoquer un ambassadeur — le faire venir au ministère des Affaires étrangères pour lui signifier un mécontentement ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; un hommage national — une cérémonie officielle organisée par l'État en mémoire de victimes ; expulser — obliger une personne étrangère à quitter le territoire ; chahuter — perturber quelqu'un par des cris, des huées ou des bousculades ; flamber — augmenter très fortement et rapidement (pour des prix)</description>
+</item>
+<item>
+<title>Interiors inspired by Pantone's Aqua Splash</title>
+<link>https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/</guid>
+<pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>A lookbook of eight home interiors that share the mood of Aqua Splash, Pantone's new Colour of the Year.
+
+Key terms: lookbook — a collection of images showing a style or theme; colour of the year — a shade chosen annually to set design trends
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Should designers work in the code repo?</title>
@@ -133,6 +169,18 @@ SUISSE
 • Berne : le Grand Conseil a rejeté, par 98 voix contre 53, un fonds anticyclique destiné aux PME exportatrices touchées par des chocs économiques temporaires. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : convoquer un ambassadeur — l'appeler officiellement pour lui signifier un mécontentement ; la dissuasion nucléaire — la menace d'une riposte atomique pour empêcher une attaque ; une minorité de blocage — un groupe assez nombreux pour empêcher l'adoption d'une décision ; un hypertrucage — une image ou vidéo truquée par l'intelligence artificielle ; anticyclique — qui agit à contre-courant de la conjoncture économique ; un ralliement — le fait de rejoindre un camp ou un candidat</description>
+</item>
+<item>
+<title>SharkNinja's hairdryer gets two handles</title>
+<link>https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>SharkNinja has redesigned the hairdryer with two handles instead of the usual one.
+
+Key terms: ergonomics — designing products to fit the human body comfortably; reinvent — to change something so much it seems new
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Why good writers break the rules</title>
@@ -265,6 +313,42 @@ SUISSE
 Mots clés : une attaque hybride — une agression qui mêle moyens non militaires (cyberattaques, désinformation, sabotage) pour déstabiliser un pays ; durcir — rendre plus strict, plus sévère ; un réacteur nucléaire — l'installation où se produit la réaction qui fournit l'énergie d'une centrale nucléaire ; plafonner les prix — fixer un niveau maximal que les prix ne peuvent pas dépasser ; percer dans les sondages — progresser nettement et soudainement dans les intentions de vote ; un homologue — une personne qui occupe la même fonction dans un autre pays ou une autre organisation</description>
 </item>
 <item>
+<title>A restaurant that slowly rotates</title>
+<link>https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/</guid>
+<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Bompas &amp; Parr has created The Gastrolabe, a restaurant with surfaces that rotate in opposite directions, which they call a 'carousel of conviviality'.
+
+Key terms: contra-rotating — turning in opposite directions; conviviality — a friendly, lively, sociable atmosphere
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Alex Webb's vivid street photography</title>
+<link>https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226</guid>
+<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A look at Alex Webb's photographs, which capture the colourful, messy life of cities.
+
+Key terms: street photography — candid pictures of everyday life in public places; chronicle — a detailed record of events over time
+
+Source: It's Nice That</description>
+</item>
+<item>
+<title>Grassroots design versus top-down control</title>
+<link>https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b</link>
+<guid isPermaLink="true">https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b</guid>
+<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Argues that adaptable grassroots systems outlast top-down control, and asks whether AI language models will help or hurt democratic design decisions.
+
+Key terms: grassroots — coming from ordinary people rather than leaders; autocracy — rule by one person with total power
+
+Source: UX Collective</description>
+</item>
+<item>
 <title>We trust AI, but want someone to blame</title>
 <link>https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8</link>
 <guid isPermaLink="true">https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8</guid>
@@ -381,6 +465,30 @@ SUISSE
 • Après deux années de recul, la situation des PME horlogères suisses plutôt haut de gamme s'est stabilisée en 2026, selon un baromètre présenté à Neuchâtel. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : arraisonner — arrêter et contrôler un navire en mer ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; une primaire — une élection interne qui désigne le candidat d'un camp politique ; une OQTF — une obligation de quitter le territoire français, décidée par l'administration ; la collégialité — en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix ; une immatriculation — l'enregistrement officiel d'un véhicule, qui lui donne sa plaque</description>
+</item>
+<item>
+<title>Inside the relaunch of Life magazine</title>
+<link>https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226</guid>
+<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>An interview with Life's director of photography, Eve Lyons, about relaunching the magazine and carrying its 90-year legacy forward.
+
+Key terms: relaunch — to start something again in a new form; legacy — what is handed down from the past
+
+Source: It's Nice That</description>
+</item>
+<item>
+<title>Why cutting junior designers backfires</title>
+<link>https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb</link>
+<guid isPermaLink="true">https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb</guid>
+<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Argues that cutting designers, especially junior ones, removes the training ground where design judgment is built.
+
+Key terms: training ground — a place where skills are learned through practice; judgment — the ability to make good decisions
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>Studio Vacarme's flirtatious visual stories</title>
@@ -964,114 +1072,6 @@ Mots clés : une passe d'armes — un échange vif et polémique entre deux adve
 Key terms: product schedule — a list of every item specified for a project, with details like size and supplier; workflow — the sequence of steps used to get a piece of work done
 
 Source: Dezeen</description>
-</item>
-<item>
-<title>A beginner's guide to usability testing</title>
-<link>https://www.nngroup.com/articles/usability-testing-101/</link>
-<guid isPermaLink="true">https://www.nngroup.com/articles/usability-testing-101/</guid>
-<pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-<category>Nielsen Norman Group</category>
-<description>Explains usability testing: watching people try realistic tasks with an interface to spot problems and ideas for improvement. It argues anyone on a product team can learn to run it.
-
-Key terms: usability — how easy and pleasant something is to use; realistic task — an activity that mirrors what real users actually need to do
-
-Source: Nielsen Norman Group</description>
-</item>
-<item>
-<title>Kelly Wearstler picks Kiki Goti for 20x20</title>
-<link>https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler</guid>
-<pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>An interview with designer Kiki Goti, chosen by Kelly Wearstler for Dezeen's 20x20 project naming the most influential designers of the next 20 years.
-
-Key terms: influential — having a strong effect on how others think or work; to nominate — to formally put someone forward for an honour
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Vitra Design Museum shows Geoffrey Bawa</title>
-<link>https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum</guid>
-<pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>The Vitra Design Museum has unveiled an exhibition about Geoffrey Bawa, the Sri Lankan architect.
-
-Key terms: to unveil — to show something to the public for the first time; exhibition — a public display of works of art or design
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>How a solo designer uses AI</title>
-<link>https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e</link>
-<guid isPermaLink="true">https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e</guid>
-<pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>A designer working alone at a B2B company describes which AI tools helped, and which didn't, for prototyping, usability testing, research synthesis and feedback.
-
-Key terms: B2B — business-to-business: selling to companies, not consumers; synthesis — combining many findings into a clear overall picture
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Kiln brands weight-loss product Reset</title>
-<link>https://www.creativereview.co.uk/kiln-studio-identity-weight-loss-product-reset/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/kiln-studio-identity-weight-loss-product-reset/</guid>
-<pubDate>Fri, 27 Nov 2026 05:48:09 +0000</pubDate>
-<category>Creative Review</category>
-<description>Studio Kiln has designed the identity for Reset, a new weight-loss product, built around a friendly block-like character.
-
-Key terms: visual identity — the logo, colours, type and imagery that make a brand recognisable; brand character — a mascot or figure that represents a brand
-
-Source: Creative Review</description>
-</item>
-<item>
-<title>Designers should work in the real codebase</title>
-<link>https://mattstromawn.com/writing/mirror-mode/</link>
-<guid isPermaLink="true">https://mattstromawn.com/writing/mirror-mode/</guid>
-<pubDate>Fri, 27 Nov 2026 05:48:09 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay arguing that designers should work directly in the production code while also keeping a separate sandbox for prototyping.
-
-Key terms: codebase — all the source code of a software product; sandbox — a safe space for experimenting without affecting the real product
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>AI slop as an accessibility problem</title>
-<link>https://www.soren.work/writing/the-slopnami-is-an-accessibility-problem/</link>
-<guid isPermaLink="true">https://www.soren.work/writing/the-slopnami-is-an-accessibility-problem/</guid>
-<pubDate>Fri, 27 Nov 2026 05:48:09 +0000</pubDate>
-<category>Sidebar</category>
-<description>Argues that automation which saves the sender time often costs the receiver time, and that disabled people have the least room to absorb that cost.
-
-Key terms: slop — low-quality content produced in large amounts, often by AI; accessibility — how easily people with disabilities can use something
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>A survival guide to AI design slop</title>
-<link>https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4</link>
-<guid isPermaLink="true">https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4</guid>
-<pubDate>Fri, 27 Nov 2026 05:48:09 +0000</pubDate>
-<category>UX Collective</category>
-<description>An essay on how AI has changed UX design in unpredictable ways this year, with advice for designers on coping.
-
-Key terms: survival guide — practical advice for getting through a difficult situation; unpredictable — impossible to know in advance
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Are we really building better products?</title>
-<link>https://medium.com/design-bootcamp/are-we-actually-building-better-things-the-great-software-bazaar-c2494d208934</link>
-<guid isPermaLink="true">https://medium.com/design-bootcamp/are-we-actually-building-better-things-the-great-software-bazaar-c2494d208934</guid>
-<pubDate>Fri, 27 Nov 2026 05:48:09 +0000</pubDate>
-<category>Sidebar</category>
-<description>Argues that in today's crowded software market the winning product may be the one with the best story, not the best solution.
-
-Key terms: bazaar — a busy market with many sellers; narrative — the story told about something
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>26 nov. : sommet UE, droits de douane, Lisnard</title>
