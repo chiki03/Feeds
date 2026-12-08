@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-08",
+    "added": "2026-12-08T05:43:44Z",
+    "title": "8 déc. : aide à l'Ukraine, Conseil fédéral, Bolloré",
+    "lede": "Donald Trump menace de réduire l'aide à l'Ukraine en cas de « shutdown », la course au Conseil fédéral perd un candidat UDC et la campagne présidentielle française s'invite sur le terrain de la presse.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Donald Trump menace de réduire l'aide à l'Ukraine si l'administration américaine se retrouve en « shutdown ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine"
+          },
+          {
+            "text": "Volodymyr Zelensky affirme que « la position de la Russie n'a jamais été aussi faible depuis des années ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261207-ukraine-la-position-de-la-russie-n-a-jamais-%C3%A9t%C3%A9-aussi-faible-depuis-des-ann%C3%A9es-dit-zelensky"
+          },
+          {
+            "text": "Le président ukrainien appelle les États-Unis à faire pression sur la Russie, tandis que Donald Trump menace de nouvelles coupes dans le financement.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261208-ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
+          },
+          {
+            "text": "Invitée de Giorgia Meloni, Marine Le Pen critique une UE « technocratique » et défend une « Renaissance » de l'Europe.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/06/invitee-de-giorgia-meloni-marine-le-pen-etrille-lue-technocratique-et-defend-une-renaissan"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Présidentielle : huit candidats à l'Élysée ont été interrogés sur leur rapport à la presse et la liberté d'informer ; Marine Le Pen et Jean-Luc Mélenchon revendiquent le droit de critiquer les médias.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261207-pr%C3%A9sidentielle-le-pen-et-m%C3%A9lenchon-revendiquent-le-droit-%C3%A0-la-critique-dans-un-oral-sur-la-presse"
+          },
+          {
+            "text": "Affaire Deranque : la pression monte sur le député Raphaël Arnault, tandis que La France insoumise fait bloc derrière lui.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261207-affaire-deranque-la-pression-monte-sur-rapha%C3%ABl-arnault-lfi-fait-bloc"
+          },
+          {
+            "text": "Le gouvernement annonce des places supplémentaires et des mesures pour les boursiers ; la Fage souhaite la fin de la mobilisation étudiante, l'Unef et l'Union étudiante veulent continuer.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261207-places-suppl%C3%A9mentaires-boursiers-les-annonces-de-lecornu-pour-les-lyc%C3%A9ens-et-%C3%A9tudiants"
+          },
+          {
+            "text": "L'homme d'affaires Vincent Bolloré a été giflé en entrant au tribunal, où s'ouvrait son procès.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Conseil fédéral : l'UDC valaisan Michael Graber retire sa candidature à la succession de Guy Parmelin, en invoquant la protection de sa sphère privée.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-michael-graber-retire-sa-candidature-29438853.html"
+          },
+          {
+            "text": "Guy Parmelin se dit déçu que la liste de l'UDC ne compte aucun candidat romand.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Depuis Genève, l'ONU et ses partenaires demandent 37 milliards de dollars pour venir en aide à 148 millions de personnes en 2027.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "La Confédération a reçu jusqu'ici douze signalements de cyberattaques utilisant l'intelligence artificielle contre des infrastructures critiques.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "L'Union européenne encourage les fusions afin de faire de ses entreprises des « champions mondiaux ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261207-l-ue-encourage-les-fusions-pour-faire-de-ses-entreprises-des-champions-mondiaux"
+          },
+          {
+            "text": "Pour la CFDT, la retraite par capitalisation n'est « pas un tabou », mais « pas la baguette magique ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261207-la-retraite-par-capitalisation-pas-un-tabou-mais-pas-la-baguette-magique-pour-la-cfdt"
+          },
+          {
+            "text": "Le laboratoire danois Novo lancera sa pilule amaigrissante Wegovy au Danemark le 21 décembre.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/07/novo-lance-sa-pilule-amaigrissante-wegovy-au-danemark-le-21-decembre"
+          },
+          {
+            "text": "Droits TV de la Ligue 1 : beIN Sports et Disney+ font monter les enchères et les négociations se poursuivent.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261207-droits-tv-de-la-l1-bein-sports-et-disney-font-monter-les-ench%C3%A8res-les-n%C3%A9gociations-se-poursuivent"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "un « shutdown »",
+        "la paralysie partielle de l'administration américaine faute de budget voté"
+      ],
+      [
+        "faire bloc",
+        "se rassembler pour défendre quelqu'un ou une position commune"
+      ],
+      [
+        "se retirer d'une course",
+        "renoncer à être candidat à une élection"
+      ],
+      [
+        "la retraite par capitalisation",
+        "un système où chacun épargne et place de l'argent pour financer sa propre retraite"
+      ],
+      [
+        "un appel humanitaire",
+        "une demande de fonds lancée pour aider des populations en détresse"
+      ],
+      [
+        "une fusion",
+        "le regroupement de deux entreprises en une seule"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-06",
     "added": "2026-12-06T05:44:00Z",
     "title": "6 déc. : visas russes, fin du 49.3 ?, Just Eat",
@@ -2693,265 +2827,6 @@
       [
         "donner son feu vert",
         "autoriser officiellement"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "added": "2026-11-16T05:44:28Z",
-    "title": "16 nov. : Estonie, médias tchèques, Booking.com",
-    "lede": "L'Estonie décide de fermer sa frontière avec la Russie après une tentative de sabotage, des centaines de milliers de Tchèques défendent leurs médias publics et plus de 800 hôtels suisses s'attaquent à Booking.com.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "L'Estonie accuse Moscou d'une tentative de sabotage visant une usine de drones et décide de fermer ses points de passage à la frontière russe.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261115-estonie-accuse-russie-tentative-sabotage-et-d%C3%A9cide-de-fermer-fronti%C3%A8re"
-          },
-          {
-            "text": "Guerre en Ukraine : des drones ukrainiens ont frappé une usine pétrochimique dans le centre de la Russie.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261115-usine-p%C3%A9trochimique-frapp%C3%A9e-par-drones-ukrainiens-dans-centre-russie"
-          },
-          {
-            "text": "Volodymyr Zelensky souhaite consulter les Ukrainiens sur d'éventuelles concessions territoriales dans le cadre des négociations de paix.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261115-zelensky-veut-consulter-les-ukrainiens-sur-d-%C3%A9ventuelles-concessions-territoriales"
-          },
-          {
-            "text": "République tchèque : des centaines de milliers de personnes ont manifesté à Prague contre un projet de réforme du financement des médias publics.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261116-r%C3%A9forme-du-financement-des-m%C3%A9dias-publics-les-tch%C3%A8ques-manifestent-en-masse"
-          },
-          {
-            "text": "Pays-Bas : le Premier ministre Rob Jetten prolonge les pourparlers de crise pour tenter de sauver sa coalition.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/15/pays-bas-jetten-prolonge-les-pourparlers-de-crise-pour-sauver-sa-coalition"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Emmanuel Macron dénonce « ceux qui veulent rationner » l'aide à l'Ukraine ; Marine Le Pen lui a répondu.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/15/emmanuel-macron-denonce-ceux-qui-veulent-rationner-laide-a-lukraine-pour-lobliger-a-une-pa"
-          },
-          {
-            "text": "Présidentielle 2027 : Édouard Philippe accepte une réunion autour de Gérard Larcher, mais refuse qu'on y parle d'une primaire.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261115-philippe-d-accord-pour-une-r%C3%A9union-autour-de-larcher-mais-pas-pour-parler-d-une-primaire"
-          },
-          {
-            "text": "Dans son premier sondage, Teddy Riner est crédité de 4,5 % des intentions de vote, tandis que David Lisnard gagne des points.",
-            "source": "France 24",
-            "link": "https://france24.com/fr/france/20261115-pr%C3%A9sidentielle-2027-teddy-riner-cr%C3%A9dit%C3%A9-de-4-5-dans-un-sondage-david-lisnard-gagne-des-points"
-          },
-          {
-            "text": "Football : la France a souffert contre la Turquie mais décroche sa qualification pour les quarts de finale de la Ligue des nations.",
-            "source": "France 24",
-            "link": "https://france24.com/fr/sports/20261115-ligue-des-nations-la-france-se-qualifie-dans-la-douleur-contre-la-turquie"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "La Cour européenne des droits de l'homme condamne la Suisse pour des violences commises par deux policiers genevois.",
-            "source": "Le Temps",
-            "link": "https://www.letemps.ch/suisse/geneve/la-cedh-condamne-la-suisse-pour-des-violences-policieres-a-geneve"
-          },
-          {
-            "text": "Football : Manuel Akanji quitte l'équipe de Suisse lors de ce rassemblement de Ligue des nations, rapporte la RTS.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/sport/football/2026/article/ligue-des-nations-manuel-akanji-quitte-l-equipe-de-suisse-29416541.html"
-          },
-          {
-            "text": "Natation : Roman Mityukov améliore son record de Suisse du 200 m dos.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/sport/autres-sports/2026/article/roman-mityukov-ameliore-son-record-de-suisse-sur-200m-dos-29416971.html"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "Plus de 800 hôtels suisses portent plainte contre Booking.com et rejoignent ainsi une plainte collective contre la plateforme de réservation.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/economie/2026/article/booking-com-plus-de-800-hotels-suisses-portent-plainte-29416625.html"
-          },
-          {
-            "text": "La reprise des exportations dans le Golfe fait reculer les prix du carburant.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261115-la-reprise-des-exportations-dans-le-golfe-fait-reculer-les-prix-du-carburant"
-          },
-          {
-            "text": "Meta, Google, Microsoft… France 24 s'interroge sur la dépendance technologique de l'Europe envers les géants américains.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261115-m%C3%A9ta-google-microsoft-l-europe-sous-perfusion-technologique"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "une tentative de sabotage",
-        "un essai, réussi ou non, d'endommager volontairement une installation"
-      ],
-      [
-        "des concessions territoriales",
-        "l'abandon d'une partie de son territoire au profit d'un autre pays"
-      ],
-      [
-        "une primaire",
-        "une élection préalable pour désigner le candidat unique d'un camp politique"
-      ],
-      [
-        "une plainte collective",
-        "une action en justice menée ensemble par de nombreux plaignants"
-      ],
-      [
-        "être sous perfusion",
-        "dépendre entièrement d'une aide extérieure pour fonctionner"
-      ],
-      [
-        "dans la douleur",
-        "avec beaucoup de difficulté"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "added": "2026-11-15T05:55:00Z",
-    "title": "15 nov. : Donbass, acte V, austérité à Genève",
-    "lede": "Volodymyr Zelensky affirme que Washington a proposé l'échange du Donbass contre une adhésion à l'Otan, la France manifeste pour un cinquième samedi et Genève défile contre les coupes budgétaires.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Ukraine : selon Volodymyr Zelensky, Washington a proposé que Kiev cède le Donbass en échange d'une adhésion à l'Otan.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261114-washington-propos%C3%A9-kiev-c%C3%A8de-donbass-%C3%A9change-adh%C3%A9sion-otan-affirme-zelensky"
-          },
-          {
-            "text": "Emmanuel Macron affirme que « ceux qui veulent rationner » l'aide à l'Ukraine cherchent à « l'obliger à une paix injuste ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261114-macron-affirme-que-ceux-qui-veulent-rationner-l-aide-%C3%A0-l-ukraine-veulent-l-obliger-%C3%A0-une-paix-injuste"
-          },
-          {
-            "text": "Volodymyr Zelensky met en garde contre la volonté de Moscou de redessiner sa sphère d'« influence » en Europe.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261114-zelensky-warns-of-moscow-seeking-to-redraw-influence-in-europe"
-          },
-          {
-            "text": "Plusieurs pays européens lancent une campagne pour clarifier l'origine des tomates vendues aux consommateurs.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/11/14/plusieurs-pays-europeens-lancent-une-campagne-pour-clarifier-lorigine-des-tomates"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Acte V de la colère sociale : la mobilisation de samedi est en baisse, mais des incidents ont éclaté dans plusieurs villes.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261114-manifestations-du-14-novembre-en-direct-des-revendications-diverses-en-amont-de-l-acte-v"
-          },
-          {
-            "text": "Selon le ministère de l'Intérieur, plus de 100 000 personnes ont manifesté dans toute la France.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/france/20261114-live-france-mobilises-in-fifth-wave-of-student-protests"
-          },
-          {
-            "text": "Vie chère, moyens pour l'éducation, protection de l'enfance : les revendications de ce nouveau samedi de mobilisation sont variées.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/14/vie-chere-moyens-pour-leducation-protection-infantile-nouveau-samedi-de-mobilisation-dans-"
-          },
-          {
-            "text": "Présidentielle : Teddy Riner réfute être macroniste et qualifie de « baiser empoisonné » les félicitations d'Emmanuel Macron.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261114-teddy-riner-r%C3%A9fute-%C3%AAtre-macroniste-qualifie-baiser-empoisonn%C3%A9-f%C3%A9licitations-macron"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Genève : plusieurs milliers de personnes ont manifesté samedi à l'appel de la Coalition contre l'austérité, opposée aux coupes budgétaires.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/regions/geneve/2026/article/geneve-des-milliers-de-manifestants-contre-l-austerite-29415964.html"
-          },
-          {
-            "text": "Lutte contre la pauvreté : la Suisse crée un nouveau Conseil consacré à cette question.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/suisse/2026/article/lutte-contre-la-pauvrete-la-suisse-cree-un-nouveau-conseil-29410844.html"
-          },
-          {
-            "text": "L'Union syndicale suisse prévoit une initiative populaire pour un salaire minimum de 5000 francs à plein temps après l'apprentissage.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Vaud : la nouvelle ligne de tram Lausanne–Renens entrera en service commercial le 13 décembre, après le feu vert de l'Office fédéral des transports.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "Panne mondiale : Microsoft affirme que ses services sont désormais entièrement rétablis et se dit « profondément désolé ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261114-les-services-de-microsoft-sont-quasiment-r%C3%A9tablis-l-entreprise-se-dit-profond%C3%A9ment-d%C3%A9sol%C3%A9e"
-          },
-          {
-            "text": "Fusion des coopératives Migros : la Commission de la concurrence renonce pour l'instant à enquêter, malgré les critiques de producteurs.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "L'Agence internationale de l'énergie constate des prix du diesel élevés en Europe, malgré une offre mondiale de pétrole excédentaire.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/13/laie-constate-des-prix-du-diesel-europeen-eleves-malgre-une-offre-mondiale-de-petrole-exce"
-          },
-          {
-            "text": "L'affaire Nvidia s'invite dans les discussions sur la sécurité de l'intelligence artificielle entre la Chine et les États-Unis.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261114-affaire-nvidia-invite-dans-discussions-s%C3%A9curit%C3%A9-ia-entre-chine-%C3%A9tats-unis"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "rationner",
-        "limiter la quantité de quelque chose que l'on distribue, ici l'aide accordée"
-      ],
-      [
-        "une adhésion",
-        "le fait de devenir membre d'une organisation, comme l'Otan ou l'UE"
-      ],
-      [
-        "un baiser empoisonné",
-        "un soutien en apparence favorable qui finit par nuire à celui qui le reçoit"
-      ],
-      [
-        "une coupe budgétaire",
-        "une réduction des dépenses prévues dans un budget public"
-      ],
-      [
-        "la vie chère",
-        "le niveau élevé des prix, qui pèse sur le pouvoir d'achat"
       ]
     ]
   }
