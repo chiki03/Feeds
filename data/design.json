@@ -1,5 +1,149 @@
 [
   {
+    "title": "Kiln brands weight-loss product Reset",
+    "link": "https://www.creativereview.co.uk/kiln-studio-identity-weight-loss-product-reset/",
+    "source": "Creative Review",
+    "date": "",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "Kiln Studio has designed the identity for a new weight-loss product called Reset, built around a block-like character named Ester.",
+    "terms": [
+      [
+        "identity",
+        "the visual system that represents a brand"
+      ],
+      [
+        "mascot",
+        "a character used to represent a brand"
+      ]
+    ]
+  },
+  {
+    "title": "Designing Google's identity for the AI era",
+    "link": "https://design.google/library/google-ai-era-visual-identity",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "Google's design team writes about evolving its visual identity for the AI era.",
+    "terms": [
+      [
+        "visual identity",
+        "logos, colours and type that define a brand's look"
+      ],
+      [
+        "evolve",
+        "to change gradually over time"
+      ]
+    ]
+  },
+  {
+    "title": "Product design in an AI world",
+    "link": "https://hcokim.com/ai-design",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "An essay on how product design changes in a world shaped by AI.",
+    "terms": [
+      [
+        "product design",
+        "designing how a digital or physical product works and looks"
+      ],
+      [
+        "workflow",
+        "the sequence of steps used to get work done"
+      ]
+    ]
+  },
+  {
+    "title": "Every AI word of 2026",
+    "link": "https://armanckeser.com/writing/ai-words-2026",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "A roundup of the AI-related words that became common during 2026.",
+    "terms": [
+      [
+        "buzzword",
+        "a fashionable word used often, sometimes without much meaning"
+      ],
+      [
+        "jargon",
+        "special words used by a particular group"
+      ]
+    ]
+  },
+  {
+    "title": "Meta's Muse Charm device goes on sale",
+    "link": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+    "source": "Dezeen",
+    "date": "2026-12-07",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "Meta's Muse Charm has gone on sale, and its design team talks about wanting to build trust in the AI model behind it.",
+    "terms": [
+      [
+        "wearable",
+        "a device worn on the body"
+      ],
+      [
+        "trust",
+        "belief that something is reliable"
+      ]
+    ]
+  },
+  {
+    "title": "Elmo Studios designs electric bike showroom",
+    "link": "https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-brooklyn/",
+    "source": "Dezeen",
+    "date": "2026-12-07",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "Elmo Studios has created an electric bike showroom in Brooklyn that it describes as industrial yet polished.",
+    "terms": [
+      [
+        "showroom",
+        "a space where products are displayed for buyers"
+      ],
+      [
+        "industrial",
+        "plain and raw, like a factory"
+      ]
+    ]
+  },
+  {
+    "title": "Lord of the Rings calligrapher and map-maker",
+    "link": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
+    "source": "It's Nice That",
+    "date": "2026-12-07",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "A profile of Daniel Reeve, the calligrapher and map-maker behind the lettering and maps of The Lord of the Rings films.",
+    "terms": [
+      [
+        "calligrapher",
+        "an artist of decorative handwriting"
+      ],
+      [
+        "worldbuilding",
+        "creating the details of an imaginary world"
+      ]
+    ]
+  },
+  {
+    "title": "No Ideas launches artistic book imprint",
+    "link": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+    "source": "It's Nice That",
+    "date": "2026-12-07",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "The studio No Ideas has a publishing imprint that treats book design with artistic freedom and slow printing.",
+    "terms": [
+      [
+        "imprint",
+        "a brand name under which books are published"
+      ],
+      [
+        "print run",
+        "the number of copies printed at one time"
+      ]
+    ]
+  },
+  {
     "title": "Can machines have gut feelings?",
     "link": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
     "source": "Sidebar",
@@ -250,6 +394,24 @@
       ]
     ],
     "added": "2026-12-04T05:51:22Z"
+  },
+  {
+    "title": "Weekend Type reissues Central Avenue typeface",
+    "link": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+    "source": "It's Nice That",
+    "date": "2026-12-03",
+    "added": "2026-12-08T05:51:05Z",
+    "summary": "Weekend Type has reissued its Central Avenue typeface with a new lowercase and a stencil version.",
+    "terms": [
+      [
+        "lowercase",
+        "small letters, as opposed to capitals"
+      ],
+      [
+        "stencil",
+        "letters with gaps so they can be cut and painted through"
+      ]
+    ]
   },
   {
     "title": "A restaurant that slowly rotates",
@@ -914,168 +1076,6 @@
       [
         "definition",
         "how clearly something is specified or outlined"
-      ]
-    ]
-  },
-  {
-    "title": "Cutting AI-written code in product design",
-    "link": "https://uxdesign.cc/how-i-cut-claude-tokens-by-up-to-95-in-product-design-and-improved-design-quality-d9dc7cec148f",
-    "source": "UX Collective",
-    "date": "2026-11-28",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "A designer explains how he sharply reduced the amount of code an AI assistant writes for him, by building a process led by humans.",
-    "terms": [
-      [
-        "human-led",
-        "directed and controlled by people rather than machines"
-      ],
-      [
-        "workflow",
-        "the sequence of steps used to get work done"
-      ]
-    ]
-  },
-  {
-    "title": "Japan's ever-growing calendar of anniversaries",
-    "link": "https://uxdesign.cc/the-day-after-a-holiday-japan-doesnt-have-2060c9e6b093",
-    "source": "UX Collective",
-    "date": "2026-11-28",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "An essay on how Japan has thousands of registered commemorative days and keeps importing new ones.",
-    "terms": [
-      [
-        "anniversary",
-        "a date that marks an event each year"
-      ],
-      [
-        "commemorate",
-        "to honour or remember something publicly"
-      ]
-    ]
-  },
-  {
-    "title": "What AI work is doing to designers",
-    "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
-    "source": "UX Collective",
-    "date": "2026-11-28",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "The first essay in a series where designers reflect on how AI is changing the people who do the work. It raises questions rather than offering firm answers.",
-    "terms": [
-      [
-        "reflect",
-        "to think carefully and seriously about something"
-      ],
-      [
-        "series",
-        "a set of related pieces published one after another"
-      ]
-    ]
-  },
-  {
-    "title": "When agents replace screens, design begins",
-    "link": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
-    "source": "UX Collective",
-    "date": "2026-11-28",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "Argues that as AI agents take over the interface, designers should shift from drawing screens to defining meaning, relationships and structures of knowledge.",
-    "terms": [
-      [
-        "ontology",
-        "a structured map of concepts and how they relate"
-      ],
-      [
-        "agent",
-        "software that acts on a person's behalf"
-      ]
-    ]
-  },
-  {
-    "title": "Five playful streetwear products",
-    "link": "https://www.dezeen.com/2026/11/28/novelty-streetwear-products-elevate-everyday",
-    "source": "Dezeen",
-    "date": "2026-11-28",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "A roundup of five novelty streetwear items chosen for adding some fun to everyday clothing.",
-    "terms": [
-      [
-        "novelty",
-        "new, unusual and often playful"
-      ],
-      [
-        "streetwear",
-        "casual clothing inspired by skate and urban culture"
-      ]
-    ]
-  },
-  {
-    "title": "London Museum opens its new home",
-    "link": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week/",
-    "source": "Dezeen",
-    "date": "2026-11-28",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "A weekly round-up led by the opening of the long-awaited London Museum.",
-    "terms": [
-      [
-        "highly anticipated",
-        "eagerly awaited by many people"
-      ],
-      [
-        "round-up",
-        "a short summary of several news stories"
-      ]
-    ]
-  },
-  {
-    "title": "Lighting that feels just right",
-    "link": "https://blog.maximeheckel.com/posts/lighting-that-feels-just-right/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "A blog post about creating lighting that feels just right, linked on Sidebar.",
-    "terms": [
-      [
-        "just right",
-        "exactly as it should be, neither too much nor too little"
-      ],
-      [
-        "lighting",
-        "the way light is arranged in a scene or space"
-      ]
-    ]
-  },
-  {
-    "title": "Forward-deployed design as plumbing",
-    "link": "https://blog.ronbronson.com/forward-deployed-design-as-plumbing",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-28T05:47:18Z",
-    "summary": "An essay comparing forward-deployed design work to plumbing, linked on Sidebar.",
-    "terms": [
-      [
-        "forward-deployed",
-        "working directly on site with a client or team"
-      ],
-      [
-        "plumbing",
-        "the hidden pipes that make a system work; figuratively, unglamorous infrastructure"
-      ]
-    ]
-  },
-  {
-    "title": "SketchUp plugin links models and product schedules",
-    "link": "https://www.dezeen.com/2026/11/27/programa-extension-sketchup-models-and-product-schedules-one-workflow/",
-    "source": "Dezeen",
-    "date": "2026-11-27",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "Programa has released an extension that connects SketchUp 3D models with interior product schedules, so designers can manage both in a single workflow.",
-    "terms": [
-      [
-        "product schedule",
-        "a list of every item specified for a project, with details like size and supplier"
-      ],
-      [
-        "workflow",
-        "the sequence of steps used to get a piece of work done"
       ]
     ]
   }
