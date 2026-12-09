@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 05:43:39 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 05:51:00 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>9 déc. : AfD au pouvoir, 49.3 sur la Sécu, Chiesa</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-09.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-09.html</guid>
-<pubDate>Wed, 09 Dec 2026 05:44:35 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 05:52:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>L'extrême droite prend la tête d'un Land allemand pour la première fois depuis la guerre, Sébastien Lecornu recourt au 49.3 pour le budget de la Sécurité sociale et la course au Conseil fédéral accueille Marco Chiesa.
 
@@ -43,10 +43,34 @@ SUISSE
 Mots clés : un Land — un des seize États fédérés qui composent l'Allemagne ; engager le 49.3 — faire adopter un texte sans vote à l'Assemblée, sauf si une motion de censure renverse le gouvernement ; une motion de censure — un texte par lequel les députés peuvent faire tomber le gouvernement ; un ticket — la liste des candidats officiels qu'un parti présente pour une élection ; la double majorité — l'exigence d'obtenir à la fois la majorité du peuple et celle des cantons ; une césure — une rupture nette entre deux périodes</description>
 </item>
 <item>
+<title>Design systems as infrastructure</title>
+<link>https://writing.mariusz.cc/design-systems-as-infrastructure/</link>
+<guid isPermaLink="true">https://writing.mariusz.cc/design-systems-as-infrastructure/</guid>
+<pubDate>Wed, 09 Dec 2026 05:51:00 +0000</pubDate>
+<category>Sidebar</category>
+<description>An essay arguing that design systems should be treated as infrastructure.
+
+Key terms: design system — a shared set of components and rules for building products; infrastructure — the basic underlying systems that everything else depends on
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Migrating CSS with AI help</title>
+<link>https://garden.bradwoods.io/notes/ai/css-migration-using-ai</link>
+<guid isPermaLink="true">https://garden.bradwoods.io/notes/ai/css-migration-using-ai</guid>
+<pubDate>Wed, 09 Dec 2026 05:51:00 +0000</pubDate>
+<category>Sidebar</category>
+<description>Notes on using AI to carry out a CSS migration.
+
+Key terms: migration — moving code from one system or format to another; stylesheet — a file that controls how a web page looks
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>8 déc. : aide à l'Ukraine, Conseil fédéral, Bolloré</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-08.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-08.html</guid>
-<pubDate>Tue, 08 Dec 2026 05:52:05 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Donald Trump menace de réduire l'aide à l'Ukraine en cas de « shutdown », la course au Conseil fédéral perd un candidat UDC et la campagne présidentielle française s'invite sur le terrain de la presse.
 
@@ -75,6 +99,30 @@ SUISSE
 • Droits TV de la Ligue 1 : beIN Sports et Disney+ font monter les enchères et les négociations se poursuivent. (France 24: https://www.france24.com/fr/info-en-continu/20261207-droits-tv-de-la-l1-bein-sports-et-disney-font-monter-les-ench%C3%A8res-les-n%C3%A9gociations-se-poursuivent)
 
 Mots clés : un « shutdown » — la paralysie partielle de l'administration américaine faute de budget voté ; faire bloc — se rassembler pour défendre quelqu'un ou une position commune ; se retirer d'une course — renoncer à être candidat à une élection ; la retraite par capitalisation — un système où chacun épargne et place de l'argent pour financer sa propre retraite ; un appel humanitaire — une demande de fonds lancée pour aider des populations en détresse ; une fusion — le regroupement de deux entreprises en une seule</description>
+</item>
+<item>
+<title>Twelve standout pieces from Design Miami</title>
+<link>https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026</guid>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen picks twelve designs it noticed at the Design Miami 2026 fair.
+
+Key terms: design fair — an event where galleries and makers show and sell design objects; collectible design — limited-edition furniture and objects treated like art
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Antolini's stone surfaces and speakers</title>
+<link>https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom/</guid>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>A Dezeen Showroom roundup of stone surfaces, speakers and other products from the stone company Antolini.
+
+Key terms: surface — a slab material used for floors, walls or countertops; showroom — a space where products are displayed for buyers
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Kiln brands weight-loss product Reset</title>
@@ -123,6 +171,42 @@ Source: Sidebar</description>
 Key terms: buzzword — a fashionable word used often, sometimes without much meaning; jargon — special words used by a particular group
 
 Source: Sidebar</description>
+</item>
+<item>
+<title>How Dr. Martens turns heritage into brand love</title>
+<link>https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>Neil Cummings of Dr. Martens explains how the brand uses its long history to build love and belief among fans.
+
+Key terms: in-house — done by a company's own team rather than an agency; heritage brand — a brand whose long history is part of its appeal
+
+Source: It's Nice That</description>
+</item>
+<item>
+<title>Deniz Sabuncu's street photos feel like magic</title>
+<link>https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A look at Deniz Sabuncu's slightly 'off' photographs, which read less like urban photography and more like street magic.
+
+Key terms: street photography — candid pictures of everyday life in public places; uncanny — strange in a way that feels familiar yet unsettling
+
+Source: It's Nice That</description>
+</item>
+<item>
+<title>Career advice: you're still learning</title>
+<link>https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226</guid>
+<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A creative career advice column reminding readers that everyone, at every stage, is still learning.
+
+Key terms: conundrum — a confusing and difficult problem; career ladder — the series of steps up through jobs in a profession
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>Meta's Muse Charm device goes on sale</title>
@@ -957,70 +1041,10 @@ Key terms: retro — imitating styles from the recent past; sculptural — havin
 Source: Dezeen</description>
 </item>
 <item>
-<title>Pebbles and objects shaped by use</title>
-<link>https://mouthprint.com/e/worn-into-shape</link>
-<guid isPermaLink="true">https://mouthprint.com/e/worn-into-shape</guid>
-<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
-<category>Sidebar</category>
-<description>A visual piece picked by Sidebar about how a pebble gets its shape through contact, and how collected objects take shape the same way.
-
-Key terms: worn — changed in shape by long use or rubbing; tactile — related to the sense of touch
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>An engineer says AI made him faster</title>
-<link>https://veszelovszki.com/a/tpe/</link>
-<guid isPermaLink="true">https://veszelovszki.com/a/tpe/</guid>
-<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
-<category>Sidebar</category>
-<description>A post shared on Sidebar in which the author says AI makes him about a hundred times faster and has changed how he works.
-
-Key terms: productivity — how much work someone gets done; hyperbole — deliberate exaggeration for effect
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>A VS Code tool for design.md files</title>
-<link>https://christianoliff.com/blog/design-md-vs-code-extension/</link>
-<guid isPermaLink="true">https://christianoliff.com/blog/design-md-vs-code-extension/</guid>
-<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
-<category>Sidebar</category>
-<description>A code editor extension that adds checking, autocomplete and a live preview for design.md files that describe a design system.
-
-Key terms: linting — automatically checking code or text for errors; design system — a shared set of rules and components for a product's look
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Sheba wants cats to adore their owners</title>
-<link>https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/</guid>
-<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
-<category>Creative Review</category>
-<description>A social media campaign by AMV BBDO for the cat food brand Sheba, built around a feeding challenge to bring aloof cats closer to their owners.
-
-Key terms: aloof — distant and not friendly; social campaign — advertising designed for social media platforms
-
-Source: Creative Review</description>
-</item>
-<item>
-<title>AI exposed old cracks in creative work</title>
-<link>https://www.creativereview.co.uk/ai-exposed-cracks-creative-industry-mike-teevee-report/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/ai-exposed-cracks-creative-industry-mike-teevee-report/</guid>
-<pubDate>Mon, 30 Nov 2026 05:53:26 +0000</pubDate>
-<category>Creative Review</category>
-<description>A report by production company MikeTeevee with in-house agency teams finds that many worries blamed on AI already existed in the industry.
-
-Key terms: in-house agency — a company's own internal creative team; expose — to reveal something that was hidden
-
-Source: Creative Review</description>
-</item>
-<item>
 <title>29 nov. : votations, budget de l'UE, Espagne</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-11-29.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-11-29.html</guid>
-<pubDate>Sun, 29 Nov 2026 05:48:27 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 05:45:32 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Les Suisses votent sur quatre objets, l'Espagne tient des législatives décisives, l'UE reste sans accord sur son budget et la France se mobilise contre les violences faites aux femmes.
 
@@ -1049,30 +1073,6 @@ SUISSE
 • En Manche, l'effondrement mystérieux de la sole inquiète pêcheurs et restaurateurs. (France 24: https://www.france24.com/fr/info-en-continu/20261128-en-manche-le-myst%C3%A9rieux-effondrement-de-la-sole-inqui%C3%A8te-p%C3%AAcheurs-et-restaurateurs)
 
 Mots clés : une votation — en Suisse, un scrutin où le peuple se prononce directement sur un texte ; un objet (de votation) — chacun des textes soumis au vote le même jour ; une perquisition — une fouille d'un lieu ordonnée par la justice pour trouver des preuves ; les législatives — les élections qui désignent les députés du Parlement ; la note souveraine — l'évaluation, par une agence, de la capacité d'un État à rembourser sa dette</description>
-</item>
-<item>
-<title>Apple Music's identity is made by sound</title>
-<link>https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/</guid>
-<pubDate>Sun, 29 Nov 2026 05:47:27 +0000</pubDate>
-<category>Creative Review</category>
-<description>A new Apple Music brand identity created by TBWA\Media Arts Lab with the musician Fred again.., aiming to turn music into visuals.
-
-Key terms: brand identity — the visual system a company uses to be recognised; distill — to reduce something to its essential part
-
-Source: Creative Review</description>
-</item>
-<item>
-<title>High fidelity, low definition</title>
-<link>https://www.seangood.win/articles/high-fidelity-low-definition</link>
-<guid isPermaLink="true">https://www.seangood.win/articles/high-fidelity-low-definition</guid>
-<pubDate>Sun, 29 Nov 2026 05:47:27 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay picked by Sidebar contrasting high fidelity with low definition; the headline is all that was read.
-
-Key terms: high fidelity — closely resembling the finished product; definition — how clearly something is specified or outlined
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>28 nov. : récession, mer Noire, crack à Genève</title>

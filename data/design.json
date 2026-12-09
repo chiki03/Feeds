@@ -1,5 +1,77 @@
 [
   {
+    "title": "Design systems as infrastructure",
+    "link": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-09T05:51:00Z",
+    "summary": "An essay arguing that design systems should be treated as infrastructure.",
+    "terms": [
+      [
+        "design system",
+        "a shared set of components and rules for building products"
+      ],
+      [
+        "infrastructure",
+        "the basic underlying systems that everything else depends on"
+      ]
+    ]
+  },
+  {
+    "title": "Migrating CSS with AI help",
+    "link": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-09T05:51:00Z",
+    "summary": "Notes on using AI to carry out a CSS migration.",
+    "terms": [
+      [
+        "migration",
+        "moving code from one system or format to another"
+      ],
+      [
+        "stylesheet",
+        "a file that controls how a web page looks"
+      ]
+    ]
+  },
+  {
+    "title": "Twelve standout pieces from Design Miami",
+    "link": "https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026",
+    "source": "Dezeen",
+    "date": "2026-12-08",
+    "added": "2026-12-09T05:51:00Z",
+    "summary": "Dezeen picks twelve designs it noticed at the Design Miami 2026 fair.",
+    "terms": [
+      [
+        "design fair",
+        "an event where galleries and makers show and sell design objects"
+      ],
+      [
+        "collectible design",
+        "limited-edition furniture and objects treated like art"
+      ]
+    ]
+  },
+  {
+    "title": "Antolini's stone surfaces and speakers",
+    "link": "https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom/",
+    "source": "Dezeen",
+    "date": "2026-12-08",
+    "added": "2026-12-09T05:51:00Z",
+    "summary": "A Dezeen Showroom roundup of stone surfaces, speakers and other products from the stone company Antolini.",
+    "terms": [
+      [
+        "surface",
+        "a slab material used for floors, walls or countertops"
+      ],
+      [
+        "showroom",
+        "a space where products are displayed for buyers"
+      ]
+    ]
+  },
+  {
     "title": "Kiln brands weight-loss product Reset",
     "link": "https://www.creativereview.co.uk/kiln-studio-identity-weight-loss-product-reset/",
     "source": "Creative Review",
@@ -68,6 +140,60 @@
       [
         "jargon",
         "special words used by a particular group"
+      ]
+    ]
+  },
+  {
+    "title": "How Dr. Martens turns heritage into brand love",
+    "link": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+    "source": "It's Nice That",
+    "date": "2026-12-07",
+    "added": "2026-12-09T05:51:00Z",
+    "summary": "Neil Cummings of Dr. Martens explains how the brand uses its long history to build love and belief among fans.",
+    "terms": [
+      [
+        "in-house",
+        "done by a company's own team rather than an agency"
+      ],
+      [
+        "heritage brand",
+        "a brand whose long history is part of its appeal"
+      ]
+    ]
+  },
+  {
+    "title": "Deniz Sabuncu's street photos feel like magic",
+    "link": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+    "source": "It's Nice That",
+    "date": "2026-12-07",
+    "added": "2026-12-09T05:51:00Z",
+    "summary": "A look at Deniz Sabuncu's slightly 'off' photographs, which read less like urban photography and more like street magic.",
+    "terms": [
+      [
+        "street photography",
+        "candid pictures of everyday life in public places"
+      ],
+      [
+        "uncanny",
+        "strange in a way that feels familiar yet unsettling"
+      ]
+    ]
+  },
+  {
+    "title": "Career advice: you're still learning",
+    "link": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226",
+    "source": "It's Nice That",
+    "date": "2026-12-07",
+    "added": "2026-12-09T05:51:00Z",
+    "summary": "A creative career advice column reminding readers that everyone, at every stage, is still learning.",
+    "terms": [
+      [
+        "conundrum",
+        "a confusing and difficult problem"
+      ],
+      [
+        "career ladder",
+        "the series of steps up through jobs in a profession"
       ]
     ]
   },
@@ -950,132 +1076,6 @@
       [
         "sculptural",
         "having the shaped, three-dimensional quality of sculpture"
-      ]
-    ]
-  },
-  {
-    "title": "Pebbles and objects shaped by use",
-    "link": "https://mouthprint.com/e/worn-into-shape",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "A visual piece picked by Sidebar about how a pebble gets its shape through contact, and how collected objects take shape the same way.",
-    "terms": [
-      [
-        "worn",
-        "changed in shape by long use or rubbing"
-      ],
-      [
-        "tactile",
-        "related to the sense of touch"
-      ]
-    ]
-  },
-  {
-    "title": "An engineer says AI made him faster",
-    "link": "https://veszelovszki.com/a/tpe/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "A post shared on Sidebar in which the author says AI makes him about a hundred times faster and has changed how he works.",
-    "terms": [
-      [
-        "productivity",
-        "how much work someone gets done"
-      ],
-      [
-        "hyperbole",
-        "deliberate exaggeration for effect"
-      ]
-    ]
-  },
-  {
-    "title": "A VS Code tool for design.md files",
-    "link": "https://christianoliff.com/blog/design-md-vs-code-extension/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "A code editor extension that adds checking, autocomplete and a live preview for design.md files that describe a design system.",
-    "terms": [
-      [
-        "linting",
-        "automatically checking code or text for errors"
-      ],
-      [
-        "design system",
-        "a shared set of rules and components for a product's look"
-      ]
-    ]
-  },
-  {
-    "title": "Sheba wants cats to adore their owners",
-    "link": "https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "A social media campaign by AMV BBDO for the cat food brand Sheba, built around a feeding challenge to bring aloof cats closer to their owners.",
-    "terms": [
-      [
-        "aloof",
-        "distant and not friendly"
-      ],
-      [
-        "social campaign",
-        "advertising designed for social media platforms"
-      ]
-    ]
-  },
-  {
-    "title": "AI exposed old cracks in creative work",
-    "link": "https://www.creativereview.co.uk/ai-exposed-cracks-creative-industry-mike-teevee-report/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "A report by production company MikeTeevee with in-house agency teams finds that many worries blamed on AI already existed in the industry.",
-    "terms": [
-      [
-        "in-house agency",
-        "a company's own internal creative team"
-      ],
-      [
-        "expose",
-        "to reveal something that was hidden"
-      ]
-    ]
-  },
-  {
-    "title": "Apple Music's identity is made by sound",
-    "link": "https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "A new Apple Music brand identity created by TBWA\\Media Arts Lab with the musician Fred again.., aiming to turn music into visuals.",
-    "terms": [
-      [
-        "brand identity",
-        "the visual system a company uses to be recognised"
-      ],
-      [
-        "distill",
-        "to reduce something to its essential part"
-      ]
-    ]
-  },
-  {
-    "title": "High fidelity, low definition",
-    "link": "https://www.seangood.win/articles/high-fidelity-low-definition",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-11-29T05:47:27Z",
-    "summary": "An essay picked by Sidebar contrasting high fidelity with low definition; the headline is all that was read.",
-    "terms": [
-      [
-        "high fidelity",
-        "closely resembling the finished product"
-      ],
-      [
-        "definition",
-        "how clearly something is specified or outlined"
       ]
     ]
   }
