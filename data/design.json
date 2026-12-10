@@ -1,5 +1,113 @@
 [
   {
+    "title": "La Marzocco adds new home colourways",
+    "link": "https://www.dezeen.com/2026/12/10/new-colourways-la-marzocco-coffee-machines/",
+    "source": "Dezeen",
+    "date": "2026-12-10",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "La Marzocco Home has released cream, blue and brushed-steel finishes for its home espresso machines and grinder, with the steel version nodding to its classic café machine.",
+    "terms": [
+      [
+        "colourway",
+        "one of the colour combinations a product is offered in"
+      ],
+      [
+        "brushed steel",
+        "metal with a fine textured, non-shiny finish"
+      ]
+    ]
+  },
+  {
+    "title": "A solo designer's AI workflow",
+    "link": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "A designer working alone describes how they use AI in their day-to-day work.",
+    "terms": [
+      [
+        "solo designer",
+        "a designer who works without a team"
+      ],
+      [
+        "workflow",
+        "the sequence of steps used to get work done"
+      ]
+    ]
+  },
+  {
+    "title": "Design mantras",
+    "link": "https://devouringdetails.com/mantras",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "A collection of short guiding principles, or mantras, for designers.",
+    "terms": [
+      [
+        "mantra",
+        "a short phrase repeated as a guiding principle"
+      ],
+      [
+        "rule of thumb",
+        "a practical guideline based on experience"
+      ]
+    ]
+  },
+  {
+    "title": "Apple Music's identity made by sound",
+    "link": "https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/",
+    "source": "Creative Review",
+    "date": "",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "TBWA\\Media Arts Lab worked with musician Fred again.. on a new Apple Music brand identity that tries to turn music into visuals.",
+    "terms": [
+      [
+        "brand identity",
+        "the visual and verbal elements that make a brand recognisable"
+      ],
+      [
+        "generative",
+        "created by a system or process rather than drawn by hand"
+      ]
+    ]
+  },
+  {
+    "title": "Sheba campaign wins over aloof cats",
+    "link": "https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/",
+    "source": "Creative Review",
+    "date": "",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "An AMV BBDO campaign for Sheba challenges owners of indifferent cats to build a bond through feeding, aiming to build brand loyalty.",
+    "terms": [
+      [
+        "aloof",
+        "distant and not friendly"
+      ],
+      [
+        "brand loyalty",
+        "customers' habit of choosing the same brand again"
+      ]
+    ]
+  },
+  {
+    "title": "Who is really behind AI slop?",
+    "link": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058",
+    "source": "UX Collective",
+    "date": "2026-12-09",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "A product designer argues that low-quality AI output is the fault of the people who prompt, review and publish it, not the tool itself.",
+    "terms": [
+      [
+        "slop",
+        "careless, low-quality content produced in bulk"
+      ],
+      [
+        "accountability",
+        "being responsible for the results of your decisions"
+      ]
+    ]
+  },
+  {
     "title": "Design systems as infrastructure",
     "link": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
     "source": "Sidebar",
@@ -32,6 +140,42 @@
       [
         "stylesheet",
         "a file that controls how a web page looks"
+      ]
+    ]
+  },
+  {
+    "title": "Athens publisher Void turns ten",
+    "link": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
+    "source": "It's Nice That",
+    "date": "2026-12-08",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "A look back at ten years of Void, an Athens-based publisher known for unusual photography books.",
+    "terms": [
+      [
+        "imprint",
+        "a publisher's brand name for a line of books"
+      ],
+      [
+        "photobook",
+        "a book in which photographs are the main content"
+      ]
+    ]
+  },
+  {
+    "title": "Yuri Suzuki's miniature sonic fairground",
+    "link": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+    "source": "It's Nice That",
+    "date": "2026-12-08",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "Sound artist Yuri Suzuki has built a small fairground of colourful, sound-making sculptures inspired by Epcot and ideas of utopian cities.",
+    "terms": [
+      [
+        "utopian",
+        "describing an ideal, perfect society"
+      ],
+      [
+        "sonic",
+        "relating to sound"
       ]
     ]
   },
@@ -356,6 +500,24 @@
       [
         "brand identity",
         "the look and voice that make a brand recognisable"
+      ]
+    ]
+  },
+  {
+    "title": "Design systems explained from scratch",
+    "link": "https://www.nngroup.com/articles/design-systems-101/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-04",
+    "added": "2026-12-10T05:51:36Z",
+    "summary": "An introduction to design systems and how shared standards help teams scale design and keep visuals consistent.",
+    "terms": [
+      [
+        "scale",
+        "to grow without losing quality or efficiency"
+      ],
+      [
+        "consistency",
+        "looking and behaving the same way across a product"
       ]
     ]
   },
@@ -916,167 +1078,5 @@
       ]
     ],
     "added": "2026-12-03T05:51:51Z"
-  },
-  {
-    "title": "Design Doha Biennial aims to energise the city",
-    "link": "https://www.dezeen.com/2026/12/01/design-doha-biennial-2026/",
-    "source": "Dezeen",
-    "date": "2026-12-01",
-    "added": "2026-12-02T05:56:45Z",
-    "summary": "The director of Design Doha Biennial 2026, Fahad Al Obaidly, describes the event as a \"city activator\" for Doha.",
-    "terms": [
-      [
-        "biennial",
-        "an event that takes place every two years"
-      ],
-      [
-        "activator",
-        "something that sets activity in motion"
-      ]
-    ]
-  },
-  {
-    "title": "December's design events worth a visit",
-    "link": "https://www.dezeen.com/2026/12/01/eight-architecture-and-design-events-in-december-from-dezeen-events-guide/",
-    "source": "Dezeen",
-    "date": "2026-12-01",
-    "added": "2026-12-02T05:56:45Z",
-    "summary": "The Dezeen Events Guide selects architecture and design events taking place around the world in December.",
-    "terms": [
-      [
-        "events guide",
-        "a listing that helps readers choose what to attend"
-      ],
-      [
-        "design fair",
-        "a trade show where designers and brands display new work"
-      ]
-    ]
-  },
-  {
-    "title": "Nostalgic branding for a family pizza joint",
-    "link": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
-    "source": "It's Nice That",
-    "date": "2026-12-01",
-    "added": "2026-12-02T05:56:45Z",
-    "summary": "Studio Saint-Urbain created the identity for Masani Pizza in Queens, a restaurant bought by food influencer Mike Chau and named after his children. It mixes New York nostalgia with a hand-drawn wordmark and family illustrations, while keeping a modified version of the old storefront sign.",
-    "terms": [
-      [
-        "wordmark",
-        "a logo made only of a name set in distinctive lettering"
-      ],
-      [
-        "nostalgia",
-        "a fond longing for the past"
-      ]
-    ]
-  },
-  {
-    "title": "Why AI is changing who judges design",
-    "link": "https://uxdesign.cc/the-judge-used-to-be-the-user-0a958f24bb32",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "An essay arguing that AI has collapsed the slow middle of the design process, shifting the role of judging work away from the user.",
-    "terms": [
-      [
-        "judge",
-        "to form an opinion about the quality of something"
-      ],
-      [
-        "collapse",
-        "to shrink suddenly or fall apart"
-      ]
-    ]
-  },
-  {
-    "title": "A look back at UI style guides",
-    "link": "https://aresluna.org/ui-style-guides/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "A piece about user interface style guides, the documents that set rules for how software should look and behave, shared on Sidebar.",
-    "terms": [
-      [
-        "style guide",
-        "a set of rules for consistent design or writing"
-      ],
-      [
-        "user interface",
-        "the screens and controls people use to operate software"
-      ]
-    ]
-  },
-  {
-    "title": "Josh Comeau's playful button sounds",
-    "link": "https://buttons.joshwcomeau.com/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "An interactive page by Josh Comeau exploring sounds for buttons, linked on Sidebar.",
-    "terms": [
-      [
-        "sound design",
-        "creating audio that supports a product or experience"
-      ],
-      [
-        "interactive",
-        "responding to what the user does"
-      ]
-    ]
-  },
-  {
-    "title": "Rosemaund gives English whisky a gangster twist",
-    "link": "https://www.creativereview.co.uk/rosemaund-english-whisky-branding-guy-ritchie-the-gentlemen/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "A Herefordshire distillery's in-house branding brings a Guy Ritchie-style flavour to English whisky, as the drink gains protected status.",
-    "terms": [
-      [
-        "in-house",
-        "done by a company's own staff rather than an agency"
-      ],
-      [
-        "protected status",
-        "a legal label that only products from a certain place can use"
-      ]
-    ]
-  },
-  {
-    "title": "Cricket Wireless turns voicemails into vinyl",
-    "link": "https://www.creativereview.co.uk/cricket-wireless-vinyl-voicemails-argonaut/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-12-01T05:52:17Z",
-    "summary": "Agency Argonaut created an activation for Cricket Wireless that presses customers' voicemails onto one-off vinyl records, tapping into the comeback of physical media.",
-    "terms": [
-      [
-        "activation",
-        "a marketing event or experience that gets people to interact with a brand"
-      ],
-      [
-        "one-off",
-        "made only once; unique"
-      ]
-    ]
-  },
-  {
-    "title": "A retro-styled tactile beauty salon in Dubai",
-    "link": "https://www.dezeen.com/2026/11/30/h2r-retro-design-tactile-beauty-salon-dubai",
-    "source": "Dezeen",
-    "date": "2026-11-30",
-    "added": "2026-11-30T05:53:26Z",
-    "summary": "Design studio H2R drew on retro design to create a beauty salon interior with sculptural details and touchable surfaces.",
-    "terms": [
-      [
-        "retro",
-        "imitating styles from the recent past"
-      ],
-      [
-        "sculptural",
-        "having the shaped, three-dimensional quality of sculpture"
-      ]
-    ]
   }
 ]
