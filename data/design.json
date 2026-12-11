@@ -1,5 +1,77 @@
 [
   {
+    "title": "Overbuilt tools for simple jobs",
+    "link": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "A UX Collective essay titled \"A forklift to pick a daisy\", about using far heavier tools than a task needs.",
+    "terms": [
+      [
+        "overkill",
+        "far more effort or power than needed"
+      ],
+      [
+        "forklift",
+        "a vehicle that lifts heavy loads"
+      ]
+    ]
+  },
+  {
+    "title": "Chrome's roundup of CSS in 2026",
+    "link": "https://chrome.dev/css-wrapped-2026/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "CSS Wrapped 2026 is the Chrome team's review of the new CSS features that arrived this year.",
+    "terms": [
+      [
+        "wrapped",
+        "a year-end summary"
+      ],
+      [
+        "CSS",
+        "the language that styles web pages"
+      ]
+    ]
+  },
+  {
+    "title": "Font that machines read as nonsense",
+    "link": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+    "source": "Dezeen",
+    "date": "2026-12-10",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "A new typeface called Sans AI is designed so that machine-learning systems read it as complete nonsense.",
+    "terms": [
+      [
+        "typeface",
+        "a family of letters sharing one design"
+      ],
+      [
+        "machine learning",
+        "software that learns patterns from data"
+      ]
+    ]
+  },
+  {
+    "title": "Club Kid and Madonna share a nightlife look",
+    "link": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
+    "source": "It's Nice That",
+    "date": "2026-12-10",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "Gary Grimes compares the club-flyer lettering and warm neon colours of A24's film Club Kid and Madonna's Confessions II. He argues Madonna treats the dance floor as a refuge, while the film asks whether the party is over.",
+    "terms": [
+      [
+        "flyer",
+        "a small printed poster handed out to advertise an event"
+      ],
+      [
+        "palette",
+        "the set of colours used in a work"
+      ]
+    ]
+  },
+  {
     "title": "La Marzocco adds new home colourways",
     "link": "https://www.dezeen.com/2026/12/10/new-colourways-la-marzocco-coffee-machines/",
     "source": "Dezeen",
@@ -90,6 +162,42 @@
     ]
   },
   {
+    "title": "Nothing's AI earbuds borrow from brutalism",
+    "link": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
+    "source": "Dezeen",
+    "date": "2026-12-09",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "Nothing's first AI product, the Ear (note) earbuds, takes design cues from brutalism and the Sony Walkman.",
+    "terms": [
+      [
+        "brutalism",
+        "a raw, blocky style that shows its materials"
+      ],
+      [
+        "cue",
+        "a hint or idea taken from something else"
+      ]
+    ]
+  },
+  {
+    "title": "Es Devlin picks Ibby Njoya to watch",
+    "link": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/",
+    "source": "Dezeen",
+    "date": "2026-12-09",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "An interview introducing Ibby Njoya, whom stage designer Es Devlin named as the most influential designer of the next 20 years.",
+    "terms": [
+      [
+        "influential",
+        "having a strong effect on others"
+      ],
+      [
+        "designer to watch",
+        "someone expected to become important soon"
+      ]
+    ]
+  },
+  {
     "title": "Who is really behind AI slop?",
     "link": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058",
     "source": "UX Collective",
@@ -140,6 +248,24 @@
       [
         "stylesheet",
         "a file that controls how a web page looks"
+      ]
+    ]
+  },
+  {
+    "title": "House of Hackney's glowing UV wallpaper",
+    "link": "https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/",
+    "source": "Dezeen",
+    "date": "2026-12-08",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "House of Hackney has designed what it calls the world's first wallpaper that reacts to ultraviolet light.",
+    "terms": [
+      [
+        "UV-reactive",
+        "changing appearance under ultraviolet light"
+      ],
+      [
+        "interiors",
+        "the design of inside spaces"
       ]
     ]
   },
@@ -500,6 +626,24 @@
       [
         "brand identity",
         "the look and voice that make a brand recognisable"
+      ]
+    ]
+  },
+  {
+    "title": "NN/g's cheat sheet for research methods",
+    "link": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-04",
+    "added": "2026-12-11T05:56:37Z",
+    "summary": "A guide to choosing UX research methods for each stage of a product: discover, explore, test and listen.",
+    "terms": [
+      [
+        "cheat sheet",
+        "a short reference guide"
+      ],
+      [
+        "research method",
+        "a planned way of collecting information"
       ]
     ]
   },
@@ -934,149 +1078,5 @@
         "letters drawn by hand for one use, not a full font"
       ]
     ]
-  },
-  {
-    "title": "Choose your design inspiration with care",
-    "link": "https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset/",
-    "source": "Dezeen",
-    "date": "2026-12-02",
-    "summary": "Spanish designer Jaume Ramírez talks about expanding his Fragile lighting collection for Marset and his new book on how to design a lamp. He argues that designers should be selective about what inspires them, because it shows up in the object.",
-    "terms": [
-      [
-        "collection",
-        "a group of products designed as a set"
-      ],
-      [
-        "inspiration",
-        "something that gives you ideas for creative work"
-      ]
-    ],
-    "added": "2026-12-04T05:51:22Z"
-  },
-  {
-    "title": "Dezeen Showroom picks: magnetic-bulb lamp and more",
-    "link": "https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026",
-    "source": "Dezeen",
-    "date": "2026-12-02",
-    "summary": "Dezeen's newsletter of new product releases from its Showroom, led by a lamp whose bulbs attach with magnets.",
-    "terms": [
-      [
-        "product release",
-        "the launch of a new item for sale"
-      ],
-      [
-        "magnetic",
-        "able to stick to metal using a magnet's pull"
-      ]
-    ],
-    "added": "2026-12-03T05:51:51Z"
-  },
-  {
-    "title": "Xing Xiong interviewed for Dezeen's 20x20",
-    "link": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong",
-    "source": "Dezeen",
-    "date": "2026-12-02",
-    "summary": "An interview with Xing Xiong, published as part of Dezeen's 20x20 interview project and linked to architect Ma Yansong.",
-    "terms": [
-      [
-        "interview series",
-        "a set of conversations published one after another under one name"
-      ],
-      [
-        "practice",
-        "an architect's or designer's professional studio"
-      ]
-    ],
-    "added": "2026-12-03T05:51:51Z"
-  },
-  {
-    "title": "Who draws the frames in between?",
-    "link": "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-12-02T05:56:45Z",
-    "summary": "An essay titled \"Who draws the in-betweens?\", borrowing an animation term to ask who does the in-between work in design.",
-    "terms": [
-      [
-        "in-betweens",
-        "the drawings animators make between key poses"
-      ],
-      [
-        "key frame",
-        "a main drawing that marks the start or end of a movement"
-      ]
-    ]
-  },
-  {
-    "title": "Trimming the space above capital letters",
-    "link": "https://www.carmenansio.com/articles/text-box-trim/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-02T05:56:45Z",
-    "summary": "An article about trimming the extra space above capital letters in web text, linked to the CSS text-box-trim feature.",
-    "terms": [
-      [
-        "leading",
-        "the vertical space between lines of text"
-      ],
-      [
-        "cap height",
-        "the height of a capital letter above the baseline"
-      ]
-    ]
-  },
-  {
-    "title": "The art of playing a supporting role",
-    "link": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-02T05:56:45Z",
-    "summary": "A Microsoft Design article on the art of playing a supporting role.",
-    "terms": [
-      [
-        "supporting role",
-        "a part that helps the main one rather than leading"
-      ],
-      [
-        "unobtrusive",
-        "not attracting unnecessary attention"
-      ]
-    ]
-  },
-  {
-    "title": "A collection of signs from around the world",
-    "link": "https://signsofthe.world/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-02T05:56:45Z",
-    "summary": "Signs of the World, a site shared on Sidebar, centred on signs found around the world.",
-    "terms": [
-      [
-        "signage",
-        "signs considered as a group, especially in public spaces"
-      ],
-      [
-        "wayfinding",
-        "systems that help people find their way around a place"
-      ]
-    ]
-  },
-  {
-    "title": "WePresent on how brands can back creativity",
-    "link": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
-    "source": "It's Nice That",
-    "date": "2026-12-01",
-    "summary": "WePresent shares lessons on how brands can genuinely invest in creativity, illustrated through six of its projects.",
-    "terms": [
-      [
-        "authentically",
-        "in a real and sincere way, not just for show"
-      ],
-      [
-        "publication",
-        "a magazine, book or website that publishes work"
-      ]
-    ],
-    "added": "2026-12-03T05:51:51Z"
   }
 ]

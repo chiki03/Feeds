@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 05:49:21 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:56:50 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>11 déc. : Poutine, la BNS, les Écologistes et LFI</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-11.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-11.html</guid>
-<pubDate>Fri, 11 Dec 2026 05:50:21 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 05:57:37 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Vladimir Poutine refuse de fixer une échéance à la guerre tout en tendant la main au futur président français, la BNS garde son taux à zéro et, en France, les Écologistes se prononcent sur une coalition avec LFI.
 
@@ -41,6 +41,30 @@ SUISSE
 • Le groupe pharmaceutique bâlois Roche rachète la société Progentos. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : une coalition — une alliance entre plusieurs partis pour gouverner ou se présenter ensemble à une élection ; une personne sans domicile — quelqu'un qui n'a pas de logement personnel et dort dans la rue ou en hébergement d'urgence ; le taux directeur — le taux d'intérêt fixé par une banque centrale, qui influence le coût du crédit ; une rançon — une somme d'argent exigée en échange de la libération de personnes ou de données ; une escalade — une aggravation progressive d'un conflit ; une vente aux enchères — une vente publique où l'objet revient à celui qui offre le prix le plus élevé</description>
+</item>
+<item>
+<title>Overbuilt tools for simple jobs</title>
+<link>https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204</link>
+<guid isPermaLink="true">https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204</guid>
+<pubDate>Fri, 11 Dec 2026 05:56:37 +0000</pubDate>
+<category>Sidebar</category>
+<description>A UX Collective essay titled "A forklift to pick a daisy", about using far heavier tools than a task needs.
+
+Key terms: overkill — far more effort or power than needed; forklift — a vehicle that lifts heavy loads
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Chrome's roundup of CSS in 2026</title>
+<link>https://chrome.dev/css-wrapped-2026/</link>
+<guid isPermaLink="true">https://chrome.dev/css-wrapped-2026/</guid>
+<pubDate>Fri, 11 Dec 2026 05:56:37 +0000</pubDate>
+<category>Sidebar</category>
+<description>CSS Wrapped 2026 is the Chrome team's review of the new CSS features that arrived this year.
+
+Key terms: wrapped — a year-end summary; CSS — the language that styles web pages
+
+Source: Sidebar</description>
 </item>
 <item>
 <title>10 déc. : Chiesa élu, Taganrog, la Fed relève ses taux</title>
@@ -75,6 +99,30 @@ SUISSE
 • Le négociant en matières premières Trafigura bat son record avec un bénéfice de 8,3 milliards de dollars en 2026. (Le Temps: https://www.letemps.ch/economie/je-suis-fier-de-la-maniere-dont-nous-avons-traverse-cette-periode-de-volatilite-extraordinaire-trafigura-bat-son-record-et-publie-un-benefice-de-8-3-milliards-de-dollars-en-2026)
 
 Mots clés : un tour de scrutin — chacune des étapes de vote d'une élection, répétée tant qu'aucun candidat n'obtient la majorité ; la majorité absolue — plus de la moitié des voix exprimées ; une infox — une fausse information diffusée pour tromper ; relever ses taux — augmenter le taux d'intérêt directeur d'une banque centrale ; l'austérité — une politique de réduction des dépenses publiques ; une restructuration — une réorganisation d'une entreprise, souvent accompagnée de suppressions de postes</description>
+</item>
+<item>
+<title>Font that machines read as nonsense</title>
+<link>https://www.dezeen.com/2026/12/10/sans-ai-font/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/10/sans-ai-font/</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>A new typeface called Sans AI is designed so that machine-learning systems read it as complete nonsense.
+
+Key terms: typeface — a family of letters sharing one design; machine learning — software that learns patterns from data
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Club Kid and Madonna share a nightlife look</title>
+<link>https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>Gary Grimes compares the club-flyer lettering and warm neon colours of A24's film Club Kid and Madonna's Confessions II. He argues Madonna treats the dance floor as a refuge, while the film asks whether the party is over.
+
+Key terms: flyer — a small printed poster handed out to advertise an event; palette — the set of colours used in a work
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>La Marzocco adds new home colourways</title>
@@ -171,6 +219,30 @@ SUISSE
 Mots clés : un Land — un des seize États fédérés qui composent l'Allemagne ; engager le 49.3 — faire adopter un texte sans vote à l'Assemblée, sauf si une motion de censure renverse le gouvernement ; une motion de censure — un texte par lequel les députés peuvent faire tomber le gouvernement ; un ticket — la liste des candidats officiels qu'un parti présente pour une élection ; la double majorité — l'exigence d'obtenir à la fois la majorité du peuple et celle des cantons ; une césure — une rupture nette entre deux périodes</description>
 </item>
 <item>
+<title>Nothing's AI earbuds borrow from brutalism</title>
+<link>https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Nothing's first AI product, the Ear (note) earbuds, takes design cues from brutalism and the Sony Walkman.
+
+Key terms: brutalism — a raw, blocky style that shows its materials; cue — a hint or idea taken from something else
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Es Devlin picks Ibby Njoya to watch</title>
+<link>https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>An interview introducing Ibby Njoya, whom stage designer Es Devlin named as the most influential designer of the next 20 years.
+
+Key terms: influential — having a strong effect on others; designer to watch — someone expected to become important soon
+
+Source: Dezeen</description>
+</item>
+<item>
 <title>Who is really behind AI slop?</title>
 <link>https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058</link>
 <guid isPermaLink="true">https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058</guid>
@@ -239,6 +311,18 @@ SUISSE
 • Droits TV de la Ligue 1 : beIN Sports et Disney+ font monter les enchères et les négociations se poursuivent. (France 24: https://www.france24.com/fr/info-en-continu/20261207-droits-tv-de-la-l1-bein-sports-et-disney-font-monter-les-ench%C3%A8res-les-n%C3%A9gociations-se-poursuivent)
 
 Mots clés : un « shutdown » — la paralysie partielle de l'administration américaine faute de budget voté ; faire bloc — se rassembler pour défendre quelqu'un ou une position commune ; se retirer d'une course — renoncer à être candidat à une élection ; la retraite par capitalisation — un système où chacun épargne et place de l'argent pour financer sa propre retraite ; un appel humanitaire — une demande de fonds lancée pour aider des populations en détresse ; une fusion — le regroupement de deux entreprises en une seule</description>
+</item>
+<item>
+<title>House of Hackney's glowing UV wallpaper</title>
+<link>https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/</guid>
+<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>House of Hackney has designed what it calls the world's first wallpaper that reacts to ultraviolet light.
+
+Key terms: UV-reactive — changing appearance under ultraviolet light; interiors — the design of inside spaces
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Athens publisher Void turns ten</title>
@@ -581,6 +665,18 @@ SUISSE
 • Berne : le Grand Conseil a rejeté, par 98 voix contre 53, un fonds anticyclique destiné aux PME exportatrices touchées par des chocs économiques temporaires. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : convoquer un ambassadeur — l'appeler officiellement pour lui signifier un mécontentement ; la dissuasion nucléaire — la menace d'une riposte atomique pour empêcher une attaque ; une minorité de blocage — un groupe assez nombreux pour empêcher l'adoption d'une décision ; un hypertrucage — une image ou vidéo truquée par l'intelligence artificielle ; anticyclique — qui agit à contre-courant de la conjoncture économique ; un ralliement — le fait de rejoindre un camp ou un candidat</description>
+</item>
+<item>
+<title>NN/g's cheat sheet for research methods</title>
+<link>https://www.nngroup.com/articles/ux-research-cheat-sheet/</link>
+<guid isPermaLink="true">https://www.nngroup.com/articles/ux-research-cheat-sheet/</guid>
+<pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+<category>Nielsen Norman Group</category>
+<description>A guide to choosing UX research methods for each stage of a product: discover, explore, test and listen.
+
+Key terms: cheat sheet — a short reference guide; research method — a planned way of collecting information
+
+Source: Nielsen Norman Group</description>
 </item>
 <item>
 <title>Design systems explained from scratch</title>
@@ -939,94 +1035,10 @@ Key terms: celestial — relating to the sky, stars or planets; lettering — le
 Source: It's Nice That</description>
 </item>
 <item>
-<title>Choose your design inspiration with care</title>
-<link>https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/02/designers-jaume-ramirez-marset/</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Spanish designer Jaume Ramírez talks about expanding his Fragile lighting collection for Marset and his new book on how to design a lamp. He argues that designers should be selective about what inspires them, because it shows up in the object.
-
-Key terms: collection — a group of products designed as a set; inspiration — something that gives you ideas for creative work
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Dezeen Showroom picks: magnetic-bulb lamp and more</title>
-<link>https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Dezeen's newsletter of new product releases from its Showroom, led by a lamp whose bulbs attach with magnets.
-
-Key terms: product release — the launch of a new item for sale; magnetic — able to stick to metal using a magnet's pull
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Xing Xiong interviewed for Dezeen's 20x20</title>
-<link>https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>An interview with Xing Xiong, published as part of Dezeen's 20x20 interview project and linked to architect Ma Yansong.
-
-Key terms: interview series — a set of conversations published one after another under one name; practice — an architect's or designer's professional studio
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Who draws the frames in between?</title>
-<link>https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe</link>
-<guid isPermaLink="true">https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe</guid>
-<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
-<category>UX Collective</category>
-<description>An essay titled "Who draws the in-betweens?", borrowing an animation term to ask who does the in-between work in design.
-
-Key terms: in-betweens — the drawings animators make between key poses; key frame — a main drawing that marks the start or end of a movement
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Trimming the space above capital letters</title>
-<link>https://www.carmenansio.com/articles/text-box-trim/</link>
-<guid isPermaLink="true">https://www.carmenansio.com/articles/text-box-trim/</guid>
-<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
-<category>Sidebar</category>
-<description>An article about trimming the extra space above capital letters in web text, linked to the CSS text-box-trim feature.
-
-Key terms: leading — the vertical space between lines of text; cap height — the height of a capital letter above the baseline
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>The art of playing a supporting role</title>
-<link>https://microsoft.design/articles/the-art-of-playing-a-supporting-role/</link>
-<guid isPermaLink="true">https://microsoft.design/articles/the-art-of-playing-a-supporting-role/</guid>
-<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
-<category>Sidebar</category>
-<description>A Microsoft Design article on the art of playing a supporting role.
-
-Key terms: supporting role — a part that helps the main one rather than leading; unobtrusive — not attracting unnecessary attention
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>A collection of signs from around the world</title>
-<link>https://signsofthe.world/</link>
-<guid isPermaLink="true">https://signsofthe.world/</guid>
-<pubDate>Wed, 02 Dec 2026 05:56:45 +0000</pubDate>
-<category>Sidebar</category>
-<description>Signs of the World, a site shared on Sidebar, centred on signs found around the world.
-
-Key terms: signage — signs considered as a group, especially in public spaces; wayfinding — systems that help people find their way around a place
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>1er déc. : Sarkozy, Estonie, Clariant</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-01.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-01.html</guid>
-<pubDate>Tue, 01 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 05:44:32 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Condamné en appel dans l'affaire du financement libyen, Nicolas Sarkozy annonce un pourvoi en cassation, l'Estonie ferme sa frontière avec la Russie, et le chimiste bâlois Clariant annonce le rachat de l'américain Ashland.
 
@@ -1061,18 +1073,6 @@ IA ET SANTÉ
 • L'Europe mise sur la santé numérique, mais Euronews se demande si les patients en profitent réellement. (Euronews: https://fr.euronews.com/2026/11/25/europe-mise-sur-la-sante-numerique-mais-les-patients-en-profitent-ils)
 
 Mots clés : un pourvoi en cassation — un recours devant la plus haute juridiction, qui vérifie l'application du droit ; une peine ferme — une peine de prison qui doit réellement être exécutée, sans sursis ; s'ingérer — se mêler des affaires d'autrui sans y être invité ; un sabotage — une action secrète visant à détruire ou à empêcher un fonctionnement ; un ticket — en Suisse, la liste des candidats proposés par un parti pour une élection ; le déclassement — le sentiment de perdre sa position sociale ; un auto-diagnostic — le fait d'identifier soi-même sa maladie, sans passer par un médecin</description>
-</item>
-<item>
-<title>WePresent on how brands can back creativity</title>
-<link>https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226</guid>
-<pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>WePresent shares lessons on how brands can genuinely invest in creativity, illustrated through six of its projects.
-
-Key terms: authentically — in a real and sincere way, not just for show; publication — a magazine, book or website that publishes work
-
-Source: It's Nice That</description>
 </item>
 <item>
 <title>30 nov. : Espagne, votations, Sarkozy</title>
