@@ -1,5 +1,113 @@
 [
   {
+    "title": "Designers bring human focus to AI evals",
+    "link": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-12T05:58:08Z",
+    "summary": "A UX Collective piece on the human-centred approach designers can bring to evaluating AI systems.",
+    "terms": [
+      [
+        "evals",
+        "short for evaluations: tests that measure how well an AI system performs"
+      ],
+      [
+        "human-centred",
+        "designed around people's real needs and behaviour"
+      ]
+    ]
+  },
+  {
+    "title": "Do readability scores really measure readability?",
+    "link": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-12T05:58:08Z",
+    "summary": "An article questioning whether automated readability scores actually measure how easy a text is to read.",
+    "terms": [
+      [
+        "readability",
+        "how easy a piece of writing is to read and understand"
+      ],
+      [
+        "metric",
+        "a number used to measure something"
+      ]
+    ]
+  },
+  {
+    "title": "Six core skills for using AI in UX",
+    "link": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-11",
+    "added": "2026-12-12T05:58:08Z",
+    "summary": "NN/g argues that using AI often is not the same as using it well, and outlines six proficiencies that help UX teams get real value from it.",
+    "terms": [
+      [
+        "proficiency",
+        "a high level of skill in something"
+      ],
+      [
+        "workflow",
+        "the sequence of steps used to get work done"
+      ]
+    ]
+  },
+  {
+    "title": "NN/g's most-read study guides of 2026",
+    "link": "https://www.nngroup.com/articles/top-guides-2026/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-11",
+    "added": "2026-12-12T05:58:08Z",
+    "summary": "A roundup of the ten study guides and glossaries that readers used most on the NN/g site during 2026.",
+    "terms": [
+      [
+        "glossary",
+        "an alphabetical list of terms with their meanings"
+      ],
+      [
+        "roundup",
+        "a summary collecting several related items"
+      ]
+    ]
+  },
+  {
+    "title": "V&A show explores natural, non-toxic colour",
+    "link": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+    "source": "Dezeen",
+    "date": "2026-12-11",
+    "added": "2026-12-12T05:58:08Z",
+    "summary": "The V&A's Biocolour exhibition in London features designers making dyes and pigments from seaweed, fungi, bacteria and wood cellulose as alternatives to industrial colourants. It runs until November 2027.",
+    "terms": [
+      [
+        "pigment",
+        "a substance that gives colour to paint, ink or other materials"
+      ],
+      [
+        "colourant",
+        "any substance used to add colour"
+      ]
+    ]
+  },
+  {
+    "title": "Hella Jongerius weaves solar textiles for buggies",
+    "link": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
+    "source": "Dezeen",
+    "date": "2026-12-11",
+    "added": "2026-12-12T05:58:08Z",
+    "summary": "Dutch designer Hella Jongerius wrapped ten visitor golf buggies at the new Guggenheim Abu Dhabi in woven textiles containing solar cables, combining them with traditional al sadu weaving made with local women artisans.",
+    "terms": [
+      [
+        "loom",
+        "a machine or frame for weaving thread into cloth"
+      ],
+      [
+        "artisan",
+        "a skilled worker who makes things by hand"
+      ]
+    ]
+  },
+  {
     "title": "Overbuilt tools for simple jobs",
     "link": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
     "source": "Sidebar",
@@ -158,6 +266,24 @@
       [
         "brand loyalty",
         "customers' habit of choosing the same brand again"
+      ]
+    ]
+  },
+  {
+    "title": "London show recreates a Venetian gallery of saws",
+    "link": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
+    "source": "Dezeen",
+    "date": "2026-12-09",
+    "added": "2026-12-12T05:58:08Z",
+    "summary": "Spazio Leone has staged a London exhibition of hand saws inside a replica of its gallery in Venice.",
+    "terms": [
+      [
+        "replica",
+        "an exact copy of something"
+      ],
+      [
+        "staged",
+        "organised and presented to the public"
       ]
     ]
   },
@@ -952,131 +1078,5 @@
       ]
     ],
     "added": "2026-12-04T05:51:22Z"
-  },
-  {
-    "title": "Designing real-time, first-person interfaces",
-    "link": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
-    "source": "Sidebar",
-    "date": "",
-    "summary": "A piece by Luke Wroblewski about real-time, first-person user interfaces, picked by Sidebar.",
-    "terms": [
-      [
-        "real-time",
-        "happening instantly, as events occur"
-      ],
-      [
-        "first-person",
-        "seen from the user's own point of view"
-      ]
-    ],
-    "added": "2026-12-03T05:51:51Z"
-  },
-  {
-    "title": "Treat your AI model as a dependency",
-    "link": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
-    "source": "Sidebar",
-    "date": "",
-    "summary": "An essay arguing that the AI model a product relies on should be treated as a dependency, picked by Sidebar.",
-    "terms": [
-      [
-        "dependency",
-        "something your product needs from outside in order to work"
-      ],
-      [
-        "vendor lock-in",
-        "being stuck with one supplier because switching is hard"
-      ]
-    ],
-    "added": "2026-12-03T05:51:51Z"
-  },
-  {
-    "title": "Bullish on human intelligence",
-    "link": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
-    "source": "Sidebar",
-    "date": "",
-    "summary": "A blog post expressing optimism about the value of human intelligence, picked by Sidebar.",
-    "terms": [
-      [
-        "bullish",
-        "confident that something will grow or succeed"
-      ],
-      [
-        "optimism",
-        "a hopeful belief that things will go well"
-      ]
-    ],
-    "added": "2026-12-03T05:51:51Z"
-  },
-  {
-    "title": "Agenti-quette: manners for AI agents",
-    "link": "https://www.agentiquette.dev/",
-    "source": "Sidebar",
-    "date": "",
-    "summary": "A site called Agenti-quette, a play on 'etiquette' for AI agents, picked by Sidebar.",
-    "terms": [
-      [
-        "etiquette",
-        "the accepted rules of polite behaviour"
-      ],
-      [
-        "portmanteau",
-        "a word made by blending two words together"
-      ]
-    ],
-    "added": "2026-12-03T05:51:51Z"
-  },
-  {
-    "title": "Inside the relaunch of Life magazine",
-    "link": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-    "source": "It's Nice That",
-    "date": "2026-12-02",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "An interview with Life's director of photography, Eve Lyons, about relaunching the magazine and carrying its 90-year legacy forward.",
-    "terms": [
-      [
-        "relaunch",
-        "to start something again in a new form"
-      ],
-      [
-        "legacy",
-        "what is handed down from the past"
-      ]
-    ]
-  },
-  {
-    "title": "Why cutting junior designers backfires",
-    "link": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
-    "source": "UX Collective",
-    "date": "2026-12-02",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "Argues that cutting designers, especially junior ones, removes the training ground where design judgment is built.",
-    "terms": [
-      [
-        "training ground",
-        "a place where skills are learned through practice"
-      ],
-      [
-        "judgment",
-        "the ability to make good decisions"
-      ]
-    ]
-  },
-  {
-    "title": "Studio Vacarme's flirtatious visual stories",
-    "link": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
-    "source": "It's Nice That",
-    "date": "2026-12-02",
-    "added": "2026-12-05T05:51:09Z",
-    "summary": "A profile of Paris studio Vacarme, whose delicate lettering, celestial imagery and dreamy colour shape playful work, including its own magazine and an exhibition identity.",
-    "terms": [
-      [
-        "celestial",
-        "relating to the sky, stars or planets"
-      ],
-      [
-        "lettering",
-        "letters drawn by hand for one use, not a full font"
-      ]
-    ]
   }
 ]

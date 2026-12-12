@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 05:49:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 05:58:24 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>12 déc. : trêve des fêtes, 49.3, Escalade</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-12.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-12.html</guid>
-<pubDate>Sat, 12 Dec 2026 05:50:26 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 05:59:08 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Kiev soutient un projet de trêve pour les fêtes tandis que la Russie continue ses frappes, Sébastien Lecornu échappe à la censure sur le budget de la Sécu et Genève célèbre l'Escalade.
 
@@ -44,10 +44,34 @@ SUISSE
 Mots clés : un cessez-le-feu — l'arrêt, souvent provisoire, des combats décidé par les belligérants ; une motion de censure — un vote des députés qui peut renverser le gouvernement s'il obtient la majorité ; le 49.3 — l'article de la Constitution qui permet d'adopter un texte sans vote, sauf si une censure est votée ; une voiture piégée — un véhicule dans lequel on a caché une bombe ; un cortège — un groupe de personnes qui défilent ensemble dans la rue ; la protection des salaires — les règles qui empêchent de payer les travailleurs en dessous des conditions locales</description>
 </item>
 <item>
+<title>Designers bring human focus to AI evals</title>
+<link>https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265</link>
+<guid isPermaLink="true">https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265</guid>
+<pubDate>Sat, 12 Dec 2026 05:58:08 +0000</pubDate>
+<category>Sidebar</category>
+<description>A UX Collective piece on the human-centred approach designers can bring to evaluating AI systems.
+
+Key terms: evals — short for evaluations: tests that measure how well an AI system performs; human-centred — designed around people's real needs and behaviour
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Do readability scores really measure readability?</title>
+<link>https://gerireid.com/blog/do-readability-scores-measure-readability/</link>
+<guid isPermaLink="true">https://gerireid.com/blog/do-readability-scores-measure-readability/</guid>
+<pubDate>Sat, 12 Dec 2026 05:58:08 +0000</pubDate>
+<category>Sidebar</category>
+<description>An article questioning whether automated readability scores actually measure how easy a text is to read.
+
+Key terms: readability — how easy a piece of writing is to read and understand; metric — a number used to measure something
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>11 déc. : Poutine, la BNS, les Écologistes et LFI</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-11.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-11.html</guid>
-<pubDate>Fri, 11 Dec 2026 05:57:37 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Vladimir Poutine refuse de fixer une échéance à la guerre tout en tendant la main au futur président français, la BNS garde son taux à zéro et, en France, les Écologistes se prononcent sur une coalition avec LFI.
 
@@ -76,6 +100,54 @@ SUISSE
 • Le groupe pharmaceutique bâlois Roche rachète la société Progentos. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : une coalition — une alliance entre plusieurs partis pour gouverner ou se présenter ensemble à une élection ; une personne sans domicile — quelqu'un qui n'a pas de logement personnel et dort dans la rue ou en hébergement d'urgence ; le taux directeur — le taux d'intérêt fixé par une banque centrale, qui influence le coût du crédit ; une rançon — une somme d'argent exigée en échange de la libération de personnes ou de données ; une escalade — une aggravation progressive d'un conflit ; une vente aux enchères — une vente publique où l'objet revient à celui qui offre le prix le plus élevé</description>
+</item>
+<item>
+<title>Six core skills for using AI in UX</title>
+<link>https://www.nngroup.com/articles/ai-ux-getting-started/</link>
+<guid isPermaLink="true">https://www.nngroup.com/articles/ai-ux-getting-started/</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<category>Nielsen Norman Group</category>
+<description>NN/g argues that using AI often is not the same as using it well, and outlines six proficiencies that help UX teams get real value from it.
+
+Key terms: proficiency — a high level of skill in something; workflow — the sequence of steps used to get work done
+
+Source: Nielsen Norman Group</description>
+</item>
+<item>
+<title>NN/g's most-read study guides of 2026</title>
+<link>https://www.nngroup.com/articles/top-guides-2026/</link>
+<guid isPermaLink="true">https://www.nngroup.com/articles/top-guides-2026/</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<category>Nielsen Norman Group</category>
+<description>A roundup of the ten study guides and glossaries that readers used most on the NN/g site during 2026.
+
+Key terms: glossary — an alphabetical list of terms with their meanings; roundup — a summary collecting several related items
+
+Source: Nielsen Norman Group</description>
+</item>
+<item>
+<title>V&amp;A show explores natural, non-toxic colour</title>
+<link>https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>The V&amp;A's Biocolour exhibition in London features designers making dyes and pigments from seaweed, fungi, bacteria and wood cellulose as alternatives to industrial colourants. It runs until November 2027.
+
+Key terms: pigment — a substance that gives colour to paint, ink or other materials; colourant — any substance used to add colour
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Hella Jongerius weaves solar textiles for buggies</title>
+<link>https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dutch designer Hella Jongerius wrapped ten visitor golf buggies at the new Guggenheim Abu Dhabi in woven textiles containing solar cables, combining them with traditional al sadu weaving made with local women artisans.
+
+Key terms: loom — a machine or frame for weaving thread into cloth; artisan — a skilled worker who makes things by hand
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Overbuilt tools for simple jobs</title>
@@ -252,6 +324,18 @@ SUISSE
 • Tourisme : l'Europe a enregistré près de 650 millions d'arrivées internationales de janvier à septembre 2026, soit une hausse de 3 %. (Euronews: https://fr.euronews.com/2026/12/08/europe-enregistre-pres-de-650-millions-darrivees-internationales-3-de-janvier-a-septembre)
 
 Mots clés : un Land — un des seize États fédérés qui composent l'Allemagne ; engager le 49.3 — faire adopter un texte sans vote à l'Assemblée, sauf si une motion de censure renverse le gouvernement ; une motion de censure — un texte par lequel les députés peuvent faire tomber le gouvernement ; un ticket — la liste des candidats officiels qu'un parti présente pour une élection ; la double majorité — l'exigence d'obtenir à la fois la majorité du peuple et celle des cantons ; une césure — une rupture nette entre deux périodes</description>
+</item>
+<item>
+<title>London show recreates a Venetian gallery of saws</title>
+<link>https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/</guid>
+<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Spazio Leone has staged a London exhibition of hand saws inside a replica of its gallery in Venice.
+
+Key terms: replica — an exact copy of something; staged — organised and presented to the public
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Nothing's AI earbuds borrow from brutalism</title>
@@ -952,58 +1036,10 @@ Key terms: ode — a work created to praise or celebrate something; zine — a s
 Source: It's Nice That</description>
 </item>
 <item>
-<title>Designing real-time, first-person interfaces</title>
-<link>https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces</link>
-<guid isPermaLink="true">https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces</guid>
-<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
-<category>Sidebar</category>
-<description>A piece by Luke Wroblewski about real-time, first-person user interfaces, picked by Sidebar.
-
-Key terms: real-time — happening instantly, as events occur; first-person — seen from the user's own point of view
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Treat your AI model as a dependency</title>
-<link>https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html</link>
-<guid isPermaLink="true">https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html</guid>
-<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay arguing that the AI model a product relies on should be treated as a dependency, picked by Sidebar.
-
-Key terms: dependency — something your product needs from outside in order to work; vendor lock-in — being stuck with one supplier because switching is hard
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Bullish on human intelligence</title>
-<link>https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html</link>
-<guid isPermaLink="true">https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html</guid>
-<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
-<category>Sidebar</category>
-<description>A blog post expressing optimism about the value of human intelligence, picked by Sidebar.
-
-Key terms: bullish — confident that something will grow or succeed; optimism — a hopeful belief that things will go well
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Agenti-quette: manners for AI agents</title>
-<link>https://www.agentiquette.dev/</link>
-<guid isPermaLink="true">https://www.agentiquette.dev/</guid>
-<pubDate>Thu, 03 Dec 2026 05:51:51 +0000</pubDate>
-<category>Sidebar</category>
-<description>A site called Agenti-quette, a play on 'etiquette' for AI agents, picked by Sidebar.
-
-Key terms: etiquette — the accepted rules of polite behaviour; portmanteau — a word made by blending two words together
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>2 déc. : frappes sur Kiev, Warren Buffett, UDC</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-02.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-02.html</guid>
-<pubDate>Wed, 02 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 05:50:43 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La Russie frappe Kiev en plein jour tandis que Washington évoque des progrès dans les pourparlers, le monde de la finance salue la mémoire de Warren Buffett, et en Suisse le ticket de l'UDC pour le Conseil fédéral peine à convaincre.
 
@@ -1032,42 +1068,6 @@ SUISSE
 • Après deux années de recul, la situation des PME horlogères suisses plutôt haut de gamme s'est stabilisée en 2026, selon un baromètre présenté à Neuchâtel. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : arraisonner — arrêter et contrôler un navire en mer ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; une primaire — une élection interne qui désigne le candidat d'un camp politique ; une OQTF — une obligation de quitter le territoire français, décidée par l'administration ; la collégialité — en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix ; une immatriculation — l'enregistrement officiel d'un véhicule, qui lui donne sa plaque</description>
-</item>
-<item>
-<title>Inside the relaunch of Life magazine</title>
-<link>https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>An interview with Life's director of photography, Eve Lyons, about relaunching the magazine and carrying its 90-year legacy forward.
-
-Key terms: relaunch — to start something again in a new form; legacy — what is handed down from the past
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Why cutting junior designers backfires</title>
-<link>https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb</link>
-<guid isPermaLink="true">https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>Argues that cutting designers, especially junior ones, removes the training ground where design judgment is built.
-
-Key terms: training ground — a place where skills are learned through practice; judgment — the ability to make good decisions
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Studio Vacarme's flirtatious visual stories</title>
-<link>https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A profile of Paris studio Vacarme, whose delicate lettering, celestial imagery and dreamy colour shape playful work, including its own magazine and an exhibition identity.
-
-Key terms: celestial — relating to the sky, stars or planets; lettering — letters drawn by hand for one use, not a full font
-
-Source: It's Nice That</description>
 </item>
 <item>
 <title>1er déc. : Sarkozy, Estonie, Clariant</title>
