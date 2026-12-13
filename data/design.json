@@ -1,5 +1,77 @@
 [
   {
+    "title": "Slop Sans, an experimental typeface",
+    "link": "https://www.mixfont.com/experiments/slop-sans",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-13T05:52:55Z",
+    "summary": "Sidebar linked to Slop Sans, a type experiment from Mixfont; the title plays on \"AI slop\", low-quality machine-made content.",
+    "terms": [
+      [
+        "typeface",
+        "a family of letter designs"
+      ],
+      [
+        "slop",
+        "low-quality content produced in bulk"
+      ]
+    ]
+  },
+  {
+    "title": "Is all software free now?",
+    "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-13T05:52:55Z",
+    "summary": "An essay asking whether software has effectively become free of charge.",
+    "terms": [
+      [
+        "free as in money",
+        "costing nothing, as opposed to free to modify"
+      ],
+      [
+        "essay",
+        "a short piece of writing arguing a point"
+      ]
+    ]
+  },
+  {
+    "title": "Six design-led Bluetooth speakers",
+    "link": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/",
+    "source": "Dezeen",
+    "date": "2026-12-12",
+    "added": "2026-12-13T05:52:55Z",
+    "summary": "A roundup of six wireless speakers chosen for their design, from IKEA, Samsung, Braun and Bang & Olufsen to a recycled-plastic model by Gomi and a see-through, repairable one by Transparent.",
+    "terms": [
+      [
+        "roundup",
+        "a short collection of related items"
+      ],
+      [
+        "repairable",
+        "able to be fixed instead of replaced"
+      ]
+    ]
+  },
+  {
+    "title": "Guggenheim Abu Dhabi opens, plus weekly news",
+    "link": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/",
+    "source": "Dezeen",
+    "date": "2026-12-12",
+    "added": "2026-12-13T05:52:55Z",
+    "summary": "Dezeen's weekly recap leads with the public opening of Frank Gehry's Guggenheim Abu Dhabi. It also covers an AI smart ring, Nothing's AI earbuds and a font designed to resist AI scraping.",
+    "terms": [
+      [
+        "recap",
+        "a short summary of recent events"
+      ],
+      [
+        "scraping",
+        "automatically copying data from websites"
+      ]
+    ]
+  },
+  {
     "title": "Designers bring human focus to AI evals",
     "link": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
     "source": "Sidebar",
@@ -140,6 +212,42 @@
       [
         "CSS",
         "the language that styles web pages"
+      ]
+    ]
+  },
+  {
+    "title": "Hand-painted signs inspire frozen food packaging",
+    "link": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+    "source": "It's Nice That",
+    "date": "2026-12-10",
+    "added": "2026-12-13T05:52:55Z",
+    "summary": "Montreal studio Wedge branded Ojala, a frozen Mexican food line, with type and illustrations hand-painted by a third-generation sign painter. The look borrows from the painted signs of Mexican food stalls to stand out in the freezer aisle.",
+    "terms": [
+      [
+        "sign painter",
+        "a craftsperson who letters signs by hand"
+      ],
+      [
+        "freezer aisle",
+        "the supermarket section for frozen food"
+      ]
+    ]
+  },
+  {
+    "title": "Ramp's rebrand takes cues from jazz",
+    "link": "https://www.itsnicethat.com/articles/ramp-rebrand-graphic-design-sponsored-content-101226",
+    "source": "It's Nice That",
+    "date": "2026-12-10",
+    "added": "2026-12-13T05:52:55Z",
+    "summary": "A sponsored piece on how finance company Ramp's updated brand draws more on the feel of the Blue Note jazz label than on banking visuals.",
+    "terms": [
+      [
+        "rebrand",
+        "a change to a company's visual identity"
+      ],
+      [
+        "sponsored content",
+        "an article paid for by the company it features"
       ]
     ]
   },
@@ -970,113 +1078,5 @@
         "letters with gaps so they can be cut and painted through"
       ]
     ]
-  },
-  {
-    "title": "A restaurant that slowly rotates",
-    "link": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
-    "source": "Dezeen",
-    "date": "2026-12-03",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "Bompas & Parr has created The Gastrolabe, a restaurant with surfaces that rotate in opposite directions, which they call a 'carousel of conviviality'.",
-    "terms": [
-      [
-        "contra-rotating",
-        "turning in opposite directions"
-      ],
-      [
-        "conviviality",
-        "a friendly, lively, sociable atmosphere"
-      ]
-    ]
-  },
-  {
-    "title": "Alex Webb's vivid street photography",
-    "link": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
-    "source": "It's Nice That",
-    "date": "2026-12-03",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "A look at Alex Webb's photographs, which capture the colourful, messy life of cities.",
-    "terms": [
-      [
-        "street photography",
-        "candid pictures of everyday life in public places"
-      ],
-      [
-        "chronicle",
-        "a detailed record of events over time"
-      ]
-    ]
-  },
-  {
-    "title": "Grassroots design versus top-down control",
-    "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b",
-    "source": "UX Collective",
-    "date": "2026-12-03",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "Argues that adaptable grassroots systems outlast top-down control, and asks whether AI language models will help or hurt democratic design decisions.",
-    "terms": [
-      [
-        "grassroots",
-        "coming from ordinary people rather than leaders"
-      ],
-      [
-        "autocracy",
-        "rule by one person with total power"
-      ]
-    ]
-  },
-  {
-    "title": "We trust AI, but want someone to blame",
-    "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
-    "source": "UX Collective",
-    "date": "2026-12-03",
-    "added": "2026-12-05T05:51:09Z",
-    "summary": "The piece finds people use AI more while trusting it less, and that their real worry is who is accountable when it goes wrong.",
-    "terms": [
-      [
-        "accountable",
-        "responsible and expected to explain a result"
-      ],
-      [
-        "to place the blame",
-        "to say who caused a problem"
-      ]
-    ]
-  },
-  {
-    "title": "Curator says Arab design has matured",
-    "link": "https://www.dezeen.com/2026/12/03/arab-design-now-2026/",
-    "source": "Dezeen",
-    "date": "2026-12-03",
-    "summary": "Noura Al Sayeh, curator of the Arab Design Now exhibition, says that Arab design has matured.",
-    "terms": [
-      [
-        "curator",
-        "the person who selects and organises an exhibition"
-      ],
-      [
-        "mature",
-        "fully developed and confident"
-      ]
-    ],
-    "added": "2026-12-04T05:51:22Z"
-  },
-  {
-    "title": "Geometric odes to MetroCards and clocks",
-    "link": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
-    "source": "It's Nice That",
-    "date": "2026-12-03",
-    "summary": "A profile of Amsterdam-based Brazilian graphic designer Estefan Richter, whose geometric work reimagines everyday objects like clocks, transit cards and road signs before they disappear. Projects include a zine made for his cat and a tribute to the retired MetroCard.",
-    "terms": [
-      [
-        "ode",
-        "a work created to praise or celebrate something"
-      ],
-      [
-        "zine",
-        "a small, self-published magazine"
-      ]
-    ],
-    "added": "2026-12-04T05:51:22Z"
   }
 ]

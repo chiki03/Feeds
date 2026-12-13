@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 05:49:13 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 05:53:12 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>13 déc. : chute de De Wever, Serbie, Puigdemont</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-13.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-13.html</guid>
-<pubDate>Sun, 13 Dec 2026 05:50:08 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 05:53:55 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La Belgique perd son gouvernement faute d'accord budgétaire, une explosion meurtrière frappe une usine en Serbie et Carles Puigdemont rentre en Catalogne, tandis qu'en Suisse le Conseil des États adopte le budget 2027.
 
@@ -43,10 +43,34 @@ SUISSE
 Mots clés : démissionner — quitter volontairement ses fonctions ; un deuil national — une période officielle de recueillement décrétée par l'État après une catastrophe ; l'exil — le fait de vivre hors de son pays, souvent pour échapper à la justice ou à la persécution ; un ticket — en Suisse, la liste des candidats qu'un parti propose au Parlement pour le Conseil fédéral ; une hausse des taux — l'augmentation du coût de l'argent décidée par une banque centrale ; le pouvoir d'achat — ce qu'on peut acheter avec ses revenus</description>
 </item>
 <item>
+<title>Slop Sans, an experimental typeface</title>
+<link>https://www.mixfont.com/experiments/slop-sans</link>
+<guid isPermaLink="true">https://www.mixfont.com/experiments/slop-sans</guid>
+<pubDate>Sun, 13 Dec 2026 05:52:55 +0000</pubDate>
+<category>Sidebar</category>
+<description>Sidebar linked to Slop Sans, a type experiment from Mixfont; the title plays on "AI slop", low-quality machine-made content.
+
+Key terms: typeface — a family of letter designs; slop — low-quality content produced in bulk
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Is all software free now?</title>
+<link>https://matduggan.com/so-all-software-is-free-as-in-money-now/</link>
+<guid isPermaLink="true">https://matduggan.com/so-all-software-is-free-as-in-money-now/</guid>
+<pubDate>Sun, 13 Dec 2026 05:52:55 +0000</pubDate>
+<category>Sidebar</category>
+<description>An essay asking whether software has effectively become free of charge.
+
+Key terms: free as in money — costing nothing, as opposed to free to modify; essay — a short piece of writing arguing a point
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>12 déc. : trêve des fêtes, 49.3, Escalade</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-12.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-12.html</guid>
-<pubDate>Sat, 12 Dec 2026 05:59:08 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Kiev soutient un projet de trêve pour les fêtes tandis que la Russie continue ses frappes, Sébastien Lecornu échappe à la censure sur le budget de la Sécu et Genève célèbre l'Escalade.
 
@@ -76,6 +100,30 @@ SUISSE
 • En Suisse, la hausse des loyers a ralenti en novembre : +0,2 % sur un mois et +2,2 % sur douze mois, selon Homegate.ch. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : un cessez-le-feu — l'arrêt, souvent provisoire, des combats décidé par les belligérants ; une motion de censure — un vote des députés qui peut renverser le gouvernement s'il obtient la majorité ; le 49.3 — l'article de la Constitution qui permet d'adopter un texte sans vote, sauf si une censure est votée ; une voiture piégée — un véhicule dans lequel on a caché une bombe ; un cortège — un groupe de personnes qui défilent ensemble dans la rue ; la protection des salaires — les règles qui empêchent de payer les travailleurs en dessous des conditions locales</description>
+</item>
+<item>
+<title>Six design-led Bluetooth speakers</title>
+<link>https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/</guid>
+<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>A roundup of six wireless speakers chosen for their design, from IKEA, Samsung, Braun and Bang &amp; Olufsen to a recycled-plastic model by Gomi and a see-through, repairable one by Transparent.
+
+Key terms: roundup — a short collection of related items; repairable — able to be fixed instead of replaced
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Guggenheim Abu Dhabi opens, plus weekly news</title>
+<link>https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/</guid>
+<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen's weekly recap leads with the public opening of Frank Gehry's Guggenheim Abu Dhabi. It also covers an AI smart ring, Nothing's AI earbuds and a font designed to resist AI scraping.
+
+Key terms: recap — a short summary of recent events; scraping — automatically copying data from websites
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Designers bring human focus to AI evals</title>
@@ -240,6 +288,30 @@ SUISSE
 • Le négociant en matières premières Trafigura bat son record avec un bénéfice de 8,3 milliards de dollars en 2026. (Le Temps: https://www.letemps.ch/economie/je-suis-fier-de-la-maniere-dont-nous-avons-traverse-cette-periode-de-volatilite-extraordinaire-trafigura-bat-son-record-et-publie-un-benefice-de-8-3-milliards-de-dollars-en-2026)
 
 Mots clés : un tour de scrutin — chacune des étapes de vote d'une élection, répétée tant qu'aucun candidat n'obtient la majorité ; la majorité absolue — plus de la moitié des voix exprimées ; une infox — une fausse information diffusée pour tromper ; relever ses taux — augmenter le taux d'intérêt directeur d'une banque centrale ; l'austérité — une politique de réduction des dépenses publiques ; une restructuration — une réorganisation d'une entreprise, souvent accompagnée de suppressions de postes</description>
+</item>
+<item>
+<title>Hand-painted signs inspire frozen food packaging</title>
+<link>https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>Montreal studio Wedge branded Ojala, a frozen Mexican food line, with type and illustrations hand-painted by a third-generation sign painter. The look borrows from the painted signs of Mexican food stalls to stand out in the freezer aisle.
+
+Key terms: sign painter — a craftsperson who letters signs by hand; freezer aisle — the supermarket section for frozen food
+
+Source: It's Nice That</description>
+</item>
+<item>
+<title>Ramp's rebrand takes cues from jazz</title>
+<link>https://www.itsnicethat.com/articles/ramp-rebrand-graphic-design-sponsored-content-101226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/articles/ramp-rebrand-graphic-design-sponsored-content-101226</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A sponsored piece on how finance company Ramp's updated brand draws more on the feel of the Blue Note jazz label than on banking visuals.
+
+Key terms: rebrand — a change to a company's visual identity; sponsored content — an article paid for by the company it features
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>Font that machines read as nonsense</title>
@@ -994,78 +1066,6 @@ Mots clés : une attaque hybride — une agression qui mêle moyens non militair
 <description>Weekend Type has reissued its Central Avenue typeface with a new lowercase and a stencil version.
 
 Key terms: lowercase — small letters, as opposed to capitals; stencil — letters with gaps so they can be cut and painted through
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>A restaurant that slowly rotates</title>
-<link>https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Bompas &amp; Parr has created The Gastrolabe, a restaurant with surfaces that rotate in opposite directions, which they call a 'carousel of conviviality'.
-
-Key terms: contra-rotating — turning in opposite directions; conviviality — a friendly, lively, sociable atmosphere
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Alex Webb's vivid street photography</title>
-<link>https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A look at Alex Webb's photographs, which capture the colourful, messy life of cities.
-
-Key terms: street photography — candid pictures of everyday life in public places; chronicle — a detailed record of events over time
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Grassroots design versus top-down control</title>
-<link>https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b</link>
-<guid isPermaLink="true">https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>Argues that adaptable grassroots systems outlast top-down control, and asks whether AI language models will help or hurt democratic design decisions.
-
-Key terms: grassroots — coming from ordinary people rather than leaders; autocracy — rule by one person with total power
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>We trust AI, but want someone to blame</title>
-<link>https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8</link>
-<guid isPermaLink="true">https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>The piece finds people use AI more while trusting it less, and that their real worry is who is accountable when it goes wrong.
-
-Key terms: accountable — responsible and expected to explain a result; to place the blame — to say who caused a problem
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Curator says Arab design has matured</title>
-<link>https://www.dezeen.com/2026/12/03/arab-design-now-2026/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/03/arab-design-now-2026/</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Noura Al Sayeh, curator of the Arab Design Now exhibition, says that Arab design has matured.
-
-Key terms: curator — the person who selects and organises an exhibition; mature — fully developed and confident
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Geometric odes to MetroCards and clocks</title>
-<link>https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A profile of Amsterdam-based Brazilian graphic designer Estefan Richter, whose geometric work reimagines everyday objects like clocks, transit cards and road signs before they disappear. Projects include a zine made for his cat and a tribute to the retired MetroCard.
-
-Key terms: ode — a work created to praise or celebrate something; zine — a small, self-published magazine
 
 Source: It's Nice That</description>
 </item>
