@@ -1,5 +1,113 @@
 [
   {
+    "title": "Everything that hasn't changed",
+    "link": "https://lethain.com/everything-that-hasnt-changed/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-15T05:52:56Z",
+    "summary": "A piece about what has stayed the same, featured on Sidebar's list of design links.",
+    "terms": [
+      [
+        "constant",
+        "something that does not change"
+      ],
+      [
+        "curated",
+        "carefully selected by a person"
+      ]
+    ]
+  },
+  {
+    "title": "Visualizing code helps a lot",
+    "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-15T05:52:56Z",
+    "summary": "A blog post arguing that visualizing code is very helpful, as its title says.",
+    "terms": [
+      [
+        "visualize",
+        "to show information as a picture or diagram"
+      ],
+      [
+        "codebase",
+        "all the source code of a software project"
+      ]
+    ]
+  },
+  {
+    "title": "An AI design process",
+    "link": "https://vanjek.co/bits/design-process",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-15T05:52:56Z",
+    "summary": "A short post about a design process that uses AI, shared on Sidebar.",
+    "terms": [
+      [
+        "process",
+        "a series of steps to reach a result"
+      ],
+      [
+        "workflow",
+        "the order in which work gets done"
+      ]
+    ]
+  },
+  {
+    "title": "Most-read graphic design stories of 2026",
+    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
+    "source": "It's Nice That",
+    "date": "2026-12-14",
+    "added": "2026-12-15T05:52:56Z",
+    "summary": "It's Nice That rounds up its 25 most-read graphic design articles of the year, with topics ranging from film title design to football typefaces.",
+    "terms": [
+      [
+        "roundup",
+        "a summary collecting many items in one place"
+      ],
+      [
+        "typeface",
+        "a designed set of letters in one style"
+      ]
+    ]
+  },
+  {
+    "title": "Dezeen editors pick 2026's best buildings",
+    "link": "https://www.dezeen.com/2026/12/14/best-architecture-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-14",
+    "added": "2026-12-15T05:52:56Z",
+    "summary": "Dezeen's editors each choose a favourite building completed this year, including projects by Kengo Kuma, OMA and Frank Gehry, to open its 2026 review.",
+    "terms": [
+      [
+        "appreciation",
+        "a piece of writing praising something"
+      ],
+      [
+        "completed",
+        "finished being built"
+      ]
+    ]
+  },
+  {
+    "title": "Long AI chats need a sense of place",
+    "link": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9",
+    "source": "UX Collective",
+    "date": "2026-12-14",
+    "added": "2026-12-15T05:52:56Z",
+    "summary": "The author describes getting lost deep in a long AI chat and argues that future AI interfaces should let users see where they are, not just give better answers.",
+    "terms": [
+      [
+        "navigable",
+        "easy to move around and find your way in"
+      ],
+      [
+        "orient",
+        "to work out where you are"
+      ]
+    ]
+  },
+  {
     "title": "A short love letter to running",
     "link": "https://fabs.run/",
     "source": "Sidebar",
@@ -32,6 +140,24 @@
       [
         "curate",
         "to select and organize items for others"
+      ]
+    ]
+  },
+  {
+    "title": "Eight living rooms with warm wood panelling",
+    "link": "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
+    "source": "Dezeen",
+    "date": "2026-12-13",
+    "added": "2026-12-15T05:52:56Z",
+    "summary": "A lookbook of eight living rooms lined with wooden panels, from open-plan spaces with raised platforms to rooms with cosy reading nooks.",
+    "terms": [
+      [
+        "panelling",
+        "flat pieces of wood covering a wall"
+      ],
+      [
+        "nook",
+        "a small, sheltered corner of a room"
       ]
     ]
   },
@@ -950,132 +1076,6 @@
       [
         "colour of the year",
         "a shade chosen annually to set design trends"
-      ]
-    ]
-  },
-  {
-    "title": "Should designers work in the code repo?",
-    "link": "https://elchdl.com/notes/essays/designers-in-the-repo/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-05T05:51:09Z",
-    "summary": "An essay asking whether designers will be given access to the code repository where products are built.",
-    "terms": [
-      [
-        "repository",
-        "the place where a project's code is stored and tracked"
-      ],
-      [
-        "access",
-        "permission to see or use something"
-      ]
-    ]
-  },
-  {
-    "title": "Arc'teryx launches circular platform System 0",
-    "link": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-05T05:51:09Z",
-    "summary": "Arc'teryx has launched System 0, a circular platform whose design was created by the studio Teacher.",
-    "terms": [
-      [
-        "circular",
-        "designed so products are reused or recycled, not thrown away"
-      ],
-      [
-        "brand identity",
-        "the look and voice that make a brand recognisable"
-      ]
-    ]
-  },
-  {
-    "title": "NN/g's cheat sheet for research methods",
-    "link": "https://www.nngroup.com/articles/ux-research-cheat-sheet/",
-    "source": "Nielsen Norman Group",
-    "date": "2026-12-04",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "A guide to choosing UX research methods for each stage of a product: discover, explore, test and listen.",
-    "terms": [
-      [
-        "cheat sheet",
-        "a short reference guide"
-      ],
-      [
-        "research method",
-        "a planned way of collecting information"
-      ]
-    ]
-  },
-  {
-    "title": "Design systems explained from scratch",
-    "link": "https://www.nngroup.com/articles/design-systems-101/",
-    "source": "Nielsen Norman Group",
-    "date": "2026-12-04",
-    "added": "2026-12-10T05:51:36Z",
-    "summary": "An introduction to design systems and how shared standards help teams scale design and keep visuals consistent.",
-    "terms": [
-      [
-        "scale",
-        "to grow without losing quality or efficiency"
-      ],
-      [
-        "consistency",
-        "looking and behaving the same way across a product"
-      ]
-    ]
-  },
-  {
-    "title": "SharkNinja's hairdryer gets two handles",
-    "link": "https://www.dezeen.com/2026/12/04/sharkninja-shark-jet-hairdryer/",
-    "source": "Dezeen",
-    "date": "2026-12-04",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "SharkNinja has redesigned the hairdryer with two handles instead of the usual one.",
-    "terms": [
-      [
-        "ergonomics",
-        "designing products to fit the human body comfortably"
-      ],
-      [
-        "reinvent",
-        "to change something so much it seems new"
-      ]
-    ]
-  },
-  {
-    "title": "Why good writers break the rules",
-    "link": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e",
-    "source": "UX Collective",
-    "date": "2026-12-04",
-    "added": "2026-12-05T05:51:09Z",
-    "summary": "An essay arguing that older writing conventions no longer fit today's job market, and asking why writers still follow them.",
-    "terms": [
-      [
-        "convention",
-        "a usual, accepted way of doing something"
-      ],
-      [
-        "job market",
-        "the supply of jobs and the people looking for them"
-      ]
-    ]
-  },
-  {
-    "title": "The people holding design systems together",
-    "link": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111",
-    "source": "UX Collective",
-    "date": "2026-12-04",
-    "added": "2026-12-05T05:51:09Z",
-    "summary": "A look at the informal, connecting role certain people play in keeping a design system working across teams.",
-    "terms": [
-      [
-        "design system",
-        "a shared set of rules and components for building products"
-      ],
-      [
-        "informal",
-        "not official or written down"
       ]
     ]
   }
