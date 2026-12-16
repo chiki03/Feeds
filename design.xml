@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:49:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:53:27 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>16 déc. : Zelensky à Paris, prisonniers, BCE</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-16.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-16.html</guid>
-<pubDate>Wed, 16 Dec 2026 05:49:57 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 05:54:12 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Volodymyr Zelensky est attendu à Paris pour une réunion sur la défense antiaérienne alors que la Russie et l'Ukraine entament leur plus grand échange de prisonniers, et que les marchés attendent la décision de la BCE.
 
@@ -43,10 +43,34 @@ SUISSE
 Mots clés : un échange de prisonniers — le fait que deux camps se rendent mutuellement des personnes capturées ; la défense antiaérienne — l'ensemble des moyens qui protègent contre les avions, drones et missiles ; temporiser — retarder une décision pour attendre un moment plus favorable ; le télétravail — le travail effectué hors des locaux de l'employeur, souvent à domicile ; la désindustrialisation — le recul de l'industrie dans l'économie d'un pays ou d'une région ; un budget déficitaire — un budget où les dépenses dépassent les recettes</description>
 </item>
 <item>
+<title>How to prevent drift in your design system</title>
+<link>https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/</link>
+<guid isPermaLink="true">https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/</guid>
+<pubDate>Wed, 16 Dec 2026 05:53:12 +0000</pubDate>
+<category>Sidebar</category>
+<description>A Figma blog post, featured on Sidebar, about how to prevent drift in a design system.
+
+Key terms: drift — a slow movement away from the original standard; design system — a shared set of components and rules for building products
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>OpenType to Unicode</title>
+<link>https://microsoft.design/articles/opentype-to-unicode/</link>
+<guid isPermaLink="true">https://microsoft.design/articles/opentype-to-unicode/</guid>
+<pubDate>Wed, 16 Dec 2026 05:53:12 +0000</pubDate>
+<category>Sidebar</category>
+<description>A Microsoft Design article, featured on Sidebar, about the link between OpenType and Unicode.
+
+Key terms: OpenType — a widely used digital font file format; Unicode — the global standard that gives every character a number
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>15 déc. : G20 et Poutine, censure rejetée, billets euro</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-15.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-15.html</guid>
-<pubDate>Tue, 15 Dec 2026 05:53:56 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Au G20 de Miami, les Européens font front face à Vladimir Poutine sur l'Ukraine, le gouvernement Lecornu survit à quatre motions de censure sur le budget, et la BCE dévoile les futurs motifs des billets en euros.
 
@@ -75,6 +99,30 @@ SUISSE
 • Mardi, les Bourses asiatiques suivent les pertes de Wall Street, sur fond d'inquiétudes persistantes autour de l'intelligence artificielle. (France 24 (EN): https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries)
 
 Mots clés : une motion de censure — un vote des députés qui peut renverser le gouvernement ; un cessez-le-feu — l'arrêt des tirs et des combats, souvent temporaire ; faire front — s'unir pour résister ensemble à quelqu'un ou à quelque chose ; une amende — une somme d'argent à payer comme sanction ; les prestations ambulatoires — les soins médicaux donnés sans hospitalisation ; un billet de banque — une monnaie en papier émise par une banque centrale</description>
+</item>
+<item>
+<title>Euro banknotes get their first major redesign</title>
+<link>https://www.dezeen.com/2026/12/15/euro-banknote-redesign/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/15/euro-banknote-redesign/</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>The European Central Bank has unveiled redesigned euro banknotes by German studio Atelier Goppel-Toperngpong. Each note pairs a European institutional building with a native bird and its watery habitat.
+
+Key terms: banknote — a piece of paper money issued by a central bank; motif — a repeated image or theme in a design
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>UX Collective: AI prompts repeat the command-line problem</title>
+<link>https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f</link>
+<guid isPermaLink="true">https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Kai Wong argues that AI prompt boxes suffer from the same discoverability problem as the old command line, because users often don't know what an AI feature can do. He points to a survey suggesting many companies see low uptake of their new AI features.
+
+Key terms: discoverability — how easily users can find out what a product can do; uptake — the rate at which people start using something new
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>Everything that hasn't changed</title>
@@ -144,6 +192,30 @@ SUISSE
 • Les Bourses asiatiques commencent la semaine en hausse, portées par les valeurs technologiques. (France 24 (EN): https://www.france24.com/en/live-news/20261214-asian-stocks-start-week-on-front-foot-as-tech-leads-gains)
 
 Mots clés : un ralliement — le fait de rejoindre et soutenir un camp ou un candidat ; un meeting — un grand rassemblement politique pendant une campagne ; un décret — une décision écrite du gouvernement, qui a force de loi ; l'escalade — l'aggravation progressive d'un conflit ; un département fédéral — en Suisse, un ministère dirigé par un conseiller fédéral ; l'autonomie — la capacité d'agir sans dépendre des autres</description>
+</item>
+<item>
+<title>It's Nice That's top 25 illustration of 2026</title>
+<link>https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A year-end list of It's Nice That's most-read illustration stories of 2026. It highlights hand-drawn, everyday work such as zines and tiny collages.
+
+Key terms: zine — a small, self-published magazine; collage — art made by sticking pieces of different materials onto a surface
+
+Source: It's Nice That</description>
+</item>
+<item>
+<title>It's Nice That's top 25 moving image of 2026</title>
+<link>https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>A review of the year's most popular moving image work on It's Nice That. Cinematic, analogue and video-game-inspired projects, including music videos and ads, stood out.
+
+Key terms: moving image — film, video and animation as a creative field; analogue — made with physical, non-digital tools such as film cameras
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>Most-read graphic design stories of 2026</title>
@@ -963,46 +1035,10 @@ Key terms: wearable — a device worn on the body; trust — belief that somethi
 Source: Dezeen</description>
 </item>
 <item>
-<title>Elmo Studios designs electric bike showroom</title>
-<link>https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-brooklyn/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-brooklyn/</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Elmo Studios has created an electric bike showroom in Brooklyn that it describes as industrial yet polished.
-
-Key terms: showroom — a space where products are displayed for buyers; industrial — plain and raw, like a factory
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Lord of the Rings calligrapher and map-maker</title>
-<link>https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A profile of Daniel Reeve, the calligrapher and map-maker behind the lettering and maps of The Lord of the Rings films.
-
-Key terms: calligrapher — an artist of decorative handwriting; worldbuilding — creating the details of an imaginary world
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>No Ideas launches artistic book imprint</title>
-<link>https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>The studio No Ideas has a publishing imprint that treats book design with artistic freedom and slow printing.
-
-Key terms: imprint — a brand name under which books are published; print run — the number of copies printed at one time
-
-Source: It's Nice That</description>
-</item>
-<item>
 <title>6 déc. : visas russes, fin du 49.3 ?, Just Eat</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-06.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-06.html</guid>
-<pubDate>Sun, 06 Dec 2026 05:52:14 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 05:45:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Paris va réduire de moitié les visas touristiques accordés aux Russes, Yaël Braun-Pivet propose de supprimer le 49.3 et, en Suisse, les livreurs de Just Eat font grève contre des licenciements massifs.
 
@@ -1033,34 +1069,10 @@ SUISSE
 Mots clés : le 49.3 — article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée ; un vote de confiance — un vote par lequel les députés approuvent ou non la politique du gouvernement ; élargir sa base électorale — attirer de nouveaux électeurs au-delà de ses soutiens habituels ; un licenciement collectif — le renvoi d'un grand nombre d'employés en même temps ; un travailleur indépendant — une personne qui travaille à son compte, sans contrat de salarié ; la déstabilisation — le fait d'affaiblir un pays ou un système en y semant le désordre</description>
 </item>
 <item>
-<title>Can machines have gut feelings?</title>
-<link>https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d</link>
-<guid isPermaLink="true">https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d</guid>
-<pubDate>Sun, 06 Dec 2026 05:51:14 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay on how AI is starting to imitate intuition, a kind of knowing people have long undervalued.
-
-Key terms: gut feeling — an instinctive sense without clear reasoning; intuition — understanding something without conscious thought
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Mapping every licensed dog in NYC</title>
-<link>https://everydog.nyc/</link>
-<guid isPermaLink="true">https://everydog.nyc/</guid>
-<pubDate>Sun, 06 Dec 2026 05:51:14 +0000</pubDate>
-<category>Sidebar</category>
-<description>A map project showing dog license counts across New York City neighbourhoods, including which breeds cluster where.
-
-Key terms: data visualisation — showing information as charts or maps; breed — a particular type of dog or animal
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>5 déc. : Russie, hommage aux Invalides, Lagarde</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-05.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-05.html</guid>
-<pubDate>Sat, 05 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 05:49:41 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Paris et Londres dénoncent une « manœuvre » de Moscou après la convocation de leurs ambassadeurs, la France rend hommage aux victimes de l'attentat raciste des Yvelines, et Christine Lagarde prend la tête du Forum économique mondial.
 
@@ -1089,18 +1101,6 @@ SUISSE
 • Les Suisses prévoient de dépenser moins pour leurs cadeaux de Noël cette année. (Swissinfo (EN): https://www.swissinfo.ch/eng/various/christmas-presents-the-swiss-will-spend-less-lets-cut-back-on-spending/92483682)
 
 Mots clés : convoquer un ambassadeur — le faire venir au ministère des Affaires étrangères pour lui signifier un mécontentement ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; un hommage national — une cérémonie officielle organisée par l'État en mémoire de victimes ; expulser — obliger une personne étrangère à quitter le territoire ; chahuter — perturber quelqu'un par des cris, des huées ou des bousculades ; flamber — augmenter très fortement et rapidement (pour des prix)</description>
-</item>
-<item>
-<title>Interiors inspired by Pantone's Aqua Splash</title>
-<link>https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/</guid>
-<pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A lookbook of eight home interiors that share the mood of Aqua Splash, Pantone's new Colour of the Year.
-
-Key terms: lookbook — a collection of images showing a style or theme; colour of the year — a shade chosen annually to set design trends
-
-Source: Dezeen</description>
 </item>
 <item>
 <title>4 déc. : Kiev, dissuasion nucléaire, Meta</title>

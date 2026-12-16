@@ -1,5 +1,77 @@
 [
   {
+    "title": "How to prevent drift in your design system",
+    "link": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-16T05:53:12Z",
+    "summary": "A Figma blog post, featured on Sidebar, about how to prevent drift in a design system.",
+    "terms": [
+      [
+        "drift",
+        "a slow movement away from the original standard"
+      ],
+      [
+        "design system",
+        "a shared set of components and rules for building products"
+      ]
+    ]
+  },
+  {
+    "title": "OpenType to Unicode",
+    "link": "https://microsoft.design/articles/opentype-to-unicode/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-16T05:53:12Z",
+    "summary": "A Microsoft Design article, featured on Sidebar, about the link between OpenType and Unicode.",
+    "terms": [
+      [
+        "OpenType",
+        "a widely used digital font file format"
+      ],
+      [
+        "Unicode",
+        "the global standard that gives every character a number"
+      ]
+    ]
+  },
+  {
+    "title": "Euro banknotes get their first major redesign",
+    "link": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
+    "source": "Dezeen",
+    "date": "2026-12-15",
+    "added": "2026-12-16T05:53:12Z",
+    "summary": "The European Central Bank has unveiled redesigned euro banknotes by German studio Atelier Goppel-Toperngpong. Each note pairs a European institutional building with a native bird and its watery habitat.",
+    "terms": [
+      [
+        "banknote",
+        "a piece of paper money issued by a central bank"
+      ],
+      [
+        "motif",
+        "a repeated image or theme in a design"
+      ]
+    ]
+  },
+  {
+    "title": "UX Collective: AI prompts repeat the command-line problem",
+    "link": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f",
+    "source": "UX Collective",
+    "date": "2026-12-15",
+    "added": "2026-12-16T05:53:12Z",
+    "summary": "Kai Wong argues that AI prompt boxes suffer from the same discoverability problem as the old command line, because users often don't know what an AI feature can do. He points to a survey suggesting many companies see low uptake of their new AI features.",
+    "terms": [
+      [
+        "discoverability",
+        "how easily users can find out what a product can do"
+      ],
+      [
+        "uptake",
+        "the rate at which people start using something new"
+      ]
+    ]
+  },
+  {
     "title": "Everything that hasn't changed",
     "link": "https://lethain.com/everything-that-hasnt-changed/",
     "source": "Sidebar",
@@ -50,6 +122,42 @@
       [
         "workflow",
         "the order in which work gets done"
+      ]
+    ]
+  },
+  {
+    "title": "It's Nice That's top 25 illustration of 2026",
+    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
+    "source": "It's Nice That",
+    "date": "2026-12-14",
+    "added": "2026-12-16T05:53:12Z",
+    "summary": "A year-end list of It's Nice That's most-read illustration stories of 2026. It highlights hand-drawn, everyday work such as zines and tiny collages.",
+    "terms": [
+      [
+        "zine",
+        "a small, self-published magazine"
+      ],
+      [
+        "collage",
+        "art made by sticking pieces of different materials onto a surface"
+      ]
+    ]
+  },
+  {
+    "title": "It's Nice That's top 25 moving image of 2026",
+    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
+    "source": "It's Nice That",
+    "date": "2026-12-14",
+    "added": "2026-12-16T05:53:12Z",
+    "summary": "A review of the year's most popular moving image work on It's Nice That. Cinematic, analogue and video-game-inspired projects, including music videos and ads, stood out.",
+    "terms": [
+      [
+        "moving image",
+        "film, video and animation as a creative field"
+      ],
+      [
+        "analogue",
+        "made with physical, non-digital tools such as film cameras"
       ]
     ]
   },
@@ -968,114 +1076,6 @@
       [
         "trust",
         "belief that something is reliable"
-      ]
-    ]
-  },
-  {
-    "title": "Elmo Studios designs electric bike showroom",
-    "link": "https://www.dezeen.com/2026/12/07/elmo-studios-infinite-machine-electric-bike-showroom-headquarters-brooklyn/",
-    "source": "Dezeen",
-    "date": "2026-12-07",
-    "added": "2026-12-08T05:51:05Z",
-    "summary": "Elmo Studios has created an electric bike showroom in Brooklyn that it describes as industrial yet polished.",
-    "terms": [
-      [
-        "showroom",
-        "a space where products are displayed for buyers"
-      ],
-      [
-        "industrial",
-        "plain and raw, like a factory"
-      ]
-    ]
-  },
-  {
-    "title": "Lord of the Rings calligrapher and map-maker",
-    "link": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
-    "source": "It's Nice That",
-    "date": "2026-12-07",
-    "added": "2026-12-08T05:51:05Z",
-    "summary": "A profile of Daniel Reeve, the calligrapher and map-maker behind the lettering and maps of The Lord of the Rings films.",
-    "terms": [
-      [
-        "calligrapher",
-        "an artist of decorative handwriting"
-      ],
-      [
-        "worldbuilding",
-        "creating the details of an imaginary world"
-      ]
-    ]
-  },
-  {
-    "title": "No Ideas launches artistic book imprint",
-    "link": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-    "source": "It's Nice That",
-    "date": "2026-12-07",
-    "added": "2026-12-08T05:51:05Z",
-    "summary": "The studio No Ideas has a publishing imprint that treats book design with artistic freedom and slow printing.",
-    "terms": [
-      [
-        "imprint",
-        "a brand name under which books are published"
-      ],
-      [
-        "print run",
-        "the number of copies printed at one time"
-      ]
-    ]
-  },
-  {
-    "title": "Can machines have gut feelings?",
-    "link": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "An essay on how AI is starting to imitate intuition, a kind of knowing people have long undervalued.",
-    "terms": [
-      [
-        "gut feeling",
-        "an instinctive sense without clear reasoning"
-      ],
-      [
-        "intuition",
-        "understanding something without conscious thought"
-      ]
-    ]
-  },
-  {
-    "title": "Mapping every licensed dog in NYC",
-    "link": "https://everydog.nyc/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "A map project showing dog license counts across New York City neighbourhoods, including which breeds cluster where.",
-    "terms": [
-      [
-        "data visualisation",
-        "showing information as charts or maps"
-      ],
-      [
-        "breed",
-        "a particular type of dog or animal"
-      ]
-    ]
-  },
-  {
-    "title": "Interiors inspired by Pantone's Aqua Splash",
-    "link": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook/",
-    "source": "Dezeen",
-    "date": "2026-12-05",
-    "added": "2026-12-06T05:51:14Z",
-    "summary": "A lookbook of eight home interiors that share the mood of Aqua Splash, Pantone's new Colour of the Year.",
-    "terms": [
-      [
-        "lookbook",
-        "a collection of images showing a style or theme"
-      ],
-      [
-        "colour of the year",
-        "a shade chosen annually to set design trends"
       ]
     ]
   }
