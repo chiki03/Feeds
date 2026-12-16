@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-16",
+    "added": "2026-12-16T05:48:57Z",
+    "title": "16 déc. : Zelensky à Paris, prisonniers, BCE",
+    "lede": "Volodymyr Zelensky est attendu à Paris pour une réunion sur la défense antiaérienne alors que la Russie et l'Ukraine entament leur plus grand échange de prisonniers, et que les marchés attendent la décision de la BCE.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Volodymyr Zelensky est attendu mercredi à Paris pour une réunion avec Emmanuel Macron sur la coopération industrielle européenne et ukrainienne dans la défense antiaérienne. Ce sera sa quatorzième visite à Paris depuis le début de l'invasion russe.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/15/guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-anti"
+          },
+          {
+            "text": "La Russie et l'Ukraine ont commencé le plus grand échange de prisonniers de la guerre : 500 prisonniers ont été échangés dans une première phase.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261215-russia-ukraine-swap-500-pows-in-first-part-of-largest-exchange"
+          },
+          {
+            "text": "Des frappes russes sur Kiev ont fait sept morts. Donald Trump encourage Volodymyr Zelensky à se retirer, et ce dernier se dit prêt à quitter ses fonctions si la Russie met fin à la guerre.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+          },
+          {
+            "text": "La déclaration finale du sommet du G20 à Miami ne mentionne pas la guerre en Ukraine.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine"
+          },
+          {
+            "text": "Visée par des sanctions américaines, la Cour pénale internationale demande à l'Union européenne de la protéger : « Il est temps d'agir maintenant ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261215-temps-agir-maintenant-sous-sanctions-am%C3%A9ricaines-cpi-implore-ue-prot%C3%A9ger"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Présidentielle 2027 : en difficulté dans la course, Gabriel Attal affirme vouloir « tracer sa route ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route"
+          },
+          {
+            "text": "La France insoumise a accueilli fraîchement la mise en garde de Marine Tondelier sur l'antisémitisme.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261215-lfi-accueille-fra%C3%AEchement-la-mise-en-garde-de-tondelier-sur-l-antis%C3%A9mitisme"
+          },
+          {
+            "text": "Près de 230 personnes ont été présentées à la justice après les pillages du 17 octobre à Paris.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261215-pr%C3%A8s-de-230-personnes-pr%C3%A9sent%C3%A9es-%C3%A0-la-justice-apr%C3%A8s-les-pillages-du-17-octobre-%C3%A0-paris"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Le Conseil national temporise sur la taxe d'incitation destinée à mieux contrôler l'immigration, ajoutée par le Conseil des États aux accords avec l'UE : il l'a refusée tacitement lundi soir, estimant qu'elle doit d'abord être mieux étudiée.",
+            "source": "Le Temps",
+            "link": "https://www.letemps.ch/suisse/le-national-temporise-sur-la-nouvelle-taxe-d-immigration"
+          },
+          {
+            "text": "Le Conseil des États a assoupli les règles sur le télétravail, malgré l'opposition de la gauche.",
+            "source": "Le Temps",
+            "link": "https://www.letemps.ch/suisse/le-conseil-des-etats-assouplit-les-regles-sur-le-teletravail-en-suisse"
+          },
+          {
+            "text": "Face à la désindustrialisation, les ministres romands veulent agir.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/economie/2026/article/desindustrialisation-les-ministres-romands-veulent-agir-29448435.html"
+          },
+          {
+            "text": "La Ville de Genève présente un budget 2027 déficitaire de 34 millions de francs.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/regions/geneve/2026/article/ville-de-geneve-un-budget-2027-deficitaire-de-34-millions-29448682.html"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "La Bourse de Paris reste prudente en attendant la décision de la Banque centrale européenne.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261215-la-bourse-de-paris-prudente-en-attendant-la-bce"
+          },
+          {
+            "text": "Les eurodéputés ont approuvé la nomination de Hernández de Cos à la BCE.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261215-les-eurod%C3%A9put%C3%A9s-approuvent-la-nomination-de-hernandez-de-cos-%C3%A0-la-bce"
+          },
+          {
+            "text": "Selon France 24, les multinationales étrangères ont versé 80 milliards de dollars d'impôts en Russie depuis 2022.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261215-russie-multinationales-%C3%A9trang%C3%A8res-ont-vers%C3%A9-80-milliards-dollars-imp%C3%B4ts-depuis-2022"
+          },
+          {
+            "text": "L'explosion dans une usine d'explosifs en Serbie menace l'approvisionnement européen en TNT, déjà tendu.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "un échange de prisonniers",
+        "le fait que deux camps se rendent mutuellement des personnes capturées"
+      ],
+      [
+        "la défense antiaérienne",
+        "l'ensemble des moyens qui protègent contre les avions, drones et missiles"
+      ],
+      [
+        "temporiser",
+        "retarder une décision pour attendre un moment plus favorable"
+      ],
+      [
+        "le télétravail",
+        "le travail effectué hors des locaux de l'employeur, souvent à domicile"
+      ],
+      [
+        "la désindustrialisation",
+        "le recul de l'industrie dans l'économie d'un pays ou d'une région"
+      ],
+      [
+        "un budget déficitaire",
+        "un budget où les dépenses dépassent les recettes"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-15",
     "added": "2026-12-15T05:48:37Z",
     "title": "15 déc. : G20 et Poutine, censure rejetée, billets euro",
@@ -2554,140 +2688,6 @@
       [
         "l'hébergement d'urgence",
         "un logement temporaire offert aux personnes sans abri"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "added": "2026-11-25T05:44:13Z",
-    "title": "25 nov. : Ukraine, Sarkozy-Bruni, BYD en France",
-    "lede": "Vladimir Poutine accuse Kiev de continuer à frapper les raffineries russes, Nicolas Sarkozy et Carla Bruni sont renvoyés en procès, et le chinois BYD choisit la France pour sa première usine d'Europe de l'Ouest.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Vladimir Poutine accuse l'Ukraine de continuer à frapper des raffineries de pétrole russes, malgré les demandes de Donald Trump d'y mettre fin.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261124-en-direct-ukraine-russie-libye-attaques-benghazi-zelensky-poutine"
-          },
-          {
-            "text": "Selon une nouvelle estimation, plus de 700 000 soldats russes seraient morts en Ukraine depuis le début de l'invasion ; France 24 fait le point sur ce que l'on sait de ce chiffre.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261124-plus-700-000-soldats-russes-morts-ukraine-sait-cette-nouvelle-estimation"
-          },
-          {
-            "text": "En visite en Ukraine, le Premier ministre hongrois annonce le début d'un « nouveau chapitre » dans les relations entre les deux pays.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261124-en-ukraine-le-premier-ministre-hongrois-annonce-le-d%C3%A9but-d-un-nouveau-chapitre"
-          },
-          {
-            "text": "Pologne : un drone russe a violé l'espace aérien du pays.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261124-pologne-un-drone-russe-viole-l-espace-a%C3%A9rien"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Nicolas Sarkozy et Carla Bruni sont renvoyés en procès dans l'affaire de la fausse rétractation de l'intermédiaire Ziad Takieddine.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261124-fausse-r%C3%A9tractation-takieddine-renvoi-proc%C3%A8s-nicolas-sarkozy-carla-bruni"
-          },
-          {
-            "text": "Une enquête pour détournement de fonds publics vise l'agglomération du Havre, présidée par Édouard Philippe.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261124-edouard-philippe-vis%C3%A9-par-une-enqu%C3%AAte-pour-d%C3%A9tournement-de-fonds-publics-au-havre"
-          },
-          {
-            "text": "Présidentielle 2027 : David Lisnard, candidat au programme ultralibéral, bouscule la campagne à droite, selon France 24.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261124-france-presidentielle-2027-david-lisnard-candidat-ultraliberal-chamboule-campagne-droite"
-          },
-          {
-            "text": "Accusé d'avoir « vidé les caisses », Emmanuel Macron réfléchit à plafonner les dépenses des futurs gouvernements, éventuellement par une « règle d'or » inscrite dans la Constitution.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/france/20261124-accused-emptying-coffers-macron-mulls-spending-caps-future-french-governments-golden-rule"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "La Corée du Nord menace de fermer le bureau diplomatique suisse à Pyongyang, ouvert fin octobre, en réaction à des sanctions décidées par Berne, selon l'agence officielle KCNA.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Vaud : plusieurs milliers de personnes ont de nouveau défilé mardi soir à Lausanne contre les mesures d'austérité et les coupes budgétaires dans les services publics.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Le Ministère public vaudois requiert trois ans de prison, dont un an ferme, contre le conseiller national Michaël Buffat pour des violences sur son ex-compagne ; la défense plaide l'acquittement.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Viège (VS) : une intervention de police au centre pour requérants d'asile a fait deux blessés, un résident et un policier ; le Ministère public du Haut-Valais a ouvert une enquête.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "Le constructeur automobile chinois BYD choisit la France pour implanter sa première usine d'Europe de l'Ouest.",
-            "source": "France 24",
-            "link": "https://france24.com/fr/%C3%A9co-tech/20261124-le-constructeur-automobile-chinois-byd-choisit-la-france-pour-sa-premi%C3%A8re-usine-d-europe-de-l-ouest"
-          },
-          {
-            "text": "Lex UBS : la commission de l'économie du Conseil national s'aligne sur le Conseil des États et soutient une couverture à 90 % des participations dans les filiales étrangères par des fonds propres durs.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "L'économie suisse a progressé de 0,2 % au troisième trimestre.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/economie/2026/article/economie-suisse-le-pib-progresse-de-0-2-au-3e-trimestre-29417169.html"
-          },
-          {
-            "text": "Allemagne : le moral des entreprises s'est de nouveau amélioré en novembre.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261124-german-business-morale-rises-again-in-november"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "être renvoyé en procès",
-        "être envoyé devant un tribunal pour y être jugé"
-      ],
-      [
-        "une rétractation",
-        "le fait de revenir sur une déclaration faite auparavant"
-      ],
-      [
-        "un détournement de fonds publics",
-        "l'utilisation illégale d'argent public à des fins non prévues"
-      ],
-      [
-        "requérir une peine",
-        "pour le procureur, demander au tribunal une sanction précise"
-      ],
-      [
-        "violer l'espace aérien",
-        "pénétrer sans autorisation dans le ciel d'un autre pays"
-      ],
-      [
-        "des fonds propres",
-        "l'argent qui appartient à l'entreprise et à ses actionnaires, et non à ses créanciers"
       ]
     ]
   }
