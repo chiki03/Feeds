@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 05:48:51 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:53:09 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>17 déc. : intercepteurs, budget adopté, BCE</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-17.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-17.html</guid>
-<pubDate>Thu, 17 Dec 2026 05:49:45 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 05:53:53 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Emmanuel Macron promet des intercepteurs à l'Ukraine lors de la visite de Volodymyr Zelensky à Paris, le budget de l'État est adopté à l'Assemblée après l'échec des motions de censure, et Pablo Hernández de Cos est officiellement nommé à la tête de la BCE.
 
@@ -43,10 +43,46 @@ SUISSE
 Mots clés : une motion de censure — un vote par lequel les députés peuvent renverser le gouvernement ; un intercepteur — un missile conçu pour détruire un autre missile en vol ; la double majorité — l'exigence d'une majorité du peuple et d'une majorité des cantons lors d'un vote ; une ingérence — une intervention illégitime dans les affaires d'un autre pays ; les prix de gros — les prix pratiqués entre professionnels, avant la vente au consommateur</description>
 </item>
 <item>
+<title>The best movie posters of 2026</title>
+<link>https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145</link>
+<guid isPermaLink="true">https://www.creativereview.co.uk/article/the-best-movie-posters-of-the-year-2026/48m9svab0kcb9xq8pnxyqs9145</guid>
+<pubDate>Thu, 17 Dec 2026 05:52:53 +0000</pubDate>
+<category>Creative Review</category>
+<description>Creative Review rounds up what it considers the best film posters of 2026.
+
+Key terms: key art — the main image used to promote a film or show; round-up — a collection of the best examples of something
+
+Source: Creative Review</description>
+</item>
+<item>
+<title>Why you need a design factory</title>
+<link>https://josefrichter.design/blog/design-factories</link>
+<guid isPermaLink="true">https://josefrichter.design/blog/design-factories</guid>
+<pubDate>Thu, 17 Dec 2026 05:52:53 +0000</pubDate>
+<category>Sidebar</category>
+<description>A post arguing that designers, too, need a 'design factory', shared on Sidebar.
+
+Key terms: workflow — the series of steps used to get a piece of work done; scale — to grow output without a matching growth in effort
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>The 'can't they just' accessibility conundrum</title>
+<link>https://www.24a11y.com/2026/the-cant-they-just-conundrum/</link>
+<guid isPermaLink="true">https://www.24a11y.com/2026/the-cant-they-just-conundrum/</guid>
+<pubDate>Thu, 17 Dec 2026 05:52:53 +0000</pubDate>
+<category>Sidebar</category>
+<description>An accessibility article on the 'can't they just' conundrum, shared on Sidebar.
+
+Key terms: accessibility — designing so people with disabilities can use something; conundrum — a confusing and difficult problem
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>16 déc. : Zelensky à Paris, prisonniers, BCE</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-16.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-16.html</guid>
-<pubDate>Wed, 16 Dec 2026 05:54:12 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Volodymyr Zelensky est attendu à Paris pour une réunion sur la défense antiaérienne alors que la Russie et l'Ukraine entament leur plus grand échange de prisonniers, et que les marchés attendent la décision de la BCE.
 
@@ -75,6 +111,18 @@ SUISSE
 • L'explosion dans une usine d'explosifs en Serbie menace l'approvisionnement européen en TNT, déjà tendu. (France 24 (EN): https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply)
 
 Mots clés : un échange de prisonniers — le fait que deux camps se rendent mutuellement des personnes capturées ; la défense antiaérienne — l'ensemble des moyens qui protègent contre les avions, drones et missiles ; temporiser — retarder une décision pour attendre un moment plus favorable ; le télétravail — le travail effectué hors des locaux de l'employeur, souvent à domicile ; la désindustrialisation — le recul de l'industrie dans l'économie d'un pays ou d'une région ; un budget déficitaire — un budget où les dépenses dépassent les recettes</description>
+</item>
+<item>
+<title>Molo's flexible Soft collection on Showroom</title>
+<link>https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Molo has listed five products from its Soft collection, including room dividers, seating and a light, all built from a flexible honeycomb structure.
+
+Key terms: room divider — a movable screen used to split one space into areas; honeycomb structure — a pattern of many small six-sided cells that is light but strong
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>How to prevent drift in your design system</title>
@@ -226,6 +274,30 @@ SUISSE
 • Les Bourses asiatiques commencent la semaine en hausse, portées par les valeurs technologiques. (France 24 (EN): https://www.france24.com/en/live-news/20261214-asian-stocks-start-week-on-front-foot-as-tech-leads-gains)
 
 Mots clés : un ralliement — le fait de rejoindre et soutenir un camp ou un candidat ; un meeting — un grand rassemblement politique pendant une campagne ; un décret — une décision écrite du gouvernement, qui a force de loi ; l'escalade — l'aggravation progressive d'un conflit ; un département fédéral — en Suisse, un ministère dirigé par un conseiller fédéral ; l'autonomie — la capacité d'agir sans dépendre des autres</description>
+</item>
+<item>
+<title>The year's 25 best branding projects</title>
+<link>https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>It's Nice That picks its top 25 branding projects of 2026 as part of its review of the year.
+
+Key terms: branding — creating the name, look and personality of a company or product; visual identity — the logo, colours and type that make a brand recognisable
+
+Source: It's Nice That</description>
+</item>
+<item>
+<title>The year's 25 best photography projects</title>
+<link>https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226</link>
+<guid isPermaLink="true">https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226</guid>
+<pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
+<category>It's Nice That</category>
+<description>It's Nice That picks its top 25 photography projects of 2026 as part of its review of the year.
+
+Key terms: review of the year — a look back at the highlights of the past twelve months; body of work — all the pieces an artist has made, seen as a whole
+
+Source: It's Nice That</description>
 </item>
 <item>
 <title>It's Nice That's top 25 illustration of 2026</title>
@@ -995,78 +1067,6 @@ Source: Creative Review</description>
 Key terms: visual identity — logos, colours and type that define a brand's look; evolve — to change gradually over time
 
 Source: Sidebar</description>
-</item>
-<item>
-<title>Product design in an AI world</title>
-<link>https://hcokim.com/ai-design</link>
-<guid isPermaLink="true">https://hcokim.com/ai-design</guid>
-<pubDate>Tue, 08 Dec 2026 05:51:05 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay on how product design changes in a world shaped by AI.
-
-Key terms: product design — designing how a digital or physical product works and looks; workflow — the sequence of steps used to get work done
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Every AI word of 2026</title>
-<link>https://armanckeser.com/writing/ai-words-2026</link>
-<guid isPermaLink="true">https://armanckeser.com/writing/ai-words-2026</guid>
-<pubDate>Tue, 08 Dec 2026 05:51:05 +0000</pubDate>
-<category>Sidebar</category>
-<description>A roundup of the AI-related words that became common during 2026.
-
-Key terms: buzzword — a fashionable word used often, sometimes without much meaning; jargon — special words used by a particular group
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>How Dr. Martens turns heritage into brand love</title>
-<link>https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>Neil Cummings of Dr. Martens explains how the brand uses its long history to build love and belief among fans.
-
-Key terms: in-house — done by a company's own team rather than an agency; heritage brand — a brand whose long history is part of its appeal
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Deniz Sabuncu's street photos feel like magic</title>
-<link>https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A look at Deniz Sabuncu's slightly 'off' photographs, which read less like urban photography and more like street magic.
-
-Key terms: street photography — candid pictures of everyday life in public places; uncanny — strange in a way that feels familiar yet unsettling
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Career advice: you're still learning</title>
-<link>https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>A creative career advice column reminding readers that everyone, at every stage, is still learning.
-
-Key terms: conundrum — a confusing and difficult problem; career ladder — the series of steps up through jobs in a profession
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>Meta's Muse Charm device goes on sale</title>
-<link>https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/</guid>
-<pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Meta's Muse Charm has gone on sale, and its design team talks about wanting to build trust in the AI model behind it.
-
-Key terms: wearable — a device worn on the body; trust — belief that something is reliable
-
-Source: Dezeen</description>
 </item>
 <item>
 <title>6 déc. : visas russes, fin du 49.3 ?, Just Eat</title>
