@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-19",
+    "added": "2026-12-19T05:48:38Z",
+    "title": "19 déc. : budget français, pont de Crimée, Genève",
+    "lede": "Le gouvernement français fait adopter son budget 2027 après avoir échappé à toutes les motions de censure, l'Ukraine frappe de nouveau le pont de Crimée et Genève se dote d'un budget déficitaire.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "L'armée ukrainienne a de nouveau frappé le pont de Crimée ; selon Moscou, la circulation y a été suspendue.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
+          },
+          {
+            "text": "L'Ukraine et la Moldavie ont franchi une étape clé dans leur processus d'adhésion à l'Union européenne.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261218-adh%C3%A9sion-ue-union-europ%C3%A9enne-ukraine-moldavie-franchissent-%C3%A9tape-cl%C3%A9"
+          },
+          {
+            "text": "Selon Volodymyr Zelensky, les trêves des fêtes de fin d'année offrent une « bonne chance » d'aboutir à un cessez-le-feu durable avec la Russie.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+          },
+          {
+            "text": "Au large de Lampedusa, quinze femmes et enfants se sont noyés après qu'un bateau de migrants a heurté des rochers.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Le budget 2027 a été adopté par le Parlement : le gouvernement a survécu à toutes les motions de censure déposées contre lui.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
+          },
+          {
+            "text": "Présidentielle : Gabriel Attal affirme que « le souhait » de Vladimir Poutine est que Marine Le Pen soit élue.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261218-pr%C3%A9sidentielle-le-souhait-de-poutine-est-que-le-pen-soit-%C3%A9lue-selon-attal"
+          },
+          {
+            "text": "Dans la course à 2027, Bernard Cazeneuve rejoint Raphaël Glucksmann, et Marine Le Pen sera fixée sur son sort avant le scrutin.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261218-france-presidentielle-2027-marine-le-pen-fixee-avant-scrutin-cazeneuve-rejoint-glucksmann-recap-hebdo"
+          },
+          {
+            "text": "À Paris, le recours contre l'interdiction du parcours République-Nation pour la manifestation de ce samedi a été rejeté.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre"
+          },
+          {
+            "text": "Attentat de la rue Copernic : le Canada refuse d'extrader vers la France le coupable.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261218-attentat-de-la-rue-copernic-le-canada-refuse-d-extrader-vers-la-france-le-coupable"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Le Grand Conseil genevois a adopté le budget 2027 du canton, avec un déficit de 437 millions de francs.",
+            "source": "Tribune de Genève",
+            "link": "https://www.tdg.ch/budget-geneve-le-grand-conseil-adopte-un-deficit-de-437-millions-637319499550"
+          },
+          {
+            "text": "Le Conseil fédéral a lancé deux consultations sur l'accueil des enfants en crèche.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/creches-deux-consultations-lancees-par-le-conseil-federal-29452399.html"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "En Europe, on craint une inflation persistante malgré la baisse des cours du pétrole.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole"
+          },
+          {
+            "text": "Le grand magasin parisien BHV a été placé en liquidation judiciaire ; sa direction déplore « un immense gâchis ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261218-liquidation-judiciaire-du-bhv-un-immense-g%C3%A2chis-d%C3%A9plore-la-direction-du-magasin"
+          },
+          {
+            "text": "Le gouvernement français refuse de prolonger les concessions autoroutières de Vinci.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261218-autoroutes-le-gouvernement-refuse-de-prolonger-les-concessions-de-vinci"
+          },
+          {
+            "text": "Le commerçant en ligne Galaxus est victime de chantage après le vol de 450 000 données.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/economie/2026/article/galaxus-victime-de-chantage-apres-le-vol-de-450-000-donnees-29452659.html"
+          },
+          {
+            "text": "Monsieur Prix réclame un accord sur l'itinérance (roaming) entre la Suisse et l'Union européenne.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/economie/2026/article/monsieur-prix-reclame-un-accord-sur-le-roaming-entre-la-suisse-et-l-union-europeenne-29452655.html"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "une motion de censure",
+        "un vote des députés qui peut faire tomber le gouvernement"
+      ],
+      [
+        "la liquidation judiciaire",
+        "une procédure qui met fin à l'activité d'une entreprise incapable de payer ses dettes"
+      ],
+      [
+        "une concession",
+        "un contrat par lequel l'État confie à une entreprise l'exploitation d'un service, comme une autoroute"
+      ],
+      [
+        "extrader",
+        "remettre une personne poursuivie à la justice d'un autre pays"
+      ],
+      [
+        "l'itinérance",
+        "l'utilisation de son téléphone mobile sur le réseau d'un pays étranger"
+      ],
+      [
+        "un recours",
+        "une demande adressée à un juge pour contester une décision"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-18",
     "added": "2026-12-18T05:49:42Z",
     "title": "18 déc. : Zelensky contre Trump, BCE, budget genevois",
@@ -2559,140 +2693,6 @@
       [
         "la note souveraine",
         "l'évaluation, par une agence, de la capacité d'un État à rembourser sa dette"
-      ]
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "added": "2026-11-28T05:44:22Z",
-    "title": "28 nov. : récession, mer Noire, crack à Genève",
-    "lede": "La France est officiellement entrée en récession, l'Ukraine propose une trêve en mer Noire et Genève lance un essai de prescription de cocaïne pour les consommateurs de crack.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "L'Ukraine a soumis une offre de cessez-le-feu en mer Noire et attend la réponse de la Russie.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/europe/20261127-ukraine-submits-black-sea-ceasefire-offer-awaits-russian-response"
-          },
-          {
-            "text": "Dernier jour de campagne en Espagne avant les législatives : quatre candidats et deux blocs s'affrontent avec deux visions du pays.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/27/elections-espagnoles-quatre-candidats-deux-blocs-et-deux-visions-pour-le-pays"
-          },
-          {
-            "text": "Après les affrontements entre supporters au Vélodrome de Marseille, Emmanuel Macron et la présidente bulgare ont réagi.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/27/violences-au-velodrome-macron-et-la-presidente-bulgare-reagissent-apres-les-affrontements-"
-          },
-          {
-            "text": "Élargissement de l'UE : le Monténégro et la Moldavie avancent, et la Grèce doit jouer un rôle clé en 2027.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/video/2026/11/27/elargissement-de-lue-le-montenegro-la-moldavie-et-le-role-cle-de-la-grece-en-2027"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "En visite à Berlin, Jean-Luc Mélenchon se défend d'être germanophobe, tout en réclamant une « refonte » des relations avec l'Allemagne.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261127-allemagne-disciple-marx-amateur-beethoven-visite-berlin-m%C3%A9lenchon-livre-se-d%C3%A9fend-germanophobe"
-          },
-          {
-            "text": "Face aux révélations visant Jordan Bardella, Marine Le Pen le soutient et veut obliger les journalistes à respecter le secret des enquêtes.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261127-marine-le-pen-soutient-bardella-et-veut-obliger-les-journalistes-%C3%A0-respecter-le-secret-des-enqu%C3%AAtes"
-          },
-          {
-            "text": "Dans l'enquête sur des prêts consentis au parti Reconquête, Éric Zemmour a été placé sous le statut de témoin assisté.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261127-pr%C3%AAts-consentis-au-parti-reconqu%C3%AAte-%C3%A9ric-zemmour-plac%C3%A9-sous-le-statut-de-t%C3%A9moin-assist%C3%A9"
-          },
-          {
-            "text": "Présidentielle 2027 : selon un sondage, David Lisnard est donné à 12 %, tandis qu'Édouard Philippe dégringole.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261127-pr%C3%A9sidentielle-2027-lisnard-donn%C3%A9-%C3%A0-12-philippe-d%C3%A9gringole"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Genève teste la prescription médicale de cocaïne pour les personnes dépendantes au crack : 10 à 20 patients volontaires participeront à l'essai en 2027.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Le Grand Conseil genevois a revu la régulation de la faune en autorisant des tirs, malgré l'interdiction de la chasse, après des dégâts dans l'agriculture et la viticulture.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "La Suisse et la France ont signé une lettre d'intention pour renforcer leur coopération spatiale en matière de défense.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "À Genève, l'initiative de Libertés et justice sociale pour une attribution transparente des logements en PPE a été déposée avec 5300 signatures.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "La France est entrée en récession : le PIB a reculé de 0,2 % au troisième trimestre, après une révision à la baisse.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261127-france-le-pib-recule-de-0-2-au-troisi%C3%A8me-trimestre-apr%C3%A8s-r%C3%A9vision-%C3%A0-la-baisse"
-          },
-          {
-            "text": "L'agence S&P a abaissé la perspective de la note française de « stable » à « négative », menaçant de la dégrader.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine"
-          },
-          {
-            "text": "Serge Papin se dit confiant pour la consommation pendant les fêtes, mais anticipe une hausse des prix alimentaires début 2027.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261127-consommation-papin-confiant-pour-les-f%C3%AAtes-de-fin-d-ann%C3%A9e-anticipe-une-hausse-des-prix-alimentaires-d%C3%A9but-2027"
-          },
-          {
-            "text": "Selon Blue News, la compagnie Swiss veut recruter quelque 700 membres du personnel de cabine pour 2027.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "une récession",
-        "un recul de l'activité économique pendant au moins deux trimestres de suite"
-      ],
-      [
-        "la perspective (d'une note)",
-        "l'indication par une agence de notation de l'évolution probable de la note d'un pays"
-      ],
-      [
-        "un témoin assisté",
-        "dans une enquête, une personne ni simple témoin ni mise en examen, qui a droit à un avocat"
-      ],
-      [
-        "un cessez-le-feu",
-        "l'arrêt des tirs et des combats convenu entre belligérants"
-      ],
-      [
-        "germanophobe",
-        "hostile à l'Allemagne ou aux Allemands"
-      ],
-      [
-        "une lettre d'intention",
-        "un document par lequel des parties s'engagent à négocier ou coopérer, sans obligation définitive"
       ]
     ]
   }
