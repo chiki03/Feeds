@@ -1,5 +1,113 @@
 [
   {
+    "title": "US web accessibility rule explained",
+    "link": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980",
+    "source": "UX Collective",
+    "date": "",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "An explainer on the US Justice Department's ADA Title II rule for web accessibility, covering its deadlines and exceptions.",
+    "terms": [
+      [
+        "accessibility",
+        "making products usable by people with disabilities"
+      ],
+      [
+        "compliance deadline",
+        "the date by which rules must be followed"
+      ]
+    ]
+  },
+  {
+    "title": "Why the 'safe' AI choice costs more",
+    "link": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce",
+    "source": "UX Collective",
+    "date": "",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "The author argues that picking the AI tool nobody can blame you for can cost extra money and still leave a team behind.",
+    "terms": [
+      [
+        "premium",
+        "an extra amount paid above the usual price"
+      ],
+      [
+        "risk-averse",
+        "preferring to avoid danger or blame"
+      ]
+    ]
+  },
+  {
+    "title": "How apps lose loyal streak users",
+    "link": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "A UX essay, picked by Sidebar, on how streak features can end up driving away an app's most loyal users.",
+    "terms": [
+      [
+        "streak",
+        "a run of consecutive days doing something"
+      ],
+      [
+        "churn",
+        "when users stop using a product"
+      ]
+    ]
+  },
+  {
+    "title": "Does accessibility cut the cost of AI?",
+    "link": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "Accessibility expert Karl Groves asks whether accessible design can reduce the cost of running AI.",
+    "terms": [
+      [
+        "accessible design",
+        "design that people with disabilities can use"
+      ],
+      [
+        "overhead",
+        "ongoing costs of running something"
+      ]
+    ]
+  },
+  {
+    "title": "NN/g's most popular UX articles of 2026",
+    "link": "https://www.nngroup.com/articles/top-articles-2026/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-18",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "Nielsen Norman Group rounds up the ten most-read UX articles it published in 2026, plus five older pieces that found a big audience this year.",
+    "terms": [
+      [
+        "roundup",
+        "a summary collecting several items in one place"
+      ],
+      [
+        "readership",
+        "the people who read a publication"
+      ]
+    ]
+  },
+  {
+    "title": "Dezeen Showroom's top products of 2026",
+    "link": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
+    "source": "Dezeen",
+    "date": "2026-12-18",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "Dezeen lists the ten most popular products featured on its Dezeen Showroom platform this year.",
+    "terms": [
+      [
+        "showroom",
+        "a space where products are displayed for buyers"
+      ],
+      [
+        "year in review",
+        "a look back at the highlights of a year"
+      ]
+    ]
+  },
+  {
     "title": "Why AI can't replace real user research",
     "link": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
     "source": "UX Collective",
@@ -32,6 +140,24 @@
       [
         "compelling",
         "very interesting and hard to ignore"
+      ]
+    ]
+  },
+  {
+    "title": "Barcelona Pavilion becomes a glass labyrinth",
+    "link": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+    "source": "Dezeen",
+    "date": "2026-12-17",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "Ciro Najle and Josep Ferrando have turned the famous Barcelona Pavilion into a ghostly glass labyrinth for an installation.",
+    "terms": [
+      [
+        "installation",
+        "an artwork built for a specific space"
+      ],
+      [
+        "labyrinth",
+        "a complicated maze of paths"
       ]
     ]
   },
@@ -126,6 +252,24 @@
     ]
   },
   {
+    "title": "Asko's laundry unit in under one square metre",
+    "link": "https://www.dezeen.com/2026/12/16/asko-scandinavian-laundry-care/",
+    "source": "Dezeen",
+    "date": "2026-12-16",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "Appliance brand Asko has packed washing, drying, ironing and clothes storage into a unit taking up about 0.76 square metres.",
+    "terms": [
+      [
+        "footprint",
+        "the floor area an object takes up"
+      ],
+      [
+        "appliance",
+        "a machine used at home, like a washer"
+      ]
+    ]
+  },
+  {
     "title": "Molo's flexible Soft collection on Showroom",
     "link": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting",
     "source": "Dezeen",
@@ -176,6 +320,24 @@
       [
         "Unicode",
         "the global standard that gives every character a number"
+      ]
+    ]
+  },
+  {
+    "title": "The weirdest gadgets of 2026",
+    "link": "https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-15",
+    "added": "2026-12-19T05:57:45Z",
+    "summary": "Dezeen picks the ten strangest and wildest gadgets released this year.",
+    "terms": [
+      [
+        "gadget",
+        "a small, clever device"
+      ],
+      [
+        "quirky",
+        "odd in an interesting or charming way"
       ]
     ]
   },
@@ -914,168 +1076,6 @@
       [
         "generative",
         "created by a system or process rather than drawn by hand"
-      ]
-    ]
-  },
-  {
-    "title": "Sheba campaign wins over aloof cats",
-    "link": "https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-12-10T05:51:36Z",
-    "summary": "An AMV BBDO campaign for Sheba challenges owners of indifferent cats to build a bond through feeding, aiming to build brand loyalty.",
-    "terms": [
-      [
-        "aloof",
-        "distant and not friendly"
-      ],
-      [
-        "brand loyalty",
-        "customers' habit of choosing the same brand again"
-      ]
-    ]
-  },
-  {
-    "title": "When agreeable tech shapes how we think",
-    "link": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff",
-    "source": "UX Collective",
-    "date": "2026-12-09",
-    "added": "2026-12-14T05:58:17Z",
-    "summary": "This weekly UX Collective newsletter asks what happens when technology built to agree with us also shapes our thinking, and where healthy pushback will come from. It also gathers links on AI, design systems and careers.",
-    "terms": [
-      [
-        "pushback",
-        "resistance or disagreement against an idea"
-      ],
-      [
-        "sycophantic",
-        "praising or agreeing too much to please someone"
-      ]
-    ]
-  },
-  {
-    "title": "London show recreates a Venetian gallery of saws",
-    "link": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/",
-    "source": "Dezeen",
-    "date": "2026-12-09",
-    "added": "2026-12-12T05:58:08Z",
-    "summary": "Spazio Leone has staged a London exhibition of hand saws inside a replica of its gallery in Venice.",
-    "terms": [
-      [
-        "replica",
-        "an exact copy of something"
-      ],
-      [
-        "staged",
-        "organised and presented to the public"
-      ]
-    ]
-  },
-  {
-    "title": "Nothing's AI earbuds borrow from brutalism",
-    "link": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
-    "source": "Dezeen",
-    "date": "2026-12-09",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "Nothing's first AI product, the Ear (note) earbuds, takes design cues from brutalism and the Sony Walkman.",
-    "terms": [
-      [
-        "brutalism",
-        "a raw, blocky style that shows its materials"
-      ],
-      [
-        "cue",
-        "a hint or idea taken from something else"
-      ]
-    ]
-  },
-  {
-    "title": "Es Devlin picks Ibby Njoya to watch",
-    "link": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/",
-    "source": "Dezeen",
-    "date": "2026-12-09",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "An interview introducing Ibby Njoya, whom stage designer Es Devlin named as the most influential designer of the next 20 years.",
-    "terms": [
-      [
-        "influential",
-        "having a strong effect on others"
-      ],
-      [
-        "designer to watch",
-        "someone expected to become important soon"
-      ]
-    ]
-  },
-  {
-    "title": "Who is really behind AI slop?",
-    "link": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058",
-    "source": "UX Collective",
-    "date": "2026-12-09",
-    "added": "2026-12-10T05:51:36Z",
-    "summary": "A product designer argues that low-quality AI output is the fault of the people who prompt, review and publish it, not the tool itself.",
-    "terms": [
-      [
-        "slop",
-        "careless, low-quality content produced in bulk"
-      ],
-      [
-        "accountability",
-        "being responsible for the results of your decisions"
-      ]
-    ]
-  },
-  {
-    "title": "Design systems as infrastructure",
-    "link": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-09T05:51:00Z",
-    "summary": "An essay arguing that design systems should be treated as infrastructure.",
-    "terms": [
-      [
-        "design system",
-        "a shared set of components and rules for building products"
-      ],
-      [
-        "infrastructure",
-        "the basic underlying systems that everything else depends on"
-      ]
-    ]
-  },
-  {
-    "title": "Migrating CSS with AI help",
-    "link": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-09T05:51:00Z",
-    "summary": "Notes on using AI to carry out a CSS migration.",
-    "terms": [
-      [
-        "migration",
-        "moving code from one system or format to another"
-      ],
-      [
-        "stylesheet",
-        "a file that controls how a web page looks"
-      ]
-    ]
-  },
-  {
-    "title": "House of Hackney's glowing UV wallpaper",
-    "link": "https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/",
-    "source": "Dezeen",
-    "date": "2026-12-08",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "House of Hackney has designed what it calls the world's first wallpaper that reacts to ultraviolet light.",
-    "terms": [
-      [
-        "UV-reactive",
-        "changing appearance under ultraviolet light"
-      ],
-      [
-        "interiors",
-        "the design of inside spaces"
       ]
     ]
   }

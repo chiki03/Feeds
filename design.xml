@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 05:48:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 05:58:13 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>19 déc. : budget français, pont de Crimée, Genève</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-19.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-19.html</guid>
-<pubDate>Sat, 19 Dec 2026 05:49:38 +0000</pubDate>
+<pubDate>Sat, 19 Dec 2026 05:58:45 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Le gouvernement français fait adopter son budget 2027 après avoir échappé à toutes les motions de censure, l'Ukraine frappe de nouveau le pont de Crimée et Genève se dote d'un budget déficitaire.
 
@@ -43,10 +43,58 @@ SUISSE
 Mots clés : une motion de censure — un vote des députés qui peut faire tomber le gouvernement ; la liquidation judiciaire — une procédure qui met fin à l'activité d'une entreprise incapable de payer ses dettes ; une concession — un contrat par lequel l'État confie à une entreprise l'exploitation d'un service, comme une autoroute ; extrader — remettre une personne poursuivie à la justice d'un autre pays ; l'itinérance — l'utilisation de son téléphone mobile sur le réseau d'un pays étranger ; un recours — une demande adressée à un juge pour contester une décision</description>
 </item>
 <item>
+<title>US web accessibility rule explained</title>
+<link>https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980</link>
+<guid isPermaLink="true">https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980</guid>
+<pubDate>Sat, 19 Dec 2026 05:57:45 +0000</pubDate>
+<category>UX Collective</category>
+<description>An explainer on the US Justice Department's ADA Title II rule for web accessibility, covering its deadlines and exceptions.
+
+Key terms: accessibility — making products usable by people with disabilities; compliance deadline — the date by which rules must be followed
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Why the 'safe' AI choice costs more</title>
+<link>https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce</link>
+<guid isPermaLink="true">https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce</guid>
+<pubDate>Sat, 19 Dec 2026 05:57:45 +0000</pubDate>
+<category>UX Collective</category>
+<description>The author argues that picking the AI tool nobody can blame you for can cost extra money and still leave a team behind.
+
+Key terms: premium — an extra amount paid above the usual price; risk-averse — preferring to avoid danger or blame
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>How apps lose loyal streak users</title>
+<link>https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9</link>
+<guid isPermaLink="true">https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9</guid>
+<pubDate>Sat, 19 Dec 2026 05:57:45 +0000</pubDate>
+<category>Sidebar</category>
+<description>A UX essay, picked by Sidebar, on how streak features can end up driving away an app's most loyal users.
+
+Key terms: streak — a run of consecutive days doing something; churn — when users stop using a product
+
+Source: Sidebar</description>
+</item>
+<item>
+<title>Does accessibility cut the cost of AI?</title>
+<link>https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/</link>
+<guid isPermaLink="true">https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/</guid>
+<pubDate>Sat, 19 Dec 2026 05:57:45 +0000</pubDate>
+<category>Sidebar</category>
+<description>Accessibility expert Karl Groves asks whether accessible design can reduce the cost of running AI.
+
+Key terms: accessible design — design that people with disabilities can use; overhead — ongoing costs of running something
+
+Source: Sidebar</description>
+</item>
+<item>
 <title>18 déc. : Zelensky contre Trump, BCE, budget genevois</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-18.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-18.html</guid>
-<pubDate>Fri, 18 Dec 2026 05:59:16 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Reçu par les dirigeants européens à Bruxelles, Volodymyr Zelensky accuse Donald Trump de prendre le parti de la Russie, la BCE relève ses taux une dernière fois cette année, et le Grand Conseil genevois a entamé l'examen d'un budget 2027 lourdement déficitaire.
 
@@ -75,6 +123,30 @@ SUISSE
 • Après un avertissement de la BNS, le SECO relève sa prévision d'inflation à 0,7 % pour 2026 et 0,8 % pour 2027, et table sur une croissance de 1,7 %. (Swissinfo (EN): https://www.swissinfo.ch/eng/macroeconomics/switzerland-raises-inflation-forecast-after-central-bank-warning/92561628)
 
 Mots clés : une perquisition — une fouille d'un lieu ordonnée par la justice pour chercher des preuves ; être relaxé — être déclaré non coupable par un tribunal correctionnel ; un choc énergétique — une hausse brutale et durable du prix de l'énergie ; la péréquation — un système de redistribution financière entre collectivités riches et pauvres ; un report de charges — le transfert de dépenses d'une collectivité vers une autre ; une amende — une somme d'argent à payer comme sanction</description>
+</item>
+<item>
+<title>NN/g's most popular UX articles of 2026</title>
+<link>https://www.nngroup.com/articles/top-articles-2026/</link>
+<guid isPermaLink="true">https://www.nngroup.com/articles/top-articles-2026/</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<category>Nielsen Norman Group</category>
+<description>Nielsen Norman Group rounds up the ten most-read UX articles it published in 2026, plus five older pieces that found a big audience this year.
+
+Key terms: roundup — a summary collecting several items in one place; readership — the people who read a publication
+
+Source: Nielsen Norman Group</description>
+</item>
+<item>
+<title>Dezeen Showroom's top products of 2026</title>
+<link>https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen lists the ten most popular products featured on its Dezeen Showroom platform this year.
+
+Key terms: showroom — a space where products are displayed for buyers; year in review — a look back at the highlights of a year
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Why AI can't replace real user research</title>
@@ -133,6 +205,18 @@ SUISSE
 • Le Premier ministre indien Narendra Modi a signé un traité de libre-échange majeur avec l'Union européenne. (France 24: https://www.france24.com/fr/vid%C3%A9o/20261216-inde-narendra-modi-signe-un-trait%C3%A9-de-libre-%C3%A9change-majeur-avec-l-union-europ%C3%A9enne)
 
 Mots clés : une motion de censure — un vote par lequel les députés peuvent renverser le gouvernement ; un intercepteur — un missile conçu pour détruire un autre missile en vol ; la double majorité — l'exigence d'une majorité du peuple et d'une majorité des cantons lors d'un vote ; une ingérence — une intervention illégitime dans les affaires d'un autre pays ; les prix de gros — les prix pratiqués entre professionnels, avant la vente au consommateur</description>
+</item>
+<item>
+<title>Barcelona Pavilion becomes a glass labyrinth</title>
+<link>https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Ciro Najle and Josep Ferrando have turned the famous Barcelona Pavilion into a ghostly glass labyrinth for an installation.
+
+Key terms: installation — an artwork built for a specific space; labyrinth — a complicated maze of paths
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Dezeen editors pick 2026's best designs</title>
@@ -229,6 +313,18 @@ SUISSE
 Mots clés : un échange de prisonniers — le fait que deux camps se rendent mutuellement des personnes capturées ; la défense antiaérienne — l'ensemble des moyens qui protègent contre les avions, drones et missiles ; temporiser — retarder une décision pour attendre un moment plus favorable ; le télétravail — le travail effectué hors des locaux de l'employeur, souvent à domicile ; la désindustrialisation — le recul de l'industrie dans l'économie d'un pays ou d'une région ; un budget déficitaire — un budget où les dépenses dépassent les recettes</description>
 </item>
 <item>
+<title>Asko's laundry unit in under one square metre</title>
+<link>https://www.dezeen.com/2026/12/16/asko-scandinavian-laundry-care/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/16/asko-scandinavian-laundry-care/</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Appliance brand Asko has packed washing, drying, ironing and clothes storage into a unit taking up about 0.76 square metres.
+
+Key terms: footprint — the floor area an object takes up; appliance — a machine used at home, like a washer
+
+Source: Dezeen</description>
+</item>
+<item>
 <title>Molo's flexible Soft collection on Showroom</title>
 <link>https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting</link>
 <guid isPermaLink="true">https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting</guid>
@@ -297,6 +393,18 @@ SUISSE
 • Mardi, les Bourses asiatiques suivent les pertes de Wall Street, sur fond d'inquiétudes persistantes autour de l'intelligence artificielle. (France 24 (EN): https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries)
 
 Mots clés : une motion de censure — un vote des députés qui peut renverser le gouvernement ; un cessez-le-feu — l'arrêt des tirs et des combats, souvent temporaire ; faire front — s'unir pour résister ensemble à quelqu'un ou à quelque chose ; une amende — une somme d'argent à payer comme sanction ; les prestations ambulatoires — les soins médicaux donnés sans hospitalisation ; un billet de banque — une monnaie en papier émise par une banque centrale</description>
+</item>
+<item>
+<title>The weirdest gadgets of 2026</title>
+<link>https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen picks the ten strangest and wildest gadgets released this year.
+
+Key terms: gadget — a small, clever device; quirky — odd in an interesting or charming way
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>Taking control of AI in your life</title>
@@ -961,22 +1069,10 @@ Key terms: brand identity — the visual and verbal elements that make a brand r
 Source: Creative Review</description>
 </item>
 <item>
-<title>Sheba campaign wins over aloof cats</title>
-<link>https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/sheba-ignored-adored-social-advertising/</guid>
-<pubDate>Thu, 10 Dec 2026 05:51:36 +0000</pubDate>
-<category>Creative Review</category>
-<description>An AMV BBDO campaign for Sheba challenges owners of indifferent cats to build a bond through feeding, aiming to build brand loyalty.
-
-Key terms: aloof — distant and not friendly; brand loyalty — customers' habit of choosing the same brand again
-
-Source: Creative Review</description>
-</item>
-<item>
 <title>9 déc. : AfD au pouvoir, 49.3 sur la Sécu, Chiesa</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-09.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-09.html</guid>
-<pubDate>Wed, 09 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 05:44:35 +0000</pubDate>
 <category>Le point du jour</category>
 <description>L'extrême droite prend la tête d'un Land allemand pour la première fois depuis la guerre, Sébastien Lecornu recourt au 49.3 pour le budget de la Sécurité sociale et la course au Conseil fédéral accueille Marco Chiesa.
 
@@ -1007,94 +1103,10 @@ SUISSE
 Mots clés : un Land — un des seize États fédérés qui composent l'Allemagne ; engager le 49.3 — faire adopter un texte sans vote à l'Assemblée, sauf si une motion de censure renverse le gouvernement ; une motion de censure — un texte par lequel les députés peuvent faire tomber le gouvernement ; un ticket — la liste des candidats officiels qu'un parti présente pour une élection ; la double majorité — l'exigence d'obtenir à la fois la majorité du peuple et celle des cantons ; une césure — une rupture nette entre deux périodes</description>
 </item>
 <item>
-<title>When agreeable tech shapes how we think</title>
-<link>https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff</link>
-<guid isPermaLink="true">https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>This weekly UX Collective newsletter asks what happens when technology built to agree with us also shapes our thinking, and where healthy pushback will come from. It also gathers links on AI, design systems and careers.
-
-Key terms: pushback — resistance or disagreement against an idea; sycophantic — praising or agreeing too much to please someone
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>London show recreates a Venetian gallery of saws</title>
-<link>https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-london-exhibition-saws/</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Spazio Leone has staged a London exhibition of hand saws inside a replica of its gallery in Venice.
-
-Key terms: replica — an exact copy of something; staged — organised and presented to the public
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Nothing's AI earbuds borrow from brutalism</title>
-<link>https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Nothing's first AI product, the Ear (note) earbuds, takes design cues from brutalism and the Sony Walkman.
-
-Key terms: brutalism — a raw, blocky style that shows its materials; cue — a hint or idea taken from something else
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Es Devlin picks Ibby Njoya to watch</title>
-<link>https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin/</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>An interview introducing Ibby Njoya, whom stage designer Es Devlin named as the most influential designer of the next 20 years.
-
-Key terms: influential — having a strong effect on others; designer to watch — someone expected to become important soon
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Who is really behind AI slop?</title>
-<link>https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058</link>
-<guid isPermaLink="true">https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>A product designer argues that low-quality AI output is the fault of the people who prompt, review and publish it, not the tool itself.
-
-Key terms: slop — careless, low-quality content produced in bulk; accountability — being responsible for the results of your decisions
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>Design systems as infrastructure</title>
-<link>https://writing.mariusz.cc/design-systems-as-infrastructure/</link>
-<guid isPermaLink="true">https://writing.mariusz.cc/design-systems-as-infrastructure/</guid>
-<pubDate>Wed, 09 Dec 2026 05:51:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay arguing that design systems should be treated as infrastructure.
-
-Key terms: design system — a shared set of components and rules for building products; infrastructure — the basic underlying systems that everything else depends on
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Migrating CSS with AI help</title>
-<link>https://garden.bradwoods.io/notes/ai/css-migration-using-ai</link>
-<guid isPermaLink="true">https://garden.bradwoods.io/notes/ai/css-migration-using-ai</guid>
-<pubDate>Wed, 09 Dec 2026 05:51:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>Notes on using AI to carry out a CSS migration.
-
-Key terms: migration — moving code from one system or format to another; stylesheet — a file that controls how a web page looks
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>8 déc. : aide à l'Ukraine, Conseil fédéral, Bolloré</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-08.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-08.html</guid>
-<pubDate>Tue, 08 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 05:44:44 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Donald Trump menace de réduire l'aide à l'Ukraine en cas de « shutdown », la course au Conseil fédéral perd un candidat UDC et la campagne présidentielle française s'invite sur le terrain de la presse.
 
@@ -1123,18 +1135,6 @@ SUISSE
 • Droits TV de la Ligue 1 : beIN Sports et Disney+ font monter les enchères et les négociations se poursuivent. (France 24: https://www.france24.com/fr/info-en-continu/20261207-droits-tv-de-la-l1-bein-sports-et-disney-font-monter-les-ench%C3%A8res-les-n%C3%A9gociations-se-poursuivent)
 
 Mots clés : un « shutdown » — la paralysie partielle de l'administration américaine faute de budget voté ; faire bloc — se rassembler pour défendre quelqu'un ou une position commune ; se retirer d'une course — renoncer à être candidat à une élection ; la retraite par capitalisation — un système où chacun épargne et place de l'argent pour financer sa propre retraite ; un appel humanitaire — une demande de fonds lancée pour aider des populations en détresse ; une fusion — le regroupement de deux entreprises en une seule</description>
-</item>
-<item>
-<title>House of Hackney's glowing UV wallpaper</title>
-<link>https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/</guid>
-<pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>House of Hackney has designed what it calls the world's first wallpaper that reacts to ultraviolet light.
-
-Key terms: UV-reactive — changing appearance under ultraviolet light; interiors — the design of inside spaces
-
-Source: Dezeen</description>
 </item>
 <item>
 <title>6 déc. : visas russes, fin du 49.3 ?, Just Eat</title>
