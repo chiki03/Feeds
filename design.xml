@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 05:49:14 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 05:53:47 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>22 déc. : Macron au Liban, sabotage en Pologne, BCE</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-22.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-22.html</guid>
-<pubDate>Tue, 22 Dec 2026 05:50:14 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Emmanuel Macron rend visite aux Casques bleus français au Liban, la Pologne arrête quatre saboteurs présumés au service de la Russie, et une vague de cyberattaques touche la France comme la Suisse, au point que la BCE conseille de garder de l'argent liquide.
 
@@ -41,6 +41,78 @@ SUISSE
 • TX Group a vendu le bâtiment de son imprimerie de Bussigny (VD), fermée au printemps 2025 ; le prix n'a pas été divulgué. (Swissinfo: https://www.swissinfo.ch/fre/tx-group-c%C3%A8de-le-site-de-son-imprimerie-de-bussigny/92576114)
 
 Mots clés : un sabotage — la destruction ou la mise hors d'usage volontaire d'installations ; les Casques bleus — les soldats des missions de maintien de la paix de l'ONU ; talonner quelqu'un — le suivre de très près, être juste derrière lui ; une élection complémentaire — un scrutin organisé pour remplacer un élu qui a quitté son poste ; l'argent liquide — les billets et les pièces, par opposition aux paiements électroniques ; temporiser — attendre avant d'agir ou de se prononcer</description>
+</item>
+<item>
+<title>Ego, not AI, threatens designers</title>
+<link>https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29</link>
+<guid isPermaLink="true">https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29</guid>
+<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Michael Buckley argues that both designers and clients have ego problems that generative AI is exposing. AI removes the friction of being challenged, which used to check a client's confident but wrong preferences.
+
+Key terms: ego — a person's sense of self-importance; friction — resistance or difficulty that slows something down
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Weekly roundup: AI oversight, GTA VI, bad ideas</title>
+<link>https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3</link>
+<guid isPermaLink="true">https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3</guid>
+<pubDate>Tue, 22 Dec 2026 05:53:27 +0000</pubDate>
+<category>UX Collective</category>
+<description>UX Collective's weekly roundup of curated reading for designers, covering human oversight of AI, the design of GTA VI and honest feedback on ideas.
+
+Key terms: roundup — a summary that collects several items in one place; curated — carefully selected by someone with expertise
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>What AI didn't design in GTA 6</title>
+<link>https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675</link>
+<guid isPermaLink="true">https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675</guid>
+<pubDate>Tue, 22 Dec 2026 05:53:27 +0000</pubDate>
+<category>UX Collective</category>
+<description>Nassos Kappa argues that the good design in GTA 6 comes from deliberate human choices rather than from using AI.
+
+Key terms: deliberate — done on purpose, after careful thought; open world — a game setting players can explore freely
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Prototype in the medium you design for</title>
+<link>https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b</link>
+<guid isPermaLink="true">https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Using fashion designers who drape fabric as an example, the author argues that the medium you prototype in limits what you can imagine. They suggest a test: first ask what the problem feels like to the user, then check whether your medium can show that feeling.
+
+Key terms: prototype — an early model built to test an idea; medium — the material or tool used to create something
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Dezeen's ten best exhibitions of 2026</title>
+<link>https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen lists the ten best architecture and design exhibitions of 2026 from its events guide, including Artipelag's playful show Inner Child: Playing with Design, Ai Weiwei: Button Up! and Maggie's: Architecture That Cares.
+
+Key terms: exhibition — a public show of art or objects; events guide — a listing of upcoming shows and happenings
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Editors pick the best interiors of 2026</title>
+<link>https://www.dezeen.com/2026/12/21/best-interiors-2026-review</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/21/best-interiors-2026-review</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen editors each choose the interior that caught their eye in 2026, from a Backrooms set for A24 to a Brazilian apartment and a New York wine bar.
+
+Key terms: interior — the inside space of a building and its design; set design — creating the physical setting for a film or show
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>19 déc. : budget français, pont de Crimée, Genève</title>
@@ -1029,78 +1101,6 @@ Source: It's Nice That</description>
 Key terms: rebrand — a change to a company's visual identity; sponsored content — an article paid for by the company it features
 
 Source: It's Nice That</description>
-</item>
-<item>
-<title>Font that machines read as nonsense</title>
-<link>https://www.dezeen.com/2026/12/10/sans-ai-font/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/10/sans-ai-font/</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A new typeface called Sans AI is designed so that machine-learning systems read it as complete nonsense.
-
-Key terms: typeface — a family of letters sharing one design; machine learning — software that learns patterns from data
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Club Kid and Madonna share a nightlife look</title>
-<link>https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226</link>
-<guid isPermaLink="true">https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>It's Nice That</category>
-<description>Gary Grimes compares the club-flyer lettering and warm neon colours of A24's film Club Kid and Madonna's Confessions II. He argues Madonna treats the dance floor as a refuge, while the film asks whether the party is over.
-
-Key terms: flyer — a small printed poster handed out to advertise an event; palette — the set of colours used in a work
-
-Source: It's Nice That</description>
-</item>
-<item>
-<title>La Marzocco adds new home colourways</title>
-<link>https://www.dezeen.com/2026/12/10/new-colourways-la-marzocco-coffee-machines/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/10/new-colourways-la-marzocco-coffee-machines/</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>La Marzocco Home has released cream, blue and brushed-steel finishes for its home espresso machines and grinder, with the steel version nodding to its classic café machine.
-
-Key terms: colourway — one of the colour combinations a product is offered in; brushed steel — metal with a fine textured, non-shiny finish
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>A solo designer's AI workflow</title>
-<link>https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e</link>
-<guid isPermaLink="true">https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e</guid>
-<pubDate>Thu, 10 Dec 2026 05:51:36 +0000</pubDate>
-<category>Sidebar</category>
-<description>A designer working alone describes how they use AI in their day-to-day work.
-
-Key terms: solo designer — a designer who works without a team; workflow — the sequence of steps used to get work done
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Design mantras</title>
-<link>https://devouringdetails.com/mantras</link>
-<guid isPermaLink="true">https://devouringdetails.com/mantras</guid>
-<pubDate>Thu, 10 Dec 2026 05:51:36 +0000</pubDate>
-<category>Sidebar</category>
-<description>A collection of short guiding principles, or mantras, for designers.
-
-Key terms: mantra — a short phrase repeated as a guiding principle; rule of thumb — a practical guideline based on experience
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Apple Music's identity made by sound</title>
-<link>https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/</link>
-<guid isPermaLink="true">https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/</guid>
-<pubDate>Thu, 10 Dec 2026 05:51:36 +0000</pubDate>
-<category>Creative Review</category>
-<description>TBWA\Media Arts Lab worked with musician Fred again.. on a new Apple Music brand identity that tries to turn music into visuals.
-
-Key terms: brand identity — the visual and verbal elements that make a brand recognisable; generative — created by a system or process rather than drawn by hand
-
-Source: Creative Review</description>
 </item>
 <item>
 <title>9 déc. : AfD au pouvoir, 49.3 sur la Sécu, Chiesa</title>

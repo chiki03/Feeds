@@ -1,5 +1,113 @@
 [
   {
+    "title": "Ego, not AI, threatens designers",
+    "link": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29",
+    "source": "UX Collective",
+    "date": "2026-12-22",
+    "added": "2026-12-22T05:53:27Z",
+    "summary": "Michael Buckley argues that both designers and clients have ego problems that generative AI is exposing. AI removes the friction of being challenged, which used to check a client's confident but wrong preferences.",
+    "terms": [
+      [
+        "ego",
+        "a person's sense of self-importance"
+      ],
+      [
+        "friction",
+        "resistance or difficulty that slows something down"
+      ]
+    ]
+  },
+  {
+    "title": "Weekly roundup: AI oversight, GTA VI, bad ideas",
+    "link": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3",
+    "source": "UX Collective",
+    "date": "",
+    "added": "2026-12-22T05:53:27Z",
+    "summary": "UX Collective's weekly roundup of curated reading for designers, covering human oversight of AI, the design of GTA VI and honest feedback on ideas.",
+    "terms": [
+      [
+        "roundup",
+        "a summary that collects several items in one place"
+      ],
+      [
+        "curated",
+        "carefully selected by someone with expertise"
+      ]
+    ]
+  },
+  {
+    "title": "What AI didn't design in GTA 6",
+    "link": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675",
+    "source": "UX Collective",
+    "date": "",
+    "added": "2026-12-22T05:53:27Z",
+    "summary": "Nassos Kappa argues that the good design in GTA 6 comes from deliberate human choices rather than from using AI.",
+    "terms": [
+      [
+        "deliberate",
+        "done on purpose, after careful thought"
+      ],
+      [
+        "open world",
+        "a game setting players can explore freely"
+      ]
+    ]
+  },
+  {
+    "title": "Prototype in the medium you design for",
+    "link": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b",
+    "source": "UX Collective",
+    "date": "2026-12-21",
+    "added": "2026-12-22T05:53:27Z",
+    "summary": "Using fashion designers who drape fabric as an example, the author argues that the medium you prototype in limits what you can imagine. They suggest a test: first ask what the problem feels like to the user, then check whether your medium can show that feeling.",
+    "terms": [
+      [
+        "prototype",
+        "an early model built to test an idea"
+      ],
+      [
+        "medium",
+        "the material or tool used to create something"
+      ]
+    ]
+  },
+  {
+    "title": "Dezeen's ten best exhibitions of 2026",
+    "link": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
+    "source": "Dezeen",
+    "date": "2026-12-21",
+    "added": "2026-12-22T05:53:27Z",
+    "summary": "Dezeen lists the ten best architecture and design exhibitions of 2026 from its events guide, including Artipelag's playful show Inner Child: Playing with Design, Ai Weiwei: Button Up! and Maggie's: Architecture That Cares.",
+    "terms": [
+      [
+        "exhibition",
+        "a public show of art or objects"
+      ],
+      [
+        "events guide",
+        "a listing of upcoming shows and happenings"
+      ]
+    ]
+  },
+  {
+    "title": "Editors pick the best interiors of 2026",
+    "link": "https://www.dezeen.com/2026/12/21/best-interiors-2026-review",
+    "source": "Dezeen",
+    "date": "2026-12-21",
+    "added": "2026-12-22T05:53:27Z",
+    "summary": "Dezeen editors each choose the interior that caught their eye in 2026, from a Backrooms set for A24 to a Brazilian apartment and a New York wine bar.",
+    "terms": [
+      [
+        "interior",
+        "the inside space of a building and its design"
+      ],
+      [
+        "set design",
+        "creating the physical setting for a film or show"
+      ]
+    ]
+  },
+  {
     "title": "US web accessibility rule explained",
     "link": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980",
     "source": "UX Collective",
@@ -968,114 +1076,6 @@
       [
         "sponsored content",
         "an article paid for by the company it features"
-      ]
-    ]
-  },
-  {
-    "title": "Font that machines read as nonsense",
-    "link": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
-    "source": "Dezeen",
-    "date": "2026-12-10",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "A new typeface called Sans AI is designed so that machine-learning systems read it as complete nonsense.",
-    "terms": [
-      [
-        "typeface",
-        "a family of letters sharing one design"
-      ],
-      [
-        "machine learning",
-        "software that learns patterns from data"
-      ]
-    ]
-  },
-  {
-    "title": "Club Kid and Madonna share a nightlife look",
-    "link": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
-    "source": "It's Nice That",
-    "date": "2026-12-10",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "Gary Grimes compares the club-flyer lettering and warm neon colours of A24's film Club Kid and Madonna's Confessions II. He argues Madonna treats the dance floor as a refuge, while the film asks whether the party is over.",
-    "terms": [
-      [
-        "flyer",
-        "a small printed poster handed out to advertise an event"
-      ],
-      [
-        "palette",
-        "the set of colours used in a work"
-      ]
-    ]
-  },
-  {
-    "title": "La Marzocco adds new home colourways",
-    "link": "https://www.dezeen.com/2026/12/10/new-colourways-la-marzocco-coffee-machines/",
-    "source": "Dezeen",
-    "date": "2026-12-10",
-    "added": "2026-12-10T05:51:36Z",
-    "summary": "La Marzocco Home has released cream, blue and brushed-steel finishes for its home espresso machines and grinder, with the steel version nodding to its classic café machine.",
-    "terms": [
-      [
-        "colourway",
-        "one of the colour combinations a product is offered in"
-      ],
-      [
-        "brushed steel",
-        "metal with a fine textured, non-shiny finish"
-      ]
-    ]
-  },
-  {
-    "title": "A solo designer's AI workflow",
-    "link": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-10T05:51:36Z",
-    "summary": "A designer working alone describes how they use AI in their day-to-day work.",
-    "terms": [
-      [
-        "solo designer",
-        "a designer who works without a team"
-      ],
-      [
-        "workflow",
-        "the sequence of steps used to get work done"
-      ]
-    ]
-  },
-  {
-    "title": "Design mantras",
-    "link": "https://devouringdetails.com/mantras",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-10T05:51:36Z",
-    "summary": "A collection of short guiding principles, or mantras, for designers.",
-    "terms": [
-      [
-        "mantra",
-        "a short phrase repeated as a guiding principle"
-      ],
-      [
-        "rule of thumb",
-        "a practical guideline based on experience"
-      ]
-    ]
-  },
-  {
-    "title": "Apple Music's identity made by sound",
-    "link": "https://www.creativereview.co.uk/apple-music-brand-identity-fred-again/",
-    "source": "Creative Review",
-    "date": "",
-    "added": "2026-12-10T05:51:36Z",
-    "summary": "TBWA\\Media Arts Lab worked with musician Fred again.. on a new Apple Music brand identity that tries to turn music into visuals.",
-    "terms": [
-      [
-        "brand identity",
-        "the visual and verbal elements that make a brand recognisable"
-      ],
-      [
-        "generative",
-        "created by a system or process rather than drawn by hand"
       ]
     ]
   }
