@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-23",
+    "added": "2026-12-23T05:48:30Z",
+    "title": "23 déc. : trêve de Noël, Le Maire, cyberattaques",
+    "lede": "La Russie frappe l'Ukraine à quelques heures de la trêve de Noël, Bruno Le Maire renonce à la présidentielle, et en Suisse plusieurs entreprises sont visées par des cyberattaques tandis que les HUG sortent d'une grosse panne informatique.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "À quelques heures de la trêve de Noël, des bombardements russes meurtriers ont visé l'Ukraine, notamment Kiev avec des missiles balistiques et Zaporijjia.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia"
+          },
+          {
+            "text": "Selon France 24, ces attaques russes ont fait sept morts en Ukraine.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261223-russian-attacks-kill-seven-in-ukraine-hours-before-christmas-truce"
+          },
+          {
+            "text": "De son côté, Kiev a utilisé pour la première fois un missile balistique de fabrication ukrainienne.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/video/2026/12/22/guerre-en-ukraine-kyiv-utilise-pour-la-premiere-fois-son-missile-balistique-de-fabrication"
+          },
+          {
+            "text": "Après l'adoption par le Congrès américain de nouvelles restrictions à l'exportation de puces, l'Union européenne affirme envisager « toutes les options » pour protéger ses intérêts.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261222-restrictions-am%C3%A9ricaines-sur-les-puces-l-ue-dit-envisager-toutes-les-options-pour-prot%C3%A9ger-ses-int%C3%A9r%C3%AAts"
+          },
+          {
+            "text": "En Serbie, le bilan de l'explosion dans une usine d'explosifs est passé à 20 morts, selon un ministre.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261222-serbia-factory-blast-death-toll-rises-to-20-minister"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Présidentielle : Bruno Le Maire renonce à se présenter et défend désormais les positions de David Lisnard.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261222-pr%C3%A9sidentielle-bruno-le-maire-renonce-et-d%C3%A9fend-les-positions-de-lisnard"
+          },
+          {
+            "text": "Opposé à l'accord des Écologistes avec La France insoumise, le militant marseillais Amine Kessaci rejoint Raphaël Glucksmann.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261222-oppos%C3%A9-au-ralliement-des-%C3%A9cologistes-%C3%A0-lfi-le-militant-amine-kessaci-rallie-rapha%C3%ABl-glucksmann"
+          },
+          {
+            "text": "Emmanuel Macron a fait ses adieux au Liban en affirmant n'avoir aucun « regret » et en assurant que la France soutient la reconstruction du pays.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/moyen-orient/20261222-macron-fait-ses-adieux-au-liban-sans-regret"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Plusieurs entreprises présentes en Suisse, dont Ikea, la Vaudoise et Interhome, ont été visées par des cyberattaques.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/cyberattaques-en-suisse-ikea-vaudoise-et-interhome-vises-29457067.html"
+          },
+          {
+            "text": "Aux Hôpitaux universitaires de Genève (HUG), l'importante panne informatique qui perturbait les soins est en grande partie résolue.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/regions/geneve/2026/article/hug-la-panne-informatique-est-en-grande-partie-resolue-29456341.html"
+          },
+          {
+            "text": "Pas de Noël blanc en vue : MétéoSuisse exclut à 70 % la neige en plaine.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/noel-2026-meteosuisse-exclut-a-70-la-neige-en-plaine-29454089.html"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "La Banque cantonale de Zurich (ZKB) a annoncé la démission avec effet immédiat de sa responsable de la banque privée, Florence Schnydrig Moser, également numéro deux de l'établissement.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "L'énergéticien bernois BKW revoit nettement à la baisse ses perspectives de rentabilité pour 2026, en invoquant une météo défavorable et les tensions géopolitiques.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Les Suisses réduisent de 6 % leurs dépenses pour les cadeaux de Noël.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/economie/2026/article/cadeaux-de-noel-les-suisses-reduisent-leurs-depenses-de-6-29453554.html"
+          },
+          {
+            "text": "La Bourse de Paris a poursuivi son rebond avant Noël et terminé la séance en hausse.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261222-la-bourse-de-paris-finit-en-hausse"
+          },
+          {
+            "text": "En Allemagne, le patron de Commerzbank va quitter ses fonctions dans le cadre du rachat de la banque par l'italien UniCredit.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261222-commerzbank-ceo-to-step-down-amid-takeover-by-unicredit"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "renoncer à quelque chose",
+        "abandonner un projet ou un droit, y compris une candidature"
+      ],
+      [
+        "rallier quelqu'un",
+        "rejoindre son camp, se mettre de son côté"
+      ],
+      [
+        "un missile balistique",
+        "un missile qui suit une trajectoire en arc après sa propulsion"
+      ],
+      [
+        "raboter",
+        "réduire, diminuer un peu (des prévisions, un budget)"
+      ],
+      [
+        "avec effet immédiat",
+        "qui s'applique tout de suite, sans délai"
+      ],
+      [
+        "une panne",
+        "un arrêt accidentel du fonctionnement d'une machine ou d'un système"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-22",
     "added": "2026-12-22T05:49:14Z",
     "title": "22 déc. : Macron au Liban, sabotage en Pologne, BCE",
