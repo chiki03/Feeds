@@ -1,5 +1,59 @@
 [
   {
+    "title": "The most popular home extensions of 2026",
+    "link": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026",
+    "source": "Dezeen",
+    "date": "2026-12-22",
+    "added": "2026-12-23T05:53:18Z",
+    "summary": "A list of the year's ten most popular home extensions on Dezeen, including a glass-brick addition to a converted Sydney pub and a cork-clad loft extension in London.",
+    "terms": [
+      [
+        "extension",
+        "a new part added onto an existing building"
+      ],
+      [
+        "cork-clad",
+        "covered on the outside with cork panels"
+      ]
+    ]
+  },
+  {
+    "title": "Saying goodbye to the Arc browser",
+    "link": "https://uxdesign.cc/goodbye-arc-069510a6d25a",
+    "source": "UX Collective",
+    "date": "2026-12-22",
+    "added": "2026-12-23T05:53:18Z",
+    "summary": "A designer bids farewell to the Arc browser as it shuts down, arguing that small details like its onboarding colour picker made users feel cared for. He finds its successor, Dia, lacking by comparison.",
+    "terms": [
+      [
+        "onboarding",
+        "the first steps that introduce a new user to a product"
+      ],
+      [
+        "sunset",
+        "to retire a product and stop supporting it"
+      ]
+    ]
+  },
+  {
+    "title": "Getting design approvals that actually last",
+    "link": "https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6",
+    "source": "UX Collective",
+    "date": "2026-12-22",
+    "added": "2026-12-23T05:53:18Z",
+    "summary": "Kai Wong explains why approvals given in meetings often fall apart weeks later: people nod along without truly engaging. He argues that surface agreement is not the same as real buy-in.",
+    "terms": [
+      [
+        "buy-in",
+        "genuine support and commitment to a decision"
+      ],
+      [
+        "sign-off",
+        "formal approval to move ahead"
+      ]
+    ]
+  },
+  {
     "title": "Ego, not AI, threatens designers",
     "link": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29",
     "source": "UX Collective",
@@ -104,6 +158,24 @@
       [
         "set design",
         "creating the physical setting for a film or show"
+      ]
+    ]
+  },
+  {
+    "title": "Dezeen's top ten home interiors of 2026",
+    "link": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-19",
+    "added": "2026-12-23T05:53:18Z",
+    "summary": "Dezeen rounds up its ten best home interiors of the year, from Sabine Marcelis's Rotterdam loft to an old sailor's house in Spain. The picks favour purposeful choices over needless decoration.",
+    "terms": [
+      [
+        "loft",
+        "an open living space, often in a converted industrial building"
+      ],
+      [
+        "round-up",
+        "an article that gathers several examples on one theme"
       ]
     ]
   },
@@ -1004,78 +1076,6 @@
       [
         "forklift",
         "a vehicle that lifts heavy loads"
-      ]
-    ]
-  },
-  {
-    "title": "Chrome's roundup of CSS in 2026",
-    "link": "https://chrome.dev/css-wrapped-2026/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "CSS Wrapped 2026 is the Chrome team's review of the new CSS features that arrived this year.",
-    "terms": [
-      [
-        "wrapped",
-        "a year-end summary"
-      ],
-      [
-        "CSS",
-        "the language that styles web pages"
-      ]
-    ]
-  },
-  {
-    "title": "A design activity book for parents and kids",
-    "link": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
-    "source": "It's Nice That",
-    "date": "2026-12-10",
-    "added": "2026-12-14T05:58:17Z",
-    "summary": "Graphic designer Loredana Bontempi made Doing Design With Kids, a book of hands-on design activities for adults and children to do together. Published by Set Margins, it includes contributions from studios such as Studio Mut.",
-    "terms": [
-      [
-        "hands-on",
-        "learning by actively doing something"
-      ],
-      [
-        "contributor",
-        "a person who adds work to a shared project"
-      ]
-    ]
-  },
-  {
-    "title": "Hand-painted signs inspire frozen food packaging",
-    "link": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
-    "source": "It's Nice That",
-    "date": "2026-12-10",
-    "added": "2026-12-13T05:52:55Z",
-    "summary": "Montreal studio Wedge branded Ojala, a frozen Mexican food line, with type and illustrations hand-painted by a third-generation sign painter. The look borrows from the painted signs of Mexican food stalls to stand out in the freezer aisle.",
-    "terms": [
-      [
-        "sign painter",
-        "a craftsperson who letters signs by hand"
-      ],
-      [
-        "freezer aisle",
-        "the supermarket section for frozen food"
-      ]
-    ]
-  },
-  {
-    "title": "Ramp's rebrand takes cues from jazz",
-    "link": "https://www.itsnicethat.com/articles/ramp-rebrand-graphic-design-sponsored-content-101226",
-    "source": "It's Nice That",
-    "date": "2026-12-10",
-    "added": "2026-12-13T05:52:55Z",
-    "summary": "A sponsored piece on how finance company Ramp's updated brand draws more on the feel of the Blue Note jazz label than on banking visuals.",
-    "terms": [
-      [
-        "rebrand",
-        "a change to a company's visual identity"
-      ],
-      [
-        "sponsored content",
-        "an article paid for by the company it features"
       ]
     ]
   }
