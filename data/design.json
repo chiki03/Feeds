@@ -1,5 +1,59 @@
 [
   {
+    "title": "How AI reshaped designers' work in 2026",
+    "link": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe",
+    "source": "UX Collective",
+    "date": "2026-12-23",
+    "added": "2026-12-24T05:58:00Z",
+    "summary": "A year-end look at how AI changed design work in 2026, from generative interfaces and AI prototyping to risks for junior designers. It argues designers should lean on systems thinking and judgment, and build AI features users can control or switch off.",
+    "terms": [
+      [
+        "systems thinking",
+        "looking at how all the parts of a product affect each other, not just one screen"
+      ],
+      [
+        "prototyping",
+        "making a quick, rough version of a product to test ideas"
+      ]
+    ]
+  },
+  {
+    "title": "Prisoners build bamboo bikes for their children",
+    "link": "https://www.dezeen.com/2026/12/23/build-to-bond-bamboo-bicycle-club/",
+    "source": "Dezeen",
+    "date": "2026-12-23",
+    "added": "2026-12-24T05:58:00Z",
+    "summary": "Bamboo Bicycle Club's Build to Bond kit lets inmates at two UK prisons make a bamboo balance bike as a Christmas gift for a child in their family. The build is part of a six-week accredited course aimed at helping prisoners stay close to their kids.",
+    "terms": [
+      [
+        "balance bike",
+        "a small bicycle without pedals that helps young children learn to balance"
+      ],
+      [
+        "accredited",
+        "officially recognised as meeting a set standard"
+      ]
+    ]
+  },
+  {
+    "title": "Portable furniture traces Palestine's walking trails",
+    "link": "https://www.dezeen.com/2026/12/22/aau-anastas-walking-light-palestine-design-doha/",
+    "source": "Dezeen",
+    "date": "2026-12-22",
+    "added": "2026-12-24T05:58:00Z",
+    "summary": "Palestinian studio AAU Anastas shows Walking Light at Design Doha: portable aluminium furniture plus cast-metal topographic sculptures that also work as speakers. The project reflects on how movement across Palestine is increasingly restricted.",
+    "terms": [
+      [
+        "topographic",
+        "showing the shape and height of the land's surface"
+      ],
+      [
+        "portable",
+        "light and easy to carry around"
+      ]
+    ]
+  },
+  {
     "title": "The most popular home extensions of 2026",
     "link": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026",
     "source": "Dezeen",
@@ -104,6 +158,24 @@
       [
         "open world",
         "a game setting players can explore freely"
+      ]
+    ]
+  },
+  {
+    "title": "Microlino maker unveils tiny electric SUV",
+    "link": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/",
+    "source": "Dezeen",
+    "date": "2026-12-21",
+    "added": "2026-12-24T05:58:00Z",
+    "summary": "Micro, maker of the Microlino bubble car, has revealed the Microverdi, an electric SUV under three metres long with four-wheel drive. Removable panels let it become a cabriolet, buggy or pickup, with production planned for late 2027.",
+    "terms": [
+      [
+        "cabriolet",
+        "a car with a roof that can be folded down or taken off"
+      ],
+      [
+        "unveil",
+        "to show something new to the public for the first time"
       ]
     ]
   },
@@ -320,6 +392,42 @@
       [
         "compelling",
         "very interesting and hard to ignore"
+      ]
+    ]
+  },
+  {
+    "title": "Using UX work as context for AI",
+    "link": "https://www.nngroup.com/videos/ux-context-design/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-17",
+    "added": "2026-12-24T05:58:00Z",
+    "summary": "This NN/g video argues that as AI generates more designs, research and design outputs should become context that steers those tools. It introduces the idea of UX context design and a proposed ux.md file.",
+    "terms": [
+      [
+        "context",
+        "background information that helps someone, or a tool, understand a situation"
+      ],
+      [
+        "steer",
+        "to guide something in a particular direction"
+      ]
+    ]
+  },
+  {
+    "title": "Banned books form a Philadelphia staircase installation",
+    "link": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
+    "source": "Dezeen",
+    "date": "2026-12-17",
+    "added": "2026-12-24T05:58:00Z",
+    "summary": "Artist Karyn Olivier has created a staircase installation using banned books in Philadelphia.",
+    "terms": [
+      [
+        "installation",
+        "an artwork built for a particular space, often large enough to walk through"
+      ],
+      [
+        "banned book",
+        "a book that has been officially removed from schools or libraries"
       ]
     ]
   },
@@ -968,114 +1076,6 @@
       [
         "metric",
         "a number used to measure something"
-      ]
-    ]
-  },
-  {
-    "title": "Sea life grows on Miami's sunken sculptures",
-    "link": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
-    "source": "Dezeen",
-    "date": "2026-12-11",
-    "added": "2026-12-14T05:58:17Z",
-    "summary": "Dezeen reports that marine habitats are starting to form on the underwater sculptures of Reefline, an artificial reef project in Miami.",
-    "terms": [
-      [
-        "artificial reef",
-        "a human-made underwater structure that sea life can live on"
-      ],
-      [
-        "habitat",
-        "the natural home of an animal or plant"
-      ]
-    ]
-  },
-  {
-    "title": "Six core skills for using AI in UX",
-    "link": "https://www.nngroup.com/articles/ai-ux-getting-started/",
-    "source": "Nielsen Norman Group",
-    "date": "2026-12-11",
-    "added": "2026-12-12T05:58:08Z",
-    "summary": "NN/g argues that using AI often is not the same as using it well, and outlines six proficiencies that help UX teams get real value from it.",
-    "terms": [
-      [
-        "proficiency",
-        "a high level of skill in something"
-      ],
-      [
-        "workflow",
-        "the sequence of steps used to get work done"
-      ]
-    ]
-  },
-  {
-    "title": "NN/g's most-read study guides of 2026",
-    "link": "https://www.nngroup.com/articles/top-guides-2026/",
-    "source": "Nielsen Norman Group",
-    "date": "2026-12-11",
-    "added": "2026-12-12T05:58:08Z",
-    "summary": "A roundup of the ten study guides and glossaries that readers used most on the NN/g site during 2026.",
-    "terms": [
-      [
-        "glossary",
-        "an alphabetical list of terms with their meanings"
-      ],
-      [
-        "roundup",
-        "a summary collecting several related items"
-      ]
-    ]
-  },
-  {
-    "title": "V&A show explores natural, non-toxic colour",
-    "link": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
-    "source": "Dezeen",
-    "date": "2026-12-11",
-    "added": "2026-12-12T05:58:08Z",
-    "summary": "The V&A's Biocolour exhibition in London features designers making dyes and pigments from seaweed, fungi, bacteria and wood cellulose as alternatives to industrial colourants. It runs until November 2027.",
-    "terms": [
-      [
-        "pigment",
-        "a substance that gives colour to paint, ink or other materials"
-      ],
-      [
-        "colourant",
-        "any substance used to add colour"
-      ]
-    ]
-  },
-  {
-    "title": "Hella Jongerius weaves solar textiles for buggies",
-    "link": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
-    "source": "Dezeen",
-    "date": "2026-12-11",
-    "added": "2026-12-12T05:58:08Z",
-    "summary": "Dutch designer Hella Jongerius wrapped ten visitor golf buggies at the new Guggenheim Abu Dhabi in woven textiles containing solar cables, combining them with traditional al sadu weaving made with local women artisans.",
-    "terms": [
-      [
-        "loom",
-        "a machine or frame for weaving thread into cloth"
-      ],
-      [
-        "artisan",
-        "a skilled worker who makes things by hand"
-      ]
-    ]
-  },
-  {
-    "title": "Overbuilt tools for simple jobs",
-    "link": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-11T05:56:37Z",
-    "summary": "A UX Collective essay titled \"A forklift to pick a daisy\", about using far heavier tools than a task needs.",
-    "terms": [
-      [
-        "overkill",
-        "far more effort or power than needed"
-      ],
-      [
-        "forklift",
-        "a vehicle that lifts heavy loads"
       ]
     ]
   }
