@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-24",
+    "added": "2026-12-24T05:43:32Z",
+    "title": "24 déc. : trêve de Noël, présidentielle, carburant",
+    "lede": "Une fragile trêve de Noël a commencé en Ukraine après une journée de frappes russes, la présidentielle française est avancée aux 11 et 25 avril, et la Suisse envisage de limiter la vitesse sur autoroute face à un risque de pénurie de carburant.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Après une journée de frappes russes massives sur l'Ukraine, la trêve de Noël est entrée en vigueur.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky"
+          },
+          {
+            "text": "SpaceX confirme limiter l'usage de ses services Starlink et Starshield en Ukraine.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261223-spacex-confirms-limiting-starlink-starshield-in-ukraine"
+          },
+          {
+            "text": "« Ils veulent effacer notre mémoire » : des navires du XVIIIe siècle ont été détruits par la Russie en Ukraine, rapporte France 24.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261223-effacer-m%C3%A9moire-russie-d%C3%A9truit-navires-xviiie-siecle-ukraine-unesco-patrimoine"
+          },
+          {
+            "text": "Face à l'intensification des cyberattaques, le gouvernement portugais a réuni un cabinet de crise.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/23/face-a-lintensification-des-cyberattaques-le-gouvernement-portugais-reunit-un-cabinet-de-c"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "L'élection présidentielle est avancée : le premier tour aura lieu le 11 avril 2027 et le second le 25 avril.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril"
+          },
+          {
+            "text": "Une nouvelle hausse des forfaits hospitaliers se profile, ce qui indigne les syndicats.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261223-nouvelle-hausse-en-vue-pour-les-forfaits-hospitaliers-les-syndicats-indign%C3%A9s"
+          },
+          {
+            "text": "« Pas de trêve pour les menaces » : à Paris, la ministre Catherine Vautrin a rendu visite aux militaires de l'opération Sentinelle.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/23/pas-de-treve-pour-les-menaces-a-paris-catherine-vautrin-visite-les-forces-sentinelles"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Face au risque de pénurie de carburant, le gouvernement suisse envisage de limiter la vitesse à 80 km/h sur les autoroutes.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/23/suisse-face-au-risque-de-penurie-de-carburant-le-gouvernement-envisage-le-80-kmh-sur-autor"
+          },
+          {
+            "text": "Genève a levé l'alerte à la pollution de l'Arve après 24 heures, une fois maîtrisée par les autorités françaises une fuite d'hydrocarbures industriels à Marnaz.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Dans le canton de Vaud, le Grand Conseil a rejeté le budget 2027 après sept séances et plus de 47 heures de débats, une première.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Le sénateur valaisan Beat Rieder ne se représentera pas : les deux sièges du Valais au Conseil des États seront ouverts lors des élections fédérales d'automne.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Selon la RTS, les cas de Covid-19 et de grippe sont en nette hausse en Suisse.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/sante/2026/article/suisse-nette-hausse-des-cas-de-covid-19-et-de-grippe-29457898.html"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "DKSH vend la marque horlogère jurassienne Maurice Lacroix au groupe turc Saat&Saat pour 17 millions de francs ; la transaction devrait être finalisée vers la fin du premier trimestre 2027.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Les nuitées hôtelières ont reculé de 0,8 % sur un an en novembre en Suisse : moins de clients suisses, davantage de visiteurs étrangers.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "La Chine et les États-Unis prolongent leur trêve commerciale sur les droits de douane jusqu'au 10 juillet.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet"
+          },
+          {
+            "text": "Selon Euronews, l'inflation sur l'énergie et l'alimentation pèse sur le budget de Noël des Européens.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/23/noel-2026-linflation-sur-lenergie-et-lalimentation-plombe-le-budget-des-europeens"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "un cabinet de crise",
+        "une réunion d'urgence de responsables pour gérer une situation grave"
+      ],
+      [
+        "avancer une élection",
+        "fixer le scrutin à une date plus proche que prévu"
+      ],
+      [
+        "le forfait hospitalier",
+        "la somme fixe due par le patient pour chaque jour passé à l'hôpital"
+      ],
+      [
+        "une pénurie",
+        "un manque d'un produit par rapport aux besoins"
+      ],
+      [
+        "les nuitées",
+        "le nombre de nuits passées par des clients dans un hôtel"
+      ],
+      [
+        "une trêve commerciale",
+        "une pause dans l'escalade des mesures douanières entre deux pays"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-23",
     "added": "2026-12-23T05:48:30Z",
     "title": "23 déc. : trêve de Noël, Le Maire, cyberattaques",
@@ -2406,139 +2540,6 @@
         "une personne qui occupe la même fonction dans un autre pays ou une autre organisation"
       ]
     ]
-  },
-  {
-    "date": "2026-12-02",
-    "added": "2026-12-02T05:49:43Z",
-    "title": "2 déc. : frappes sur Kiev, Warren Buffett, UDC",
-    "lede": "La Russie frappe Kiev en plein jour tandis que Washington évoque des progrès dans les pourparlers, le monde de la finance salue la mémoire de Warren Buffett, et en Suisse le ticket de l'UDC pour le Conseil fédéral peine à convaincre.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "La Russie a frappé l'Ukraine en plein jour : au moins cinq personnes ont été tuées à Kiev.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261201-la-russie-frappe-l-ukraine-en-plein-jour-au-moins-cinq-morts-%C3%A0-kiev"
-          },
-          {
-            "text": "Les alliés occidentaux de l'Ukraine envisagent d'arraisonner davantage de pétroliers russes, afin de perturber la « flotte fantôme » de Moscou.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261201-ukraine-russie-en-direct-volodymyr-zelensky-rencontre-commandant-supreme-otan-europe"
-          },
-          {
-            "text": "L'émissaire américain Jared Kushner fait état de « progrès très positifs » dans les pourparlers de paix sur l'Ukraine.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks"
-          },
-          {
-            "text": "Le nouveau budget russe consacre à la guerre en Ukraine 35 % des dépenses, un record.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/01/nouveau-budget-russe-35-des-depenses-record-pour-la-guerre-en-ukraine"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Primaire du centre et de la droite : les candidats ne parviennent pas à s'entendre, et « les divergences demeurent », déplore le président du Sénat Gérard Larcher.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher"
-          },
-          {
-            "text": "Après l'accord entre La France insoumise et Les Écologistes pour 2027, France 24 se demande si les concessions faites sur la politique internationale seront respectées.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier"
-          },
-          {
-            "text": "Robert Ménard a été condamné pour avoir refusé de marier un ressortissant algérien visé par une OQTF.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/01/robert-menard-condamne-pour-avoir-refuse-de-marier-un-ressortissant-algerien-sous-oqtf"
-          },
-          {
-            "text": "Fonctionnaires et salariés du privé se sont de nouveau mobilisés pour obtenir de meilleurs salaires.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261201-fonctionnaires-et-salari%C3%A9s-du-priv%C3%A9-se-mobilisent-pour-de-meilleurs-salaires"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Succession de Guy Parmelin : selon un sondage de 20 Minuten et Tamedia, deux tiers des personnes interrogées souhaiteraient un autre candidat que Thomas Aeschi et Michael Graber, les deux candidats officiels de l'UDC.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Ce ticket composé de deux Alémaniques a provoqué une dizaine de démissions au sein de l'UDC vaudoise, selon la section cantonale.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Le PLR recommande d'élire l'un des deux candidats officiels de l'UDC et attend du futur élu qu'il respecte le principe de collégialité.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "À Lugano, un centre d'opérations tactiques dirigé par la police tessinoise gère depuis mardi la sécurité de la conférence ministérielle de l'OSCE.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "L'investisseur américain Warren Buffett, figure légendaire de la finance qui a dirigé Berkshire Hathaway pendant des décennies, est mort à 96 ans.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway"
-          },
-          {
-            "text": "Dans la zone euro, l'inflation a ralenti en novembre, à 3,7 % sur un an.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261201-zone-euro-l-inflation-ralentit-en-novembre-%C3%A0-3-7-sur-un-an-1"
-          },
-          {
-            "text": "En Suisse, les immatriculations de voitures électriques ont bondi de 52,5 % en novembre, alors que le total des nouvelles immatriculations a aussi progressé.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Après deux années de recul, la situation des PME horlogères suisses plutôt haut de gamme s'est stabilisée en 2026, selon un baromètre présenté à Neuchâtel.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "arraisonner",
-        "arrêter et contrôler un navire en mer"
-      ],
-      [
-        "une flotte fantôme",
-        "des navires aux propriétaires opaques utilisés pour contourner des sanctions"
-      ],
-      [
-        "une primaire",
-        "une élection interne qui désigne le candidat d'un camp politique"
-      ],
-      [
-        "une OQTF",
-        "une obligation de quitter le territoire français, décidée par l'administration"
-      ],
-      [
-        "la collégialité",
-        "en Suisse, le principe selon lequel le Conseil fédéral décide et s'exprime d'une seule voix"
-      ],
-      [
-        "une immatriculation",
-        "l'enregistrement officiel d'un véhicule, qui lui donne sa plaque"
-      ]
-    ]
   }
 ]
+
