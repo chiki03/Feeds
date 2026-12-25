@@ -1,5 +1,113 @@
 [
   {
+    "title": "Apple's design guidelines, from gloss to glass",
+    "link": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d",
+    "source": "UX Collective",
+    "date": "2026-12-25",
+    "summary": "The piece compares Apple's Human Interface Guidelines of 2008 with today's, tracing the move from glossy skeuomorphic icons to flat design and Liquid Glass. It notes that some basics, like the minimum tap target size, have not changed.",
+    "terms": [
+      [
+        "skeuomorphic",
+        "designed to imitate real-world materials and objects"
+      ],
+      [
+        "tap target",
+        "the area of a screen a finger can press to trigger an action"
+      ]
+    ],
+    "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "MVRDV wraps Taiwan office in solar panels",
+    "link": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/",
+    "source": "Dezeen",
+    "date": "2026-12-24",
+    "summary": "MVRDV has finished Sun Rock, an office and maintenance building in Taichung for Taiwan's state power company. Its rounded shell is covered in angled solar panels and is said to make more clean energy than it uses.",
+    "terms": [
+      [
+        "self-sustaining",
+        "able to supply its own needs without outside help"
+      ],
+      [
+        "surplus",
+        "an amount left over beyond what is needed"
+      ]
+    ],
+    "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "Dezeen's top holiday homes of 2026",
+    "link": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-24",
+    "summary": "Dezeen rounds up its ten most popular holiday homes and cabins of the year, from the UK and Sweden to Greece and Tasmania. Picks include woodland retreats, a converted pigsty and a hillside retreat on a Greek island.",
+    "terms": [
+      [
+        "retreat",
+        "a quiet place to rest away from everyday life"
+      ],
+      [
+        "prefabricated",
+        "made in parts in a factory and assembled on site"
+      ]
+    ],
+    "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "When is good enough really enough?",
+    "link": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a",
+    "source": "UX Collective",
+    "date": "2026-12-24",
+    "summary": "Giorgio Schirò argues that settling for good enough can be a smart trade-off, but only if teams ask whether it serves users well. He contrasts deliberate pragmatism with complacency, where nobody asked if better was possible.",
+    "terms": [
+      [
+        "pragmatism",
+        "dealing with things in a practical, realistic way"
+      ],
+      [
+        "complacency",
+        "being too satisfied to try to improve"
+      ]
+    ],
+    "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "The year's ten biggest architecture stories",
+    "link": "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/",
+    "source": "Dezeen",
+    "date": "2026-12-23",
+    "summary": "A year-end look at the architecture news that dominated 2026, from legal fights over White House building plans to the scaling back of Saudi Arabia's Neom. It also covers big openings like the Guggenheim Abu Dhabi and controversies such as a delayed Pritzker Prize.",
+    "terms": [
+      [
+        "scale back",
+        "to make a plan smaller than first intended"
+      ],
+      [
+        "controversy",
+        "a public disagreement that many people argue about"
+      ]
+    ],
+    "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "Dezeen Awards 2027 open in February",
+    "link": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february/",
+    "source": "Dezeen",
+    "date": "2026-12-23",
+    "summary": "Dezeen announces that entries for its 2027 awards programme will open in February.",
+    "terms": [
+      [
+        "entry",
+        "a submission sent in to a competition"
+      ],
+      [
+        "awards programme",
+        "a yearly scheme of prizes in a field"
+      ]
+    ],
+    "added": "2026-12-25T05:53:50Z"
+  },
+  {
     "title": "How AI reshaped designers' work in 2026",
     "link": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe",
     "source": "UX Collective",
@@ -968,114 +1076,6 @@
       [
         "slop",
         "low-quality content produced in bulk"
-      ]
-    ]
-  },
-  {
-    "title": "Is all software free now?",
-    "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-13T05:52:55Z",
-    "summary": "An essay asking whether software has effectively become free of charge.",
-    "terms": [
-      [
-        "free as in money",
-        "costing nothing, as opposed to free to modify"
-      ],
-      [
-        "essay",
-        "a short piece of writing arguing a point"
-      ]
-    ]
-  },
-  {
-    "title": "Mid-century Japan shapes a Mexico City ramen bar",
-    "link": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
-    "source": "Dezeen",
-    "date": "2026-12-12",
-    "added": "2026-12-14T05:58:17Z",
-    "summary": "A Dezeen story on Oscuro Ramen, a restaurant in Mexico City whose interior draws on mid-century Japanese design.",
-    "terms": [
-      [
-        "mid-century",
-        "design from roughly the 1940s to the 1960s"
-      ],
-      [
-        "inform",
-        "to shape or influence something"
-      ]
-    ]
-  },
-  {
-    "title": "Six design-led Bluetooth speakers",
-    "link": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/",
-    "source": "Dezeen",
-    "date": "2026-12-12",
-    "added": "2026-12-13T05:52:55Z",
-    "summary": "A roundup of six wireless speakers chosen for their design, from IKEA, Samsung, Braun and Bang & Olufsen to a recycled-plastic model by Gomi and a see-through, repairable one by Transparent.",
-    "terms": [
-      [
-        "roundup",
-        "a short collection of related items"
-      ],
-      [
-        "repairable",
-        "able to be fixed instead of replaced"
-      ]
-    ]
-  },
-  {
-    "title": "Guggenheim Abu Dhabi opens, plus weekly news",
-    "link": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/",
-    "source": "Dezeen",
-    "date": "2026-12-12",
-    "added": "2026-12-13T05:52:55Z",
-    "summary": "Dezeen's weekly recap leads with the public opening of Frank Gehry's Guggenheim Abu Dhabi. It also covers an AI smart ring, Nothing's AI earbuds and a font designed to resist AI scraping.",
-    "terms": [
-      [
-        "recap",
-        "a short summary of recent events"
-      ],
-      [
-        "scraping",
-        "automatically copying data from websites"
-      ]
-    ]
-  },
-  {
-    "title": "Designers bring human focus to AI evals",
-    "link": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-12T05:58:08Z",
-    "summary": "A UX Collective piece on the human-centred approach designers can bring to evaluating AI systems.",
-    "terms": [
-      [
-        "evals",
-        "short for evaluations: tests that measure how well an AI system performs"
-      ],
-      [
-        "human-centred",
-        "designed around people's real needs and behaviour"
-      ]
-    ]
-  },
-  {
-    "title": "Do readability scores really measure readability?",
-    "link": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-12T05:58:08Z",
-    "summary": "An article questioning whether automated readability scores actually measure how easy a text is to read.",
-    "terms": [
-      [
-        "readability",
-        "how easy a piece of writing is to read and understand"
-      ],
-      [
-        "metric",
-        "a number used to measure something"
       ]
     ]
   }

@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 05:43:59 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:53:50 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>25 déc. : trêve de Noël, Iran, alerte cyber</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-25.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-25.html</guid>
-<pubDate>Fri, 25 Dec 2026 05:44:59 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La trêve de Noël entre la Russie et l'Ukraine tient malgré des violations, Emmanuel Macron hausse le ton face à Téhéran, et la Suisse se met en alerte face aux cyberattaques pendant les fêtes.
 
@@ -43,10 +43,22 @@ SUISSE
 Mots clés : un cessez-le-feu — l'arrêt des tirs décidé par les belligérants ; des actions hostiles — des actes menés contre les intérêts d'un pays ; une cyberattaque — une attaque informatique contre des systèmes ou des données ; un accès accéléré — une mise à disposition plus rapide d'un médicament, avant son autorisation complète ; une pièce défectueuse — un composant qui ne fonctionne pas correctement ; une participation — une part du capital d'une entreprise</description>
 </item>
 <item>
+<title>Apple's design guidelines, from gloss to glass</title>
+<link>https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d</link>
+<guid isPermaLink="true">https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>The piece compares Apple's Human Interface Guidelines of 2008 with today's, tracing the move from glossy skeuomorphic icons to flat design and Liquid Glass. It notes that some basics, like the minimum tap target size, have not changed.
+
+Key terms: skeuomorphic — designed to imitate real-world materials and objects; tap target — the area of a screen a finger can press to trigger an action
+
+Source: UX Collective</description>
+</item>
+<item>
 <title>24 déc. : trêve de Noël, présidentielle, carburant</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-24.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-24.html</guid>
-<pubDate>Thu, 24 Dec 2026 05:44:32 +0000</pubDate>
+<pubDate>Thu, 24 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Une fragile trêve de Noël a commencé en Ukraine après une journée de frappes russes, la présidentielle française est avancée aux 11 et 25 avril, et la Suisse envisage de limiter la vitesse sur autoroute face à un risque de pénurie de carburant.
 
@@ -75,6 +87,42 @@ SUISSE
 • Selon Euronews, l'inflation sur l'énergie et l'alimentation pèse sur le budget de Noël des Européens. (Euronews: https://fr.euronews.com/2026/12/23/noel-2026-linflation-sur-lenergie-et-lalimentation-plombe-le-budget-des-europeens)
 
 Mots clés : un cabinet de crise — une réunion d'urgence de responsables pour gérer une situation grave ; avancer une élection — fixer le scrutin à une date plus proche que prévu ; le forfait hospitalier — la somme fixe due par le patient pour chaque jour passé à l'hôpital ; une pénurie — un manque d'un produit par rapport aux besoins ; les nuitées — le nombre de nuits passées par des clients dans un hôtel ; une trêve commerciale — une pause dans l'escalade des mesures douanières entre deux pays</description>
+</item>
+<item>
+<title>MVRDV wraps Taiwan office in solar panels</title>
+<link>https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>MVRDV has finished Sun Rock, an office and maintenance building in Taichung for Taiwan's state power company. Its rounded shell is covered in angled solar panels and is said to make more clean energy than it uses.
+
+Key terms: self-sustaining — able to supply its own needs without outside help; surplus — an amount left over beyond what is needed
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Dezeen's top holiday homes of 2026</title>
+<link>https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen rounds up its ten most popular holiday homes and cabins of the year, from the UK and Sweden to Greece and Tasmania. Picks include woodland retreats, a converted pigsty and a hillside retreat on a Greek island.
+
+Key terms: retreat — a quiet place to rest away from everyday life; prefabricated — made in parts in a factory and assembled on site
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>When is good enough really enough?</title>
+<link>https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a</link>
+<guid isPermaLink="true">https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Giorgio Schirò argues that settling for good enough can be a smart trade-off, but only if teams ask whether it serves users well. He contrasts deliberate pragmatism with complacency, where nobody asked if better was possible.
+
+Key terms: pragmatism — dealing with things in a practical, realistic way; complacency — being too satisfied to try to improve
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>23 déc. : trêve de Noël, Le Maire, cyberattaques</title>
@@ -109,6 +157,30 @@ SUISSE
 • En Allemagne, le patron de Commerzbank va quitter ses fonctions dans le cadre du rachat de la banque par l'italien UniCredit. (France 24 (EN): https://www.france24.com/en/live-news/20261222-commerzbank-ceo-to-step-down-amid-takeover-by-unicredit)
 
 Mots clés : renoncer à quelque chose — abandonner un projet ou un droit, y compris une candidature ; rallier quelqu'un — rejoindre son camp, se mettre de son côté ; un missile balistique — un missile qui suit une trajectoire en arc après sa propulsion ; raboter — réduire, diminuer un peu (des prévisions, un budget) ; avec effet immédiat — qui s'applique tout de suite, sans délai ; une panne — un arrêt accidentel du fonctionnement d'une machine ou d'un système</description>
+</item>
+<item>
+<title>The year's ten biggest architecture stories</title>
+<link>https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>A year-end look at the architecture news that dominated 2026, from legal fights over White House building plans to the scaling back of Saudi Arabia's Neom. It also covers big openings like the Guggenheim Abu Dhabi and controversies such as a delayed Pritzker Prize.
+
+Key terms: scale back — to make a plan smaller than first intended; controversy — a public disagreement that many people argue about
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Dezeen Awards 2027 open in February</title>
+<link>https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february/</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen announces that entries for its 2027 awards programme will open in February.
+
+Key terms: entry — a submission sent in to a competition; awards programme — a yearly scheme of prizes in a field
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>How AI reshaped designers' work in 2026</title>
@@ -1030,22 +1102,10 @@ Key terms: typeface — a family of letter designs; slop — low-quality content
 Source: Sidebar</description>
 </item>
 <item>
-<title>Is all software free now?</title>
-<link>https://matduggan.com/so-all-software-is-free-as-in-money-now/</link>
-<guid isPermaLink="true">https://matduggan.com/so-all-software-is-free-as-in-money-now/</guid>
-<pubDate>Sun, 13 Dec 2026 05:52:55 +0000</pubDate>
-<category>Sidebar</category>
-<description>An essay asking whether software has effectively become free of charge.
-
-Key terms: free as in money — costing nothing, as opposed to free to modify; essay — a short piece of writing arguing a point
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>12 déc. : trêve des fêtes, 49.3, Escalade</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-12.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-12.html</guid>
-<pubDate>Sat, 12 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 05:50:26 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Kiev soutient un projet de trêve pour les fêtes tandis que la Russie continue ses frappes, Sébastien Lecornu échappe à la censure sur le budget de la Sécu et Genève célèbre l'Escalade.
 
@@ -1075,66 +1135,6 @@ SUISSE
 • En Suisse, la hausse des loyers a ralenti en novembre : +0,2 % sur un mois et +2,2 % sur douze mois, selon Homegate.ch. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : un cessez-le-feu — l'arrêt, souvent provisoire, des combats décidé par les belligérants ; une motion de censure — un vote des députés qui peut renverser le gouvernement s'il obtient la majorité ; le 49.3 — l'article de la Constitution qui permet d'adopter un texte sans vote, sauf si une censure est votée ; une voiture piégée — un véhicule dans lequel on a caché une bombe ; un cortège — un groupe de personnes qui défilent ensemble dans la rue ; la protection des salaires — les règles qui empêchent de payer les travailleurs en dessous des conditions locales</description>
-</item>
-<item>
-<title>Mid-century Japan shapes a Mexico City ramen bar</title>
-<link>https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/</guid>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A Dezeen story on Oscuro Ramen, a restaurant in Mexico City whose interior draws on mid-century Japanese design.
-
-Key terms: mid-century — design from roughly the 1940s to the 1960s; inform — to shape or influence something
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Six design-led Bluetooth speakers</title>
-<link>https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup/</guid>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A roundup of six wireless speakers chosen for their design, from IKEA, Samsung, Braun and Bang &amp; Olufsen to a recycled-plastic model by Gomi and a see-through, repairable one by Transparent.
-
-Key terms: roundup — a short collection of related items; repairable — able to be fixed instead of replaced
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Guggenheim Abu Dhabi opens, plus weekly news</title>
-<link>https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week/</guid>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Dezeen's weekly recap leads with the public opening of Frank Gehry's Guggenheim Abu Dhabi. It also covers an AI smart ring, Nothing's AI earbuds and a font designed to resist AI scraping.
-
-Key terms: recap — a short summary of recent events; scraping — automatically copying data from websites
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Designers bring human focus to AI evals</title>
-<link>https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265</link>
-<guid isPermaLink="true">https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265</guid>
-<pubDate>Sat, 12 Dec 2026 05:58:08 +0000</pubDate>
-<category>Sidebar</category>
-<description>A UX Collective piece on the human-centred approach designers can bring to evaluating AI systems.
-
-Key terms: evals — short for evaluations: tests that measure how well an AI system performs; human-centred — designed around people's real needs and behaviour
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Do readability scores really measure readability?</title>
-<link>https://gerireid.com/blog/do-readability-scores-measure-readability/</link>
-<guid isPermaLink="true">https://gerireid.com/blog/do-readability-scores-measure-readability/</guid>
-<pubDate>Sat, 12 Dec 2026 05:58:08 +0000</pubDate>
-<category>Sidebar</category>
-<description>An article questioning whether automated readability scores actually measure how easy a text is to read.
-
-Key terms: readability — how easy a piece of writing is to read and understand; metric — a number used to measure something
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>11 déc. : Poutine, la BNS, les Écologistes et LFI</title>
