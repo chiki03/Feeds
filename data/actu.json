@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-26",
+    "added": "2026-12-26T05:43:41Z",
+    "title": "26 déc. : fin de la trêve, Finlande, cyberattaques",
+    "lede": "La trêve de Noël entre la Russie et l'Ukraine a pris fin après 48 heures sans attaque majeure, la Finlande convoque l'ambassadeur russe après une violation de son espace aérien, et la France fait face à une nouvelle vague de cyberattaques.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "La trêve de Noël en Ukraine a pris fin après 48 heures sans attaque majeure ; au moins quatre personnes ont toutefois été blessées à Zaporijjia en 24 heures.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261225-guerre-en-ukraine-en-direct-au-moins-quatre-bless%C3%A9s-%C3%A0-zaporijjia-en-24-heures-treve-russie-poutine-frappes-drones"
+          },
+          {
+            "text": "Moscou et Kiev s'accusent mutuellement d'avoir violé la trêve de Noël.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/25/la-russie-et-lukraine-saccusent-de-violer-la-treve-de-noel"
+          },
+          {
+            "text": "La Finlande a convoqué l'ambassadeur russe après une violation de son espace aérien : selon Helsinki, l'engin abattu mercredi serait un missile russe.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/25/finlande-lengin-volant-abattu-mercredi-serait-un-missile-russe"
+          },
+          {
+            "text": "Lors de sa bénédiction de Noël « Urbi et Orbi », le pape Léon XIV a prié pour Gaza, l'Ukraine et le Soudan.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/25/leon-xiv-prie-pour-gaza-lukraine-et-le-soudan-lors-de-sa-benediction-de-noel"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Le ministère de l'Intérieur a été touché par de nouvelles cyberattaques.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/25/le-ministere-de-linterieur-francais-touche-par-de-nouvelles-cyberattaques"
+          },
+          {
+            "text": "Près de 3 millions de contraventions ont été piratées sur la plateforme de paiement des amendes.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-france-pr%C3%A8s-de-3-millions-de-contraventions-pirat%C3%A9e-sur-la-plateforme-de-paiement"
+          },
+          {
+            "text": "En vue de la présidentielle, François Hollande a publié une vidéo de vœux qui prend des allures de clip de campagne.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261225-pr%C3%A9sidentielle-hollande-publie-une-vid%C3%A9o-de-voeux-aux-allures-de-clip-de-campagne"
+          },
+          {
+            "text": "Une fusillade près de Paris a fait un mort et un blessé.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/25/un-mort-et-un-blesse-dans-une-fusillade-pres-de-paris"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Près d'un an après l'arrivée de Moutier, le gouvernement jurassien reconnaît du retard dans l'intégration de la ville, mais assure que les engagements du canton tiennent toujours.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Le jour de Noël, des températures allant jusqu'à 22 °C ont été mesurées en Suisse.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/meteo-en-suisse-jusqu-a-22-c-mesures-le-jour-de-noel-29459127.html"
+          },
+          {
+            "text": "À Genève, les repas de Noël solidaires ont connu une forte affluence.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/regions/geneve/2026/article/geneve-forte-affluence-pour-les-repas-de-noel-solidaires-29459247.html"
+          },
+          {
+            "text": "Les Palais de glace sont de retour au Lac-Noir (FR) jusqu'au 28 février, relancés par une association nouvellement créée.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "La Bourse de Paris a terminé en hausse le 24 décembre, avant sa pause de Noël.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261224-la-bourse-de-paris-termine-en-hausse-avant-de-prendre-cong%C3%A9-pour-no%C3%ABl"
+          },
+          {
+            "text": "Les marchés asiatiques sont partagés : la trêve commerciale entre les États-Unis et la Chine compense les tensions sur les puces électroniques.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261225-asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions"
+          },
+          {
+            "text": "Les Suisses réduisent de 6 % leurs dépenses pour les cadeaux de Noël, en invoquant la baisse de leur pouvoir d'achat, selon Le Temps.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/economie/2026/article/cadeaux-de-noel-les-suisses-reduisent-leurs-depenses-de-6-29453554.html"
+          },
+          {
+            "text": "Une cyberattaque contre le système de gestion des bagages de la compagnie Iberia a exposé des données personnelles.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/25/une-cyberattaque-contre-le-systeme-de-bagages-diberia-expose-des-donnees-personnelles"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "convoquer un ambassadeur",
+        "le faire venir officiellement pour lui exprimer un mécontentement"
+      ],
+      [
+        "l'espace aérien",
+        "la zone du ciel située au-dessus du territoire d'un pays"
+      ],
+      [
+        "une contravention",
+        "une amende pour une infraction légère, par exemple au code de la route"
+      ],
+      [
+        "présenter ses vœux",
+        "souhaiter une bonne année, souvent par un message public"
+      ],
+      [
+        "le pouvoir d'achat",
+        "la quantité de biens qu'on peut acheter avec ses revenus"
+      ],
+      [
+        "une forte affluence",
+        "une grande foule de visiteurs ou de participants"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-25",
     "added": "2026-12-25T05:43:59Z",
     "title": "25 déc. : trêve de Noël, Iran, alerte cyber",
