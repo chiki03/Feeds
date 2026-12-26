@@ -1,5 +1,59 @@
 [
   {
+    "title": "An archive of every Apple app icon",
+    "link": "https://macos-icon-history.rickyzhang.me/",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-26T05:53:51Z",
+    "summary": "An unofficial archive collects icons from hundreds of Apple apps across macOS releases from 1997 to 2026. Each app and release has its own page showing how its icon changed.",
+    "terms": [
+      [
+        "archive",
+        "an organised collection of historical records"
+      ],
+      [
+        "iteration",
+        "a new version of something that improves on the last"
+      ]
+    ]
+  },
+  {
+    "title": "Why 'human-led' design is a weak brand",
+    "link": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8",
+    "source": "UX Collective",
+    "date": "2026-12-25",
+    "added": "2026-12-26T05:53:51Z",
+    "summary": "A designer argues that marketing yourself as anti-AI is a weak position, since the human touch matters most when it adds judgment to AI output. He suggests treating clients' AI-built prototypes as rough briefs and giving junior designers low-stakes work to build judgment.",
+    "terms": [
+      [
+        "judgment",
+        "the ability to make sensible decisions and choices"
+      ],
+      [
+        "brief",
+        "a short document explaining what a client wants from a project"
+      ]
+    ]
+  },
+  {
+    "title": "A product manager's 24 lessons from 2026",
+    "link": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd",
+    "source": "UX Collective",
+    "date": "2026-12-25",
+    "added": "2026-12-26T05:53:51Z",
+    "summary": "A product manager looks back on the year in 24 short lessons, mostly about working with AI after becoming a manager. His main point is to keep your own judgment rather than accept the bland consensus AI tends to produce.",
+    "terms": [
+      [
+        "reflection",
+        "careful thought about past experiences"
+      ],
+      [
+        "accountability",
+        "being responsible for a decision and its results"
+      ]
+    ]
+  },
+  {
     "title": "Apple's design guidelines, from gloss to glass",
     "link": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d",
     "source": "UX Collective",
@@ -16,6 +70,24 @@
       ]
     ],
     "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "When creative tools start thinking with us",
+    "link": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c",
+    "source": "UX Collective",
+    "date": "2026-12-24",
+    "added": "2026-12-26T05:53:51Z",
+    "summary": "This essay argues that sketching, writing and making are often how we discover what we think, not just how we carry out ideas. It asks what changes when tools begin taking part in that thinking.",
+    "terms": [
+      [
+        "co-author",
+        "to write something together with another person"
+      ],
+      [
+        "creative process",
+        "the steps a person takes to develop an idea"
+      ]
+    ]
   },
   {
     "title": "MVRDV wraps Taiwan office in solar panels",
@@ -70,6 +142,24 @@
       ]
     ],
     "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "Marantz on the comeback of careful listening",
+    "link": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions/",
+    "source": "Dezeen",
+    "date": "2026-12-23",
+    "added": "2026-12-26T05:53:51Z",
+    "summary": "In a sponsored interview, Marantz's creative director says listening is gaining importance in design, with high-end audio appearing in cafes and listening bars. She also explains the brand's history and how its sound is tuned by ear in Japan.",
+    "terms": [
+      [
+        "listening bar",
+        "a bar built around playing recorded music on a quality sound system"
+      ],
+      [
+        "hi-fi",
+        "high-quality equipment for playing recorded sound"
+      ]
+    ]
   },
   {
     "title": "The year's ten biggest architecture stories",
@@ -270,6 +360,24 @@
     ]
   },
   {
+    "title": "Asko ovens lead Dezeen Showroom's new products",
+    "link": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/",
+    "source": "Dezeen",
+    "date": "2026-12-21",
+    "added": "2026-12-26T05:53:51Z",
+    "summary": "A roundup of 12 new products, led by Asko ovens that give home cooks precise control of temperature, steam and humidity. Other picks include paper and textile partitions by Molo and furniture designed by Gensler.",
+    "terms": [
+      [
+        "roundup",
+        "a summary that collects several related items"
+      ],
+      [
+        "partition",
+        "a light wall or screen that divides a space"
+      ]
+    ]
+  },
+  {
     "title": "Microlino maker unveils tiny electric SUV",
     "link": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/",
     "source": "Dezeen",
@@ -338,6 +446,24 @@
       [
         "set design",
         "creating the physical setting for a film or show"
+      ]
+    ]
+  },
+  {
+    "title": "Why AI still cannot really see",
+    "link": "https://mattstromawn.com/writing/ai-cant-see/",
+    "source": "Sidebar",
+    "date": "2026-12-19",
+    "added": "2026-12-26T05:53:51Z",
+    "summary": "A designer explains that AI models turn images into language-like tokens, so they can describe a picture without truly understanding spatial relationships. He says this is why AI struggles with visual work like design.",
+    "terms": [
+      [
+        "multimodal",
+        "able to handle several kinds of input, such as text and images"
+      ],
+      [
+        "spatial",
+        "relating to position and space"
       ]
     ]
   },
@@ -950,132 +1076,6 @@
       [
         "typeface",
         "a designed set of letters in one style"
-      ]
-    ]
-  },
-  {
-    "title": "Dezeen editors pick 2026's best buildings",
-    "link": "https://www.dezeen.com/2026/12/14/best-architecture-2026-review/",
-    "source": "Dezeen",
-    "date": "2026-12-14",
-    "added": "2026-12-15T05:52:56Z",
-    "summary": "Dezeen's editors each choose a favourite building completed this year, including projects by Kengo Kuma, OMA and Frank Gehry, to open its 2026 review.",
-    "terms": [
-      [
-        "appreciation",
-        "a piece of writing praising something"
-      ],
-      [
-        "completed",
-        "finished being built"
-      ]
-    ]
-  },
-  {
-    "title": "Long AI chats need a sense of place",
-    "link": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9",
-    "source": "UX Collective",
-    "date": "2026-12-14",
-    "added": "2026-12-15T05:52:56Z",
-    "summary": "The author describes getting lost deep in a long AI chat and argues that future AI interfaces should let users see where they are, not just give better answers.",
-    "terms": [
-      [
-        "navigable",
-        "easy to move around and find your way in"
-      ],
-      [
-        "orient",
-        "to work out where you are"
-      ]
-    ]
-  },
-  {
-    "title": "A short love letter to running",
-    "link": "https://fabs.run/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-14T05:58:17Z",
-    "summary": "A personal web page, shared on Sidebar, presented as a short love letter to running.",
-    "terms": [
-      [
-        "love letter",
-        "a piece written to show deep affection for something"
-      ],
-      [
-        "personal site",
-        "a website a person makes about themselves or their interests"
-      ]
-    ]
-  },
-  {
-    "title": "Medium looks back at 2026 in stories",
-    "link": "https://medium.com/go/2026-in-stories/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-14T05:58:17Z",
-    "summary": "A year-in-review page from Medium highlighting stories from 2026, shared on Sidebar.",
-    "terms": [
-      [
-        "year in review",
-        "a look back at the main events of a year"
-      ],
-      [
-        "curate",
-        "to select and organize items for others"
-      ]
-    ]
-  },
-  {
-    "title": "Eight living rooms with warm wood panelling",
-    "link": "https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/",
-    "source": "Dezeen",
-    "date": "2026-12-13",
-    "added": "2026-12-15T05:52:56Z",
-    "summary": "A lookbook of eight living rooms lined with wooden panels, from open-plan spaces with raised platforms to rooms with cosy reading nooks.",
-    "terms": [
-      [
-        "panelling",
-        "flat pieces of wood covering a wall"
-      ],
-      [
-        "nook",
-        "a small, sheltered corner of a room"
-      ]
-    ]
-  },
-  {
-    "title": "Copenhagen chicken shop gets a stylish makeover",
-    "link": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr",
-    "source": "Dezeen",
-    "date": "2026-12-13",
-    "added": "2026-12-14T05:58:17Z",
-    "summary": "Kristina Dam's studio designed the branding and interior of Jabr Chicken, a fried-chicken restaurant in Copenhagen. Bold orange-red graphics meet oak and brushed-steel furniture to make fast food feel more refined.",
-    "terms": [
-      [
-        "fast-casual",
-        "a restaurant style between fast food and a sit-down meal"
-      ],
-      [
-        "brushed steel",
-        "metal with a fine, matte grain instead of a mirror shine"
-      ]
-    ]
-  },
-  {
-    "title": "Slop Sans, an experimental typeface",
-    "link": "https://www.mixfont.com/experiments/slop-sans",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-13T05:52:55Z",
-    "summary": "Sidebar linked to Slop Sans, a type experiment from Mixfont; the title plays on \"AI slop\", low-quality machine-made content.",
-    "terms": [
-      [
-        "typeface",
-        "a family of letter designs"
-      ],
-      [
-        "slop",
-        "low-quality content produced in bulk"
       ]
     ]
   }

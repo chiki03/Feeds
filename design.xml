@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 05:43:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 05:53:51 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>26 déc. : fin de la trêve, Finlande, cyberattaques</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-26.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-26.html</guid>
-<pubDate>Sat, 26 Dec 2026 05:44:41 +0000</pubDate>
+<pubDate>Sat, 26 Dec 2026 05:54:51 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La trêve de Noël entre la Russie et l'Ukraine a pris fin après 48 heures sans attaque majeure, la Finlande convoque l'ambassadeur russe après une violation de son espace aérien, et la France fait face à une nouvelle vague de cyberattaques.
 
@@ -41,6 +41,18 @@ SUISSE
 • Une cyberattaque contre le système de gestion des bagages de la compagnie Iberia a exposé des données personnelles. (Euronews: https://fr.euronews.com/2026/12/25/une-cyberattaque-contre-le-systeme-de-bagages-diberia-expose-des-donnees-personnelles)
 
 Mots clés : convoquer un ambassadeur — le faire venir officiellement pour lui exprimer un mécontentement ; l'espace aérien — la zone du ciel située au-dessus du territoire d'un pays ; une contravention — une amende pour une infraction légère, par exemple au code de la route ; présenter ses vœux — souhaiter une bonne année, souvent par un message public ; le pouvoir d'achat — la quantité de biens qu'on peut acheter avec ses revenus ; une forte affluence — une grande foule de visiteurs ou de participants</description>
+</item>
+<item>
+<title>An archive of every Apple app icon</title>
+<link>https://macos-icon-history.rickyzhang.me/</link>
+<guid isPermaLink="true">https://macos-icon-history.rickyzhang.me/</guid>
+<pubDate>Sat, 26 Dec 2026 05:53:51 +0000</pubDate>
+<category>Sidebar</category>
+<description>An unofficial archive collects icons from hundreds of Apple apps across macOS releases from 1997 to 2026. Each app and release has its own page showing how its icon changed.
+
+Key terms: archive — an organised collection of historical records; iteration — a new version of something that improves on the last
+
+Source: Sidebar</description>
 </item>
 <item>
 <title>25 déc. : trêve de Noël, Iran, alerte cyber</title>
@@ -75,6 +87,30 @@ SUISSE
 • L'opticien Visilab a été victime d'une cyberattaque : des données personnelles de clients ont fait l'objet d'un accès non autorisé. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : un cessez-le-feu — l'arrêt des tirs décidé par les belligérants ; des actions hostiles — des actes menés contre les intérêts d'un pays ; une cyberattaque — une attaque informatique contre des systèmes ou des données ; un accès accéléré — une mise à disposition plus rapide d'un médicament, avant son autorisation complète ; une pièce défectueuse — un composant qui ne fonctionne pas correctement ; une participation — une part du capital d'une entreprise</description>
+</item>
+<item>
+<title>Why 'human-led' design is a weak brand</title>
+<link>https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8</link>
+<guid isPermaLink="true">https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>A designer argues that marketing yourself as anti-AI is a weak position, since the human touch matters most when it adds judgment to AI output. He suggests treating clients' AI-built prototypes as rough briefs and giving junior designers low-stakes work to build judgment.
+
+Key terms: judgment — the ability to make sensible decisions and choices; brief — a short document explaining what a client wants from a project
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>A product manager's 24 lessons from 2026</title>
+<link>https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd</link>
+<guid isPermaLink="true">https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>A product manager looks back on the year in 24 short lessons, mostly about working with AI after becoming a manager. His main point is to keep your own judgment rather than accept the bland consensus AI tends to produce.
+
+Key terms: reflection — careful thought about past experiences; accountability — being responsible for a decision and its results
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>Apple's design guidelines, from gloss to glass</title>
@@ -121,6 +157,18 @@ SUISSE
 • Selon Euronews, l'inflation sur l'énergie et l'alimentation pèse sur le budget de Noël des Européens. (Euronews: https://fr.euronews.com/2026/12/23/noel-2026-linflation-sur-lenergie-et-lalimentation-plombe-le-budget-des-europeens)
 
 Mots clés : un cabinet de crise — une réunion d'urgence de responsables pour gérer une situation grave ; avancer une élection — fixer le scrutin à une date plus proche que prévu ; le forfait hospitalier — la somme fixe due par le patient pour chaque jour passé à l'hôpital ; une pénurie — un manque d'un produit par rapport aux besoins ; les nuitées — le nombre de nuits passées par des clients dans un hôtel ; une trêve commerciale — une pause dans l'escalade des mesures douanières entre deux pays</description>
+</item>
+<item>
+<title>When creative tools start thinking with us</title>
+<link>https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c</link>
+<guid isPermaLink="true">https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c</guid>
+<pubDate>Thu, 24 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>This essay argues that sketching, writing and making are often how we discover what we think, not just how we carry out ideas. It asks what changes when tools begin taking part in that thinking.
+
+Key terms: co-author — to write something together with another person; creative process — the steps a person takes to develop an idea
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>MVRDV wraps Taiwan office in solar panels</title>
@@ -191,6 +239,18 @@ SUISSE
 • En Allemagne, le patron de Commerzbank va quitter ses fonctions dans le cadre du rachat de la banque par l'italien UniCredit. (France 24 (EN): https://www.france24.com/en/live-news/20261222-commerzbank-ceo-to-step-down-amid-takeover-by-unicredit)
 
 Mots clés : renoncer à quelque chose — abandonner un projet ou un droit, y compris une candidature ; rallier quelqu'un — rejoindre son camp, se mettre de son côté ; un missile balistique — un missile qui suit une trajectoire en arc après sa propulsion ; raboter — réduire, diminuer un peu (des prévisions, un budget) ; avec effet immédiat — qui s'applique tout de suite, sans délai ; une panne — un arrêt accidentel du fonctionnement d'une machine ou d'un système</description>
+</item>
+<item>
+<title>Marantz on the comeback of careful listening</title>
+<link>https://www.dezeen.com/2026/12/23/marantz-interview-promotions/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/23/marantz-interview-promotions/</guid>
+<pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>In a sponsored interview, Marantz's creative director says listening is gaining importance in design, with high-end audio appearing in cafes and listening bars. She also explains the brand's history and how its sound is tuned by ear in Japan.
+
+Key terms: listening bar — a bar built around playing recorded music on a quality sound system; hi-fi — high-quality equipment for playing recorded sound
+
+Source: Dezeen</description>
 </item>
 <item>
 <title>The year's ten biggest architecture stories</title>
@@ -359,6 +419,18 @@ Key terms: deliberate — done on purpose, after careful thought; open world —
 Source: UX Collective</description>
 </item>
 <item>
+<title>Asko ovens lead Dezeen Showroom's new products</title>
+<link>https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>A roundup of 12 new products, led by Asko ovens that give home cooks precise control of temperature, steam and humidity. Other picks include paper and textile partitions by Molo and furniture designed by Gensler.
+
+Key terms: roundup — a summary that collects several related items; partition — a light wall or screen that divides a space
+
+Source: Dezeen</description>
+</item>
+<item>
 <title>Microlino maker unveils tiny electric SUV</title>
 <link>https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/</link>
 <guid isPermaLink="true">https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/</guid>
@@ -439,6 +511,18 @@ SUISSE
 • Monsieur Prix réclame un accord sur l'itinérance (roaming) entre la Suisse et l'Union européenne. (RTS: https://www.rts.ch/info/economie/2026/article/monsieur-prix-reclame-un-accord-sur-le-roaming-entre-la-suisse-et-l-union-europeenne-29452655.html)
 
 Mots clés : une motion de censure — un vote des députés qui peut faire tomber le gouvernement ; la liquidation judiciaire — une procédure qui met fin à l'activité d'une entreprise incapable de payer ses dettes ; une concession — un contrat par lequel l'État confie à une entreprise l'exploitation d'un service, comme une autoroute ; extrader — remettre une personne poursuivie à la justice d'un autre pays ; l'itinérance — l'utilisation de son téléphone mobile sur le réseau d'un pays étranger ; un recours — une demande adressée à un juge pour contester une décision</description>
+</item>
+<item>
+<title>Why AI still cannot really see</title>
+<link>https://mattstromawn.com/writing/ai-cant-see/</link>
+<guid isPermaLink="true">https://mattstromawn.com/writing/ai-cant-see/</guid>
+<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+<category>Sidebar</category>
+<description>A designer explains that AI models turn images into language-like tokens, so they can describe a picture without truly understanding spatial relationships. He says this is why AI struggles with visual work like design.
+
+Key terms: multimodal — able to handle several kinds of input, such as text and images; spatial — relating to position and space
+
+Source: Sidebar</description>
 </item>
 <item>
 <title>Dezeen's top ten home interiors of 2026</title>
@@ -1018,58 +1102,10 @@ Key terms: roundup — a summary collecting many items in one place; typeface �
 Source: It's Nice That</description>
 </item>
 <item>
-<title>Dezeen editors pick 2026's best buildings</title>
-<link>https://www.dezeen.com/2026/12/14/best-architecture-2026-review/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/14/best-architecture-2026-review/</guid>
-<pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Dezeen's editors each choose a favourite building completed this year, including projects by Kengo Kuma, OMA and Frank Gehry, to open its 2026 review.
-
-Key terms: appreciation — a piece of writing praising something; completed — finished being built
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Long AI chats need a sense of place</title>
-<link>https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9</link>
-<guid isPermaLink="true">https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9</guid>
-<pubDate>Mon, 14 Dec 2026 06:00:00 +0000</pubDate>
-<category>UX Collective</category>
-<description>The author describes getting lost deep in a long AI chat and argues that future AI interfaces should let users see where they are, not just give better answers.
-
-Key terms: navigable — easy to move around and find your way in; orient — to work out where you are
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>A short love letter to running</title>
-<link>https://fabs.run/</link>
-<guid isPermaLink="true">https://fabs.run/</guid>
-<pubDate>Mon, 14 Dec 2026 05:58:17 +0000</pubDate>
-<category>Sidebar</category>
-<description>A personal web page, shared on Sidebar, presented as a short love letter to running.
-
-Key terms: love letter — a piece written to show deep affection for something; personal site — a website a person makes about themselves or their interests
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Medium looks back at 2026 in stories</title>
-<link>https://medium.com/go/2026-in-stories/</link>
-<guid isPermaLink="true">https://medium.com/go/2026-in-stories/</guid>
-<pubDate>Mon, 14 Dec 2026 05:58:17 +0000</pubDate>
-<category>Sidebar</category>
-<description>A year-in-review page from Medium highlighting stories from 2026, shared on Sidebar.
-
-Key terms: year in review — a look back at the main events of a year; curate — to select and organize items for others
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>13 déc. : chute de De Wever, Serbie, Puigdemont</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-13.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-13.html</guid>
-<pubDate>Sun, 13 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 05:50:08 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La Belgique perd son gouvernement faute d'accord budgétaire, une explosion meurtrière frappe une usine en Serbie et Carles Puigdemont rentre en Catalogne, tandis qu'en Suisse le Conseil des États adopte le budget 2027.
 
@@ -1098,42 +1134,6 @@ SUISSE
 • Pour apaiser Donald Trump sur le prix des médicaments, Berne prend le risque d'alourdir les primes d'assurance maladie, selon Le Temps. (Le Temps: https://letemps.ch/suisse/pour-apaiser-donald-trump-sur-le-prix-des-medicaments-berne-prend-le-risque-d-alourdir-les-primes-maladie)
 
 Mots clés : démissionner — quitter volontairement ses fonctions ; un deuil national — une période officielle de recueillement décrétée par l'État après une catastrophe ; l'exil — le fait de vivre hors de son pays, souvent pour échapper à la justice ou à la persécution ; un ticket — en Suisse, la liste des candidats qu'un parti propose au Parlement pour le Conseil fédéral ; une hausse des taux — l'augmentation du coût de l'argent décidée par une banque centrale ; le pouvoir d'achat — ce qu'on peut acheter avec ses revenus</description>
-</item>
-<item>
-<title>Eight living rooms with warm wood panelling</title>
-<link>https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/13/living-rooms-wooden-panelling-organic-touch/</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>A lookbook of eight living rooms lined with wooden panels, from open-plan spaces with raised platforms to rooms with cosy reading nooks.
-
-Key terms: panelling — flat pieces of wood covering a wall; nook — a small, sheltered corner of a room
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Copenhagen chicken shop gets a stylish makeover</title>
-<link>https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr</guid>
-<pubDate>Sun, 13 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Kristina Dam's studio designed the branding and interior of Jabr Chicken, a fried-chicken restaurant in Copenhagen. Bold orange-red graphics meet oak and brushed-steel furniture to make fast food feel more refined.
-
-Key terms: fast-casual — a restaurant style between fast food and a sit-down meal; brushed steel — metal with a fine, matte grain instead of a mirror shine
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Slop Sans, an experimental typeface</title>
-<link>https://www.mixfont.com/experiments/slop-sans</link>
-<guid isPermaLink="true">https://www.mixfont.com/experiments/slop-sans</guid>
-<pubDate>Sun, 13 Dec 2026 05:52:55 +0000</pubDate>
-<category>Sidebar</category>
-<description>Sidebar linked to Slop Sans, a type experiment from Mixfont; the title plays on "AI slop", low-quality machine-made content.
-
-Key terms: typeface — a family of letter designs; slop — low-quality content produced in bulk
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>12 déc. : trêve des fêtes, 49.3, Escalade</title>
@@ -1339,40 +1339,6 @@ SUISSE
 • Selon le président de la BERD, les efforts de l'Ukraine contre la corruption commencent à porter leurs fruits. (France 24 (EN): https://www.france24.com/en/live-news/20261205-ukraine-s-anti-graft-efforts-showing-progress-ebrd-chief)
 
 Mots clés : le 49.3 — article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure est votée ; un vote de confiance — un vote par lequel les députés approuvent ou non la politique du gouvernement ; élargir sa base électorale — attirer de nouveaux électeurs au-delà de ses soutiens habituels ; un licenciement collectif — le renvoi d'un grand nombre d'employés en même temps ; un travailleur indépendant — une personne qui travaille à son compte, sans contrat de salarié ; la déstabilisation — le fait d'affaiblir un pays ou un système en y semant le désordre</description>
-</item>
-<item>
-<title>5 déc. : Russie, hommage aux Invalides, Lagarde</title>
-<link>https://chiki03.github.io/Feeds/actu/2026-12-05.html</link>
-<guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-05.html</guid>
-<pubDate>Sat, 05 Dec 2026 05:49:41 +0000</pubDate>
-<category>Le point du jour</category>
-<description>Paris et Londres dénoncent une « manœuvre » de Moscou après la convocation de leurs ambassadeurs, la France rend hommage aux victimes de l'attentat raciste des Yvelines, et Christine Lagarde prend la tête du Forum économique mondial.
-
-EUROPE
-• Paris et Londres dénoncent une « manœuvre » de Moscou après la convocation de leurs ambassadeurs, tandis que la Russie a frappé des postes électriques dans les régions de Kiev et de Dnipro. (France 24: https://www.france24.com/fr/europe/20261204-ukraine-en-direct-russie-frappe-postes-%C3%A9lectriques-r%C3%A9gions-kiev-dnipro-guerre)
-• La Pologne menace d'intervenir dans l'espace aérien ukrainien pour abattre des drones et des missiles russes. (France 24 (EN): https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace)
-• La France et le Royaume-Uni co-organisent des discussions pour lutter contre la « flotte fantôme » russe. (France 24 (EN): https://www.france24.com/en/live-news/20261204-france-uk-co-host-talks-to-combat-russia-s-shadow-fleet)
-• Russie : une explosion sur un site ultra-secret d'armes nucléaires à Sarov a fait au moins cinq morts, selon Euronews. (Euronews: https://fr.euronews.com/video/2026/12/04/explosion-dans-un-site-darmes-nucleaires-ultra-secret-russe-a-sarov-fait-au-moins-cinq-mor)
-
-FRANCE
-• Un hommage national a été organisé aux Invalides pour les victimes de l'attentat raciste commis dans les Yvelines. (France 24: https://www.france24.com/fr/france/20261204-attentat-raciste-dans-yvelines-hommage-national-victimes-organis%C3%A9-invalides-s%C3%A9bastien-lecornu-trappes)
-• Le militant propalestinien suédois Andreas Malm a été interpellé à Paris puis expulsé vers Stockholm. (France 24: https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez)
-• Jordan Bardella a été malmené lors d'un déplacement en Guadeloupe ; Marine Le Pen dénonce « une stratégie de la tension de LFI ». (France 24: https://www.france24.com/fr/info-en-continu/20261204-bardella-chahut%C3%A9-en-guadeloupe-le-pen-d%C3%A9nonce-une-strat%C3%A9gie-de-la-tension-de-lfi)
-• David Amiel appelle à une « coalition » allant du centre-gauche à la droite républicaine. (France 24: https://www.france24.com/fr/info-en-continu/20261204-david-amiel-appelle-%C3%A0-une-coalition-du-centre-gauche-%C3%A0-la-droite-r%C3%A9publicaine)
-• Affaire libyenne : Nicolas Sarkozy affirme qu'il n'acceptera « jamais » qu'on l'accuse « d'avoir trahi » les Français. (France 24: https://www.france24.com/fr/info-en-continu/20261204-affaire-libyenne-sarkozy-n-acceptera-jamais-qu-on-l-accuse-d-avoir-trahi-les-fran%C3%A7ais)
-
-SUISSE
-• Asile : le Conseil fédéral veut accélérer les procédures. (RTS: https://www.rts.ch/info/suisse/2026/article/asile-le-conseil-federal-veut-accelerer-les-procedures-29437741.html)
-• Genève : la Course de l'Escalade va fortement perturber la circulation en ville ce week-end. (Tribune de Genève: https://www.tdg.ch/escalade-la-circulation-perturbee-ce-week-end-a-geneve-555905323420)
-• L'opération Nez Rouge, qui raccompagne les conducteurs qui ne sont plus en état de prendre le volant, reprend du service ce week-end. (RTS: https://www.rts.ch/info/suisse/2026/article/nez-rouge-l-operation-reprend-du-service-ce-week-end-29436041.html)
-
-ÉCONOMIE
-• Christine Lagarde, présidente sortante de la Banque centrale européenne, a été élue à la présidence du Forum économique mondial. (Euronews: https://fr.euronews.com/2026/12/04/christine-lagarde-elue-presidente-du-forum-economique-mondial)
-• Affaire Nvidia : le patron Jensen Huang admet que des puces du groupe ont été exportées clandestinement vers la Chine. (France 24: https://www.france24.com/fr/%C3%A9co-tech/20261204-affaire-nvidia-jensen-huang-admet-puces-export%C3%A9es-clandestinement-chine-%C3%A9tats-unis-trump-congr%C3%A8s)
-• La RTS explique pourquoi les prix de l'électricité flambent en Europe. (RTS: https://www.rts.ch/info/economie/2026/article/prix-de-l-electricite-pourquoi-ils-explosent-en-europe-29437615.html)
-• Les Suisses prévoient de dépenser moins pour leurs cadeaux de Noël cette année. (Swissinfo (EN): https://www.swissinfo.ch/eng/various/christmas-presents-the-swiss-will-spend-less-lets-cut-back-on-spending/92483682)
-
-Mots clés : convoquer un ambassadeur — le faire venir au ministère des Affaires étrangères pour lui signifier un mécontentement ; une flotte fantôme — des navires aux propriétaires opaques utilisés pour contourner des sanctions ; un hommage national — une cérémonie officielle organisée par l'État en mémoire de victimes ; expulser — obliger une personne étrangère à quitter le territoire ; chahuter — perturber quelqu'un par des cris, des huées ou des bousculades ; flamber — augmenter très fortement et rapidement (pour des prix)</description>
 </item>
 </channel>
 </rss>
