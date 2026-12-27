@@ -1,5 +1,41 @@
 [
   {
+    "title": "Dezeen picks the best hotels of 2026",
+    "link": "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-26",
+    "added": "2026-12-27T05:53:30Z",
+    "summary": "Dezeen's year-end review gathers the standout hotels it featured in 2026, including a cliffside suite resort on the Greek island of Syros and rammed-earth villas by BIG in Japan.",
+    "terms": [
+      [
+        "year-end review",
+        "a look back at the highlights of the past year"
+      ],
+      [
+        "rammed earth",
+        "walls built by packing damp soil tightly into a frame"
+      ]
+    ]
+  },
+  {
+    "title": "Curved concrete house in Medellín's hills",
+    "link": "https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/",
+    "source": "Dezeen",
+    "date": "2026-12-26",
+    "added": "2026-12-27T05:53:30Z",
+    "summary": "Colombian studio 5 Sólidos designed Casa Flecto, an L-shaped two-storey house above Medellín. It pairs round concrete columns and full-height glass with curved concrete slabs and a glazed tube around an open-air garden.",
+    "terms": [
+      [
+        "floor-to-ceiling glass",
+        "windows that fill a wall from the floor up to the ceiling"
+      ],
+      [
+        "L-shaped",
+        "built as two wings meeting at a right angle"
+      ]
+    ]
+  },
+  {
     "title": "An archive of every Apple app icon",
     "link": "https://macos-icon-history.rickyzhang.me/",
     "source": "Sidebar",
@@ -14,6 +50,24 @@
       [
         "iteration",
         "a new version of something that improves on the last"
+      ]
+    ]
+  },
+  {
+    "title": "NN/g's ten top UX videos of 2026",
+    "link": "https://www.nngroup.com/articles/top-videos-2026/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-25",
+    "added": "2026-12-27T05:53:30Z",
+    "summary": "Nielsen Norman Group rounds up its ten most popular UX videos of 2026.",
+    "terms": [
+      [
+        "UX",
+        "user experience: how a person feels when using a product"
+      ],
+      [
+        "roundup",
+        "a summary collecting many items in one place"
       ]
     ]
   },
@@ -1022,60 +1076,6 @@
       [
         "body of work",
         "all the pieces an artist has made, seen as a whole"
-      ]
-    ]
-  },
-  {
-    "title": "It's Nice That's top 25 illustration of 2026",
-    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
-    "source": "It's Nice That",
-    "date": "2026-12-14",
-    "added": "2026-12-16T05:53:12Z",
-    "summary": "A year-end list of It's Nice That's most-read illustration stories of 2026. It highlights hand-drawn, everyday work such as zines and tiny collages.",
-    "terms": [
-      [
-        "zine",
-        "a small, self-published magazine"
-      ],
-      [
-        "collage",
-        "art made by sticking pieces of different materials onto a surface"
-      ]
-    ]
-  },
-  {
-    "title": "It's Nice That's top 25 moving image of 2026",
-    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
-    "source": "It's Nice That",
-    "date": "2026-12-14",
-    "added": "2026-12-16T05:53:12Z",
-    "summary": "A review of the year's most popular moving image work on It's Nice That. Cinematic, analogue and video-game-inspired projects, including music videos and ads, stood out.",
-    "terms": [
-      [
-        "moving image",
-        "film, video and animation as a creative field"
-      ],
-      [
-        "analogue",
-        "made with physical, non-digital tools such as film cameras"
-      ]
-    ]
-  },
-  {
-    "title": "Most-read graphic design stories of 2026",
-    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-    "source": "It's Nice That",
-    "date": "2026-12-14",
-    "added": "2026-12-15T05:52:56Z",
-    "summary": "It's Nice That rounds up its 25 most-read graphic design articles of the year, with topics ranging from film title design to football typefaces.",
-    "terms": [
-      [
-        "roundup",
-        "a summary collecting many items in one place"
-      ],
-      [
-        "typeface",
-        "a designed set of letters in one style"
       ]
     ]
   }
