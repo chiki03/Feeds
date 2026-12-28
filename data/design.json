@@ -1,5 +1,131 @@
 [
   {
+    "title": "A MacBook that senses colour via its screen",
+    "link": "https://a90.com/nocamera",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "Featured on Sidebar, nocamera is an open-source experiment that lets a MacBook read colours using its light sensor and screen instead of a camera.",
+    "terms": [
+      [
+        "open source",
+        "software whose code anyone can view and reuse"
+      ],
+      [
+        "ambient light sensor",
+        "a small sensor that measures how bright the surroundings are"
+      ]
+    ]
+  },
+  {
+    "title": "Books from the Steve Jobs Archive",
+    "link": "https://stevejobsarchive.com/publications",
+    "source": "Sidebar",
+    "date": "",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "Featured on Sidebar, this page collects the Steve Jobs Archive's books, which gather his speeches, letters and photographs.",
+    "terms": [
+      [
+        "archive",
+        "a collection of historical records and documents"
+      ],
+      [
+        "anthology",
+        "a book that brings together pieces from different moments or authors"
+      ]
+    ]
+  },
+  {
+    "title": "Bank card that works only when joined",
+    "link": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
+    "source": "Dezeen",
+    "date": "2026-12-27",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "Glasgow studio Filament designed Weetap, a bank card split into two pieces that only pays contactlessly when clipped together, so a child's keyring half completes an adult's card. The idea is to make spending a shared, multigenerational activity.",
+    "terms": [
+      [
+        "contactless payment",
+        "paying by tapping a card or phone on a reader"
+      ],
+      [
+        "multigenerational",
+        "involving people of different ages, such as parents and children"
+      ]
+    ]
+  },
+  {
+    "title": "Glass bricks brighten a London kitchen extension",
+    "link": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+    "source": "Dezeen",
+    "date": "2026-12-27",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "THISS Studio added a playful kitchen and dining space to a Victorian terrace house in east London, using a glass-brick facade to bring soft daylight deep inside. Douglas fir joinery, stainless steel and a raised platform for the children complete the design.",
+    "terms": [
+      [
+        "joinery",
+        "built-in woodwork such as cabinets and shelves"
+      ],
+      [
+        "terrace house",
+        "one of a row of houses joined side by side"
+      ]
+    ]
+  },
+  {
+    "title": "Dezeen's top Chinese buildings of 2026",
+    "link": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-27",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "Part of Dezeen's year-end review, this piece ranks the ten best buildings completed in China during 2026.",
+    "terms": [
+      [
+        "review of the year",
+        "a look back at the highlights of the past twelve months"
+      ],
+      [
+        "landmark",
+        "a building that is easy to recognise and important to a place"
+      ]
+    ]
+  },
+  {
+    "title": "Old Singapore cinema becomes a 'library-plex'",
+    "link": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex/",
+    "source": "Dezeen",
+    "date": "2026-12-26",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "Scott Brownrigg turned a former cinema inside a Singapore shopping mall into the Ang Mo Kio Library, organised around a spiralling tower of books. The designers wanted a lively lifestyle destination rather than a silent, uniform library.",
+    "terms": [
+      [
+        "adaptive reuse",
+        "giving an old building a new purpose"
+      ],
+      [
+        "destination",
+        "a place people make a special trip to visit"
+      ]
+    ]
+  },
+  {
+    "title": "Garage becomes a light-filled artist's studio",
+    "link": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+    "source": "Dezeen",
+    "date": "2026-12-26",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "Edward McCann Architects converted a 1980s garage into a bright studio for an artist.",
+    "terms": [
+      [
+        "translucent",
+        "letting light through without being fully clear"
+      ],
+      [
+        "conversion",
+        "changing a building from one use to another"
+      ]
+    ]
+  },
+  {
     "title": "Dezeen picks the best hotels of 2026",
     "link": "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
     "source": "Dezeen",
@@ -124,6 +250,24 @@
       ]
     ],
     "added": "2026-12-25T05:53:50Z"
+  },
+  {
+    "title": "Art-filled interiors for NoMad Singapore hotel",
+    "link": "https://www.dezeen.com/2026/12/24/nomad-singapore-art-filled-interiors/",
+    "source": "Dezeen",
+    "date": "2026-12-24",
+    "added": "2026-12-28T06:04:03Z",
+    "summary": "The NoMad hotel in Singapore has opened with interiors full of art, aimed at lifestyle-focused travellers.",
+    "terms": [
+      [
+        "hospitality design",
+        "designing hotels, restaurants and bars"
+      ],
+      [
+        "curated",
+        "carefully chosen and arranged"
+      ]
+    ]
   },
   {
     "title": "When creative tools start thinking with us",
@@ -932,150 +1076,6 @@
       [
         "agency",
         "the ability to make your own choices"
-      ]
-    ]
-  },
-  {
-    "title": "Euro banknotes get their first major redesign",
-    "link": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
-    "source": "Dezeen",
-    "date": "2026-12-15",
-    "added": "2026-12-16T05:53:12Z",
-    "summary": "The European Central Bank has unveiled redesigned euro banknotes by German studio Atelier Goppel-Toperngpong. Each note pairs a European institutional building with a native bird and its watery habitat.",
-    "terms": [
-      [
-        "banknote",
-        "a piece of paper money issued by a central bank"
-      ],
-      [
-        "motif",
-        "a repeated image or theme in a design"
-      ]
-    ]
-  },
-  {
-    "title": "UX Collective: AI prompts repeat the command-line problem",
-    "link": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f",
-    "source": "UX Collective",
-    "date": "2026-12-15",
-    "added": "2026-12-16T05:53:12Z",
-    "summary": "Kai Wong argues that AI prompt boxes suffer from the same discoverability problem as the old command line, because users often don't know what an AI feature can do. He points to a survey suggesting many companies see low uptake of their new AI features.",
-    "terms": [
-      [
-        "discoverability",
-        "how easily users can find out what a product can do"
-      ],
-      [
-        "uptake",
-        "the rate at which people start using something new"
-      ]
-    ]
-  },
-  {
-    "title": "Everything that hasn't changed",
-    "link": "https://lethain.com/everything-that-hasnt-changed/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-15T05:52:56Z",
-    "summary": "A piece about what has stayed the same, featured on Sidebar's list of design links.",
-    "terms": [
-      [
-        "constant",
-        "something that does not change"
-      ],
-      [
-        "curated",
-        "carefully selected by a person"
-      ]
-    ]
-  },
-  {
-    "title": "Visualizing code helps a lot",
-    "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-15T05:52:56Z",
-    "summary": "A blog post arguing that visualizing code is very helpful, as its title says.",
-    "terms": [
-      [
-        "visualize",
-        "to show information as a picture or diagram"
-      ],
-      [
-        "codebase",
-        "all the source code of a software project"
-      ]
-    ]
-  },
-  {
-    "title": "An AI design process",
-    "link": "https://vanjek.co/bits/design-process",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-15T05:52:56Z",
-    "summary": "A short post about a design process that uses AI, shared on Sidebar.",
-    "terms": [
-      [
-        "process",
-        "a series of steps to reach a result"
-      ],
-      [
-        "workflow",
-        "the order in which work gets done"
-      ]
-    ]
-  },
-  {
-    "title": "It's Nice That's 50 most-read stories",
-    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226",
-    "source": "It's Nice That",
-    "date": "2026-12-14",
-    "added": "2026-12-18T05:58:16Z",
-    "summary": "A list of the site's 50 most-read articles of 2026; the top piece argued that the creative agency model is dead, and others covered KFC's rebrand and Tinder's redesign.",
-    "terms": [
-      [
-        "rebrand",
-        "a change to a company's name, logo or visual style"
-      ],
-      [
-        "agency model",
-        "the traditional way creative agencies are organised and paid"
-      ]
-    ]
-  },
-  {
-    "title": "The year's 25 best branding projects",
-    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
-    "source": "It's Nice That",
-    "date": "2026-12-14",
-    "added": "2026-12-17T05:52:53Z",
-    "summary": "It's Nice That picks its top 25 branding projects of 2026 as part of its review of the year.",
-    "terms": [
-      [
-        "branding",
-        "creating the name, look and personality of a company or product"
-      ],
-      [
-        "visual identity",
-        "the logo, colours and type that make a brand recognisable"
-      ]
-    ]
-  },
-  {
-    "title": "The year's 25 best photography projects",
-    "link": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226",
-    "source": "It's Nice That",
-    "date": "2026-12-14",
-    "added": "2026-12-17T05:52:53Z",
-    "summary": "It's Nice That picks its top 25 photography projects of 2026 as part of its review of the year.",
-    "terms": [
-      [
-        "review of the year",
-        "a look back at the highlights of the past twelve months"
-      ],
-      [
-        "body of work",
-        "all the pieces an artist has made, seen as a whole"
       ]
     ]
   }
