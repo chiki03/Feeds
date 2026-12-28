@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-28",
+    "added": "2026-12-28T05:44:20Z",
+    "title": "28 déc. : Serbie, frappes sur Kiev, OSCE",
+    "lede": "Un candidat soutenu par les étudiants remporte la présidentielle serbe, la Russie frappe Kiev en plein jour et Ignazio Cassis annonce un accord sur les prochaines présidences de l'OSCE.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "En Serbie, la Liste étudiante revendique la victoire à l'élection présidentielle : son candidat, le professeur Radomir Saicic, a été élu président.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident"
+          },
+          {
+            "text": "La Russie a frappé Kiev en plein jour avec des missiles ; au moins une personne a été tuée.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade"
+          },
+          {
+            "text": "Selon France 24, les frappes russes ont fait au moins 12 morts en Ukraine, tandis que des pays voisins signalent des violations de leur espace aérien.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Le BHV, grand magasin emblématique de Paris, a fermé ses portes pour de bon : « C'est une page qui se tourne ».",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon"
+          },
+          {
+            "text": "Le Premier ministre Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261227-lecornu-en-guyane-le-31-d%C3%A9cembre-aupr%C3%A8s-des-militaires-qui-luttent-contre-l-orpaillage-ill%C3%A9gal"
+          },
+          {
+            "text": "La maison du général de Gaulle à Colombey-les-Deux-Églises a été classée monument historique, avec l'accord des héritiers.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/france/20261227-la-maison-de-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique-avec-l-accord-des-h%C3%A9ritiers"
+          },
+          {
+            "text": "En Meurthe-et-Moselle, une vaste opération de vidange d'un canal a été lancée pour retrouver une adolescente disparue.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261227-vaste-op%C3%A9ration-de-vidange-d-un-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Ignazio Cassis annonce un accord sur la présidence de l'OSCE : elle reviendra successivement à la Norvège, à l'Azerbaïdjan, à l'Autriche et à l'Arménie.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Accords entre la Suisse et l'UE : les sections romandes du PLR entrent en fronde.",
+            "source": "RTS",
+            "link": "https://rts.ch/info/suisse/2026/article/accords-suisse-ue-fronde-des-sections-romandes-du-plr-29459876.html"
+          },
+          {
+            "text": "À Crans-Montana, le réveillon s'annonce chargé d'émotion, un an après l'incendie du bar « Le Constellation ».",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Face aux cyberattaques dopées à l'intelligence artificielle, le canton de Vaud renforce sa sécurité numérique et parle de « changement de paradigme ».",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Un skieur-alpiniste de 33 ans est mort dans une avalanche à Evionnaz (VS) ; son compagnon de 18 ans a été blessé.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "Donald Trump ne signera pas la loi américaine restreignant l'exportation de puces, mais la laissera entrer en vigueur.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine"
+          },
+          {
+            "text": "Les prix des logements baissent dans le monde ; l'Italie évolue à contre-courant du reste de l'UE.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/27/les-prix-des-logements-chutent-dans-le-monde-litalie-a-contre-courant-de-lue"
+          },
+          {
+            "text": "Le rapport annuel sur les communes fribourgeoises constate une dégradation continue de leurs finances, alors que les communes jurassiennes affichent des résultats globalement positifs.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Le SonntagsBlick publie sa dernière édition après 57 ans ; l'éditeur Ringier lancera un titre du samedi le 9 janvier.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "revendiquer la victoire",
+        "affirmer publiquement avoir gagné une élection"
+      ],
+      [
+        "l'orpaillage illégal",
+        "l'extraction clandestine d'or dans les rivières ou les sols"
+      ],
+      [
+        "classer monument historique",
+        "protéger officiellement un bâtiment pour sa valeur historique"
+      ],
+      [
+        "entrer en fronde",
+        "se révolter contre la ligne de son propre camp"
+      ],
+      [
+        "entrer en vigueur",
+        "commencer à s'appliquer, pour une loi ou une règle"
+      ],
+      [
+        "un réveillon",
+        "le repas de fête du soir de Noël ou du 31 décembre"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-27",
     "added": "2026-12-27T05:54:17Z",
     "title": "27 déc. : Kiev frappée, Pologne, Teddy Riner",
