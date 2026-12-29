@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-29",
+    "added": "2026-12-29T05:43:44Z",
+    "title": "29 déc. : frappes sur Cuba, missile en Finlande, Lausanne",
+    "lede": "Les frappes américaines sur Cuba suscitent des condamnations et des manifestations jusqu'à Genève, Vladimir Poutine reconnaît la responsabilité d'un missile tombé dans l'espace aérien finlandais et la Ville de Lausanne est visée par une cyberattaque.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Après les frappes américaines sur Cuba, l'Union européenne appelle Donald Trump à la retenue ; selon Euronews, les condamnations internationales se multiplient.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/28/frappes-americaines-sur-cuba-lue-appelle-trump-a-la-retenue"
+          },
+          {
+            "text": "Les frappes ordonnées par Donald Trump sont condamnées à travers le monde, avec de nombreux appels au dialogue ; le Conseil de sécurité de l'ONU doit tenir une réunion d'urgence.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne"
+          },
+          {
+            "text": "Selon le président finlandais, Vladimir Poutine a reconnu sa « responsabilité » pour un missile russe entré dans l'espace aérien de la Finlande, en invoquant une défaillance technique.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+          },
+          {
+            "text": "Des frappes russes ont fait au moins quatre morts en Ukraine et privé Kiev d'électricité, à l'approche d'une trêve prévue pour les fêtes.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+          },
+          {
+            "text": "En visite à Moscou, le Premier ministre slovaque dénonce les sanctions de l'UE contre la Russie.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/28/a-moscou-le-premier-ministre-slovaque-denonce-les-sanctions-de-lue-contre-la-russie"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "À propos de Cuba, Donald Trump s'en prend à Emmanuel Macron et lui conseille de « se concentrer » sur la France.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/28/cuba-trump-attaque-macron-et-lui-conseille-de-se-concentrer-sur-la-france"
+          },
+          {
+            "text": "Un an après le drame de Crans-Montana, les contrôles de sécurité incendie sont renforcés dans les lieux de nuit en France.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/28/france-un-an-apres-crans-montana-les-controles-de-securite-incendie-renforces-dans-les-lie"
+          },
+          {
+            "text": "Disparition de Joy Valentin : le corps de la jeune fille a été retrouvé ; la thèse de l'accident est privilégiée.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261228-disparition-de-joy-valentin-un-corps-a-%C3%A9t%C3%A9-retrouv%C3%A9"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Entre 100 et 150 personnes ont manifesté à Genève en soutien à Cuba, après les frappes américaines ; des rassemblements ont aussi eu lieu dans d'autres villes européennes.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "La Ville de Lausanne a été visée par une attaque informatique ; des mesures d'urgence sont en place, mais les conséquences restent floues.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Les feux d'artifice resteront autorisés à Nouvel An malgré une récente votation, la mise en œuvre disposant d'un délai de deux ans.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Environ 500 personnes sont attendues le 1er janvier à Grône pour une cérémonie en mémoire des victimes de l'incendie du bar de Crans-Montana.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "La Bourse de Paris, d'abord attentiste après les frappes à Cuba, a terminé la séance en légère hausse.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261228-la-bourse-de-paris-termine-en-l%C3%A9g%C3%A8re-hausse"
+          },
+          {
+            "text": "UBS veut rembourser par anticipation, le 14 janvier 2027, un emprunt de 1,25 milliard d'euros émis par Credit Suisse et arrivant à échéance en 2028.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Le directeur de Swisscom fait état d'une explosion des cyberattaques depuis fin septembre ; par ailleurs, l'opérateur salue un arrêt du Tribunal fédéral obligeant Swiss4net à ouvrir son réseau de fibre optique à la concurrence.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Selon Euronews, les élections et les batailles budgétaires de 2027 pourraient ébranler les marchés, notamment la course très ouverte pour succéder à Emmanuel Macron.",
+            "source": "Euronews",
+            "link": "https://fr.euronews.com/2026/12/28/les-elections-et-batailles-budgetaires-de-2027-pourraient-ebranler-les-marches"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "appeler à la retenue",
+        "demander à quelqu'un de modérer ses actions, d'éviter l'escalade"
+      ],
+      [
+        "une frappe de précision",
+        "une attaque militaire ciblée sur un objectif précis"
+      ],
+      [
+        "l'espace aérien",
+        "la partie du ciel située au-dessus du territoire d'un État"
+      ],
+      [
+        "une riposte",
+        "une réponse, souvent militaire, à une attaque"
+      ],
+      [
+        "rembourser par anticipation",
+        "rendre l'argent emprunté avant la date prévue"
+      ],
+      [
+        "être attentiste",
+        "attendre de voir comment la situation évolue avant d'agir"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-28",
     "added": "2026-12-28T05:44:20Z",
     "title": "28 déc. : Serbie, frappes sur Kiev, OSCE",
@@ -2404,140 +2538,6 @@
       [
         "une césure",
         "une rupture nette entre deux périodes"
-      ]
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "added": "2026-12-08T05:43:44Z",
-    "title": "8 déc. : aide à l'Ukraine, Conseil fédéral, Bolloré",
-    "lede": "Donald Trump menace de réduire l'aide à l'Ukraine en cas de « shutdown », la course au Conseil fédéral perd un candidat UDC et la campagne présidentielle française s'invite sur le terrain de la presse.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Donald Trump menace de réduire l'aide à l'Ukraine si l'administration américaine se retrouve en « shutdown ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine"
-          },
-          {
-            "text": "Volodymyr Zelensky affirme que « la position de la Russie n'a jamais été aussi faible depuis des années ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261207-ukraine-la-position-de-la-russie-n-a-jamais-%C3%A9t%C3%A9-aussi-faible-depuis-des-ann%C3%A9es-dit-zelensky"
-          },
-          {
-            "text": "Le président ukrainien appelle les États-Unis à faire pression sur la Russie, tandis que Donald Trump menace de nouvelles coupes dans le financement.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261208-ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
-          },
-          {
-            "text": "Invitée de Giorgia Meloni, Marine Le Pen critique une UE « technocratique » et défend une « Renaissance » de l'Europe.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/06/invitee-de-giorgia-meloni-marine-le-pen-etrille-lue-technocratique-et-defend-une-renaissan"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Présidentielle : huit candidats à l'Élysée ont été interrogés sur leur rapport à la presse et la liberté d'informer ; Marine Le Pen et Jean-Luc Mélenchon revendiquent le droit de critiquer les médias.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261207-pr%C3%A9sidentielle-le-pen-et-m%C3%A9lenchon-revendiquent-le-droit-%C3%A0-la-critique-dans-un-oral-sur-la-presse"
-          },
-          {
-            "text": "Affaire Deranque : la pression monte sur le député Raphaël Arnault, tandis que La France insoumise fait bloc derrière lui.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261207-affaire-deranque-la-pression-monte-sur-rapha%C3%ABl-arnault-lfi-fait-bloc"
-          },
-          {
-            "text": "Le gouvernement annonce des places supplémentaires et des mesures pour les boursiers ; la Fage souhaite la fin de la mobilisation étudiante, l'Unef et l'Union étudiante veulent continuer.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261207-places-suppl%C3%A9mentaires-boursiers-les-annonces-de-lecornu-pour-les-lyc%C3%A9ens-et-%C3%A9tudiants"
-          },
-          {
-            "text": "L'homme d'affaires Vincent Bolloré a été giflé en entrant au tribunal, où s'ouvrait son procès.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Conseil fédéral : l'UDC valaisan Michael Graber retire sa candidature à la succession de Guy Parmelin, en invoquant la protection de sa sphère privée.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/suisse/2026/article/conseil-federal-michael-graber-retire-sa-candidature-29438853.html"
-          },
-          {
-            "text": "Guy Parmelin se dit déçu que la liste de l'UDC ne compte aucun candidat romand.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "Depuis Genève, l'ONU et ses partenaires demandent 37 milliards de dollars pour venir en aide à 148 millions de personnes en 2027.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          },
-          {
-            "text": "La Confédération a reçu jusqu'ici douze signalements de cyberattaques utilisant l'intelligence artificielle contre des infrastructures critiques.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "L'Union européenne encourage les fusions afin de faire de ses entreprises des « champions mondiaux ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261207-l-ue-encourage-les-fusions-pour-faire-de-ses-entreprises-des-champions-mondiaux"
-          },
-          {
-            "text": "Pour la CFDT, la retraite par capitalisation n'est « pas un tabou », mais « pas la baguette magique ».",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261207-la-retraite-par-capitalisation-pas-un-tabou-mais-pas-la-baguette-magique-pour-la-cfdt"
-          },
-          {
-            "text": "Le laboratoire danois Novo lancera sa pilule amaigrissante Wegovy au Danemark le 21 décembre.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/07/novo-lance-sa-pilule-amaigrissante-wegovy-au-danemark-le-21-decembre"
-          },
-          {
-            "text": "Droits TV de la Ligue 1 : beIN Sports et Disney+ font monter les enchères et les négociations se poursuivent.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261207-droits-tv-de-la-l1-bein-sports-et-disney-font-monter-les-ench%C3%A8res-les-n%C3%A9gociations-se-poursuivent"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "un « shutdown »",
-        "la paralysie partielle de l'administration américaine faute de budget voté"
-      ],
-      [
-        "faire bloc",
-        "se rassembler pour défendre quelqu'un ou une position commune"
-      ],
-      [
-        "se retirer d'une course",
-        "renoncer à être candidat à une élection"
-      ],
-      [
-        "la retraite par capitalisation",
-        "un système où chacun épargne et place de l'argent pour financer sa propre retraite"
-      ],
-      [
-        "un appel humanitaire",
-        "une demande de fonds lancée pour aider des populations en détresse"
-      ],
-      [
-        "une fusion",
-        "le regroupement de deux entreprises en une seule"
       ]
     ]
   }
