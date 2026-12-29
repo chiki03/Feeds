@@ -36,6 +36,78 @@
     ]
   },
   {
+    "title": "A friendly AI robot built for workplaces",
+    "link": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
+    "source": "Dezeen",
+    "date": "2026-12-28",
+    "summary": "London studio Heirloom and start-up Verne Robotics designed Ardan, a general-purpose workplace robot meant to feel friendlier than humanoid machines. It lifts, sorts and packs, and staff can train it themselves.",
+    "terms": [
+      [
+        "general-purpose",
+        "able to do many different kinds of tasks rather than one"
+      ],
+      [
+        "approachable",
+        "easy and unthreatening to be near or deal with"
+      ]
+    ],
+    "added": "2026-12-29T05:53:38Z"
+  },
+  {
+    "title": "A metal Quebec chalet shaped by memory",
+    "link": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage",
+    "source": "Dezeen",
+    "date": "2026-12-28",
+    "summary": "Interior design studio Pavillon created a small trapezoid-shaped chalet in Quebec, inspired by a co-founder's memories of a 1970s family cottage lost to fire. It is clad in silver corrugated metal.",
+    "terms": [
+      [
+        "corrugated",
+        "shaped into parallel ridges and grooves for strength"
+      ],
+      [
+        "trapezoidal",
+        "shaped like a four-sided figure with only two parallel sides"
+      ]
+    ],
+    "added": "2026-12-29T05:53:38Z"
+  },
+  {
+    "title": "Folding shutters refresh a Cotswolds coach house",
+    "link": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp",
+    "source": "Dezeen",
+    "date": "2026-12-28",
+    "summary": "Studio Stamp renovated a listed former stable in the Cotswolds, keeping its upside-down layout with bedrooms below and living space above. New folding timber shutters and a bridge to the garden update it for its retired owners.",
+    "terms": [
+      [
+        "listed building",
+        "a building legally protected for its historic value"
+      ],
+      [
+        "upside-down layout",
+        "a home plan with bedrooms downstairs and living rooms upstairs"
+      ]
+    ],
+    "added": "2026-12-29T05:53:38Z"
+  },
+  {
+    "title": "The clever design of Japanese New Year food",
+    "link": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150",
+    "source": "UX Collective",
+    "date": "2026-12-28",
+    "summary": "A designer praises osechi, the traditional Japanese New Year meal, as smart design: its dishes keep for days so people can rest over the holiday. The piece links this to questioning habits in problem solving.",
+    "terms": [
+      [
+        "shelf life",
+        "how long food stays good to eat"
+      ],
+      [
+        "root cause",
+        "the deepest underlying reason a problem happens"
+      ]
+    ],
+    "added": "2026-12-29T05:53:38Z"
+  },
+  {
     "title": "Bank card that works only when joined",
     "link": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
     "source": "Dezeen",
@@ -1004,78 +1076,6 @@
       [
         "honeycomb structure",
         "a pattern of many small six-sided cells that is light but strong"
-      ]
-    ]
-  },
-  {
-    "title": "How to prevent drift in your design system",
-    "link": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-16T05:53:12Z",
-    "summary": "A Figma blog post, featured on Sidebar, about how to prevent drift in a design system.",
-    "terms": [
-      [
-        "drift",
-        "a slow movement away from the original standard"
-      ],
-      [
-        "design system",
-        "a shared set of components and rules for building products"
-      ]
-    ]
-  },
-  {
-    "title": "OpenType to Unicode",
-    "link": "https://microsoft.design/articles/opentype-to-unicode/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-16T05:53:12Z",
-    "summary": "A Microsoft Design article, featured on Sidebar, about the link between OpenType and Unicode.",
-    "terms": [
-      [
-        "OpenType",
-        "a widely used digital font file format"
-      ],
-      [
-        "Unicode",
-        "the global standard that gives every character a number"
-      ]
-    ]
-  },
-  {
-    "title": "The weirdest gadgets of 2026",
-    "link": "https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/",
-    "source": "Dezeen",
-    "date": "2026-12-15",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "Dezeen picks the ten strangest and wildest gadgets released this year.",
-    "terms": [
-      [
-        "gadget",
-        "a small, clever device"
-      ],
-      [
-        "quirky",
-        "odd in an interesting or charming way"
-      ]
-    ]
-  },
-  {
-    "title": "Taking control of AI in your life",
-    "link": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
-    "source": "Sidebar",
-    "date": "2026-12-15",
-    "added": "2026-12-18T05:58:16Z",
-    "summary": "A Sidebar pick by Anil Dash, titled 'You can have power over AI's presence in your life'.",
-    "terms": [
-      [
-        "presence",
-        "the fact of being there and noticeable"
-      ],
-      [
-        "agency",
-        "the ability to make your own choices"
       ]
     ]
   }

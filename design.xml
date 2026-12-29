@@ -6,7 +6,7 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 05:43:49 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 05:53:38 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>29 déc. : frappes sur Cuba, missile en Finlande, Lausanne</title>
@@ -99,6 +99,54 @@ Source: Sidebar</description>
 Key terms: archive — a collection of historical records and documents; anthology — a book that brings together pieces from different moments or authors
 
 Source: Sidebar</description>
+</item>
+<item>
+<title>A friendly AI robot built for workplaces</title>
+<link>https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>London studio Heirloom and start-up Verne Robotics designed Ardan, a general-purpose workplace robot meant to feel friendlier than humanoid machines. It lifts, sorts and packs, and staff can train it themselves.
+
+Key terms: general-purpose — able to do many different kinds of tasks rather than one; approachable — easy and unthreatening to be near or deal with
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>A metal Quebec chalet shaped by memory</title>
+<link>https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Interior design studio Pavillon created a small trapezoid-shaped chalet in Quebec, inspired by a co-founder's memories of a 1970s family cottage lost to fire. It is clad in silver corrugated metal.
+
+Key terms: corrugated — shaped into parallel ridges and grooves for strength; trapezoidal — shaped like a four-sided figure with only two parallel sides
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Folding shutters refresh a Cotswolds coach house</title>
+<link>https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Studio Stamp renovated a listed former stable in the Cotswolds, keeping its upside-down layout with bedrooms below and living space above. New folding timber shutters and a bridge to the garden update it for its retired owners.
+
+Key terms: listed building — a building legally protected for its historic value; upside-down layout — a home plan with bedrooms downstairs and living rooms upstairs
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>The clever design of Japanese New Year food</title>
+<link>https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150</link>
+<guid isPermaLink="true">https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150</guid>
+<pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>A designer praises osechi, the traditional Japanese New Year meal, as smart design: its dishes keep for days so people can rest over the holiday. The piece links this to questioning habits in problem solving.
+
+Key terms: shelf life — how long food stays good to eat; root cause — the deepest underlying reason a problem happens
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>27 déc. : Kiev frappée, Pologne, Teddy Riner</title>
@@ -1089,34 +1137,10 @@ Key terms: room divider — a movable screen used to split one space into areas;
 Source: Dezeen</description>
 </item>
 <item>
-<title>How to prevent drift in your design system</title>
-<link>https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/</link>
-<guid isPermaLink="true">https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/</guid>
-<pubDate>Wed, 16 Dec 2026 05:53:12 +0000</pubDate>
-<category>Sidebar</category>
-<description>A Figma blog post, featured on Sidebar, about how to prevent drift in a design system.
-
-Key terms: drift — a slow movement away from the original standard; design system — a shared set of components and rules for building products
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>OpenType to Unicode</title>
-<link>https://microsoft.design/articles/opentype-to-unicode/</link>
-<guid isPermaLink="true">https://microsoft.design/articles/opentype-to-unicode/</guid>
-<pubDate>Wed, 16 Dec 2026 05:53:12 +0000</pubDate>
-<category>Sidebar</category>
-<description>A Microsoft Design article, featured on Sidebar, about the link between OpenType and Unicode.
-
-Key terms: OpenType — a widely used digital font file format; Unicode — the global standard that gives every character a number
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>15 déc. : G20 et Poutine, censure rejetée, billets euro</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-15.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-15.html</guid>
-<pubDate>Tue, 15 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 05:49:37 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Au G20 de Miami, les Européens font front face à Vladimir Poutine sur l'Ukraine, le gouvernement Lecornu survit à quatre motions de censure sur le budget, et la BCE dévoile les futurs motifs des billets en euros.
 
@@ -1145,30 +1169,6 @@ SUISSE
 • Mardi, les Bourses asiatiques suivent les pertes de Wall Street, sur fond d'inquiétudes persistantes autour de l'intelligence artificielle. (France 24 (EN): https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries)
 
 Mots clés : une motion de censure — un vote des députés qui peut renverser le gouvernement ; un cessez-le-feu — l'arrêt des tirs et des combats, souvent temporaire ; faire front — s'unir pour résister ensemble à quelqu'un ou à quelque chose ; une amende — une somme d'argent à payer comme sanction ; les prestations ambulatoires — les soins médicaux donnés sans hospitalisation ; un billet de banque — une monnaie en papier émise par une banque centrale</description>
-</item>
-<item>
-<title>The weirdest gadgets of 2026</title>
-<link>https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/15/weirdest-gadgets-2026-review/</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Dezeen picks the ten strangest and wildest gadgets released this year.
-
-Key terms: gadget — a small, clever device; quirky — odd in an interesting or charming way
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Taking control of AI in your life</title>
-<link>https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/</link>
-<guid isPermaLink="true">https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/</guid>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<category>Sidebar</category>
-<description>A Sidebar pick by Anil Dash, titled 'You can have power over AI's presence in your life'.
-
-Key terms: presence — the fact of being there and noticeable; agency — the ability to make your own choices
-
-Source: Sidebar</description>
 </item>
 <item>
 <title>14 déc. : G20 de Miami, Écologistes-Mélenchon, CFF</title>
