@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-30",
+    "added": "2026-12-30T05:43:52Z",
+    "title": "30 déc. : Zaporijjia, 700 prisonniers, Julius Bär",
+    "lede": "La guerre en Ukraine reste meurtrière à l'approche de la trêve du Nouvel An, malgré l'annonce d'un nouvel échange de prisonniers, tandis qu'en Suisse les cyberattaques et le dossier Madoff de Julius Bär font l'actualité.",
+    "sections": [
+      {
+        "name": "Europe",
+        "points": [
+          {
+            "text": "Guerre en Ukraine : des frappes russes de drones et de lance-roquettes sur la ville de Zaporijjia ont fait au moins cinq morts.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts"
+          },
+          {
+            "text": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers, prévu cette semaine.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine"
+          },
+          {
+            "text": "Une attaque de missiles russes a touché Kiev quelques heures avant l'entrée en vigueur de la trêve du Nouvel An.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+          },
+          {
+            "text": "Espagne : le chef de la droite, Alberto Núñez Feijóo, est chargé de former un gouvernement.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261229-espagne-le-chef-de-la-droite-alberto-nu%C3%B1ez-feijoo-charg%C3%A9-de-former-un-gouvernement"
+          }
+        ]
+      },
+      {
+        "name": "France",
+        "points": [
+          {
+            "text": "Après les frappes américaines à Cuba, des députés de gauche appellent le gouvernement à venir s'expliquer devant le Parlement.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261229-cuba-des-d%C3%A9put%C3%A9s-de-gauche-appellent-le-gouvernement-%C3%A0-s-expliquer-devant-le-parlement"
+          },
+          {
+            "text": "Un narcotrafiquant, remis en liberté à la suite d'une erreur de juges, est en fuite.",
+            "source": "France 24",
+            "link": "https://www.france24.com/fr/info-en-continu/20261229-lib%C3%A9r%C3%A9-apr%C3%A8s-une-erreur-de-juges-un-narcotrafiquant-en-fuite"
+          },
+          {
+            "text": "Le président du grand magasin parisien BHV sera jugé pour « travail dissimulé » en septembre 2027.",
+            "source": "France 24",
+            "link": "https://france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice"
+          },
+          {
+            "text": "Rétrospective 2026 : retour en images sur la façon dont la jeunesse française a réveillé la « Gen Z » européenne.",
+            "source": "France 24",
+            "link": "https://france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026"
+          }
+        ]
+      },
+      {
+        "name": "Suisse",
+        "points": [
+          {
+            "text": "Genève : la conseillère d'État Carole-Anne Kast annonce qu'elle sera candidate à sa réélection en 2028.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Des pirates ont dérobé des données chez Datasport, prestataire de services sportifs : environ 100 000 inscriptions et les profils de plus d'un million de sportifs.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Cyberattaques : le canton de Genève renforce sa sécurité informatique pendant les fêtes ; Volg a de son côté suspendu temporairement sa vente en ligne.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/regions/geneve/2026/article/cyberattaques-geneve-renforce-sa-securite-durant-les-fetes-29458020.html"
+          },
+          {
+            "text": "Feux d'artifice : aucun changement de règles pour le Nouvel An 2027, ils pourront encore illuminer le ciel.",
+            "source": "RTS",
+            "link": "https://www.rts.ch/info/suisse/2026/article/feux-d-artifice-aucun-changement-pour-le-nouvel-an-2027-29460809.html"
+          }
+        ]
+      },
+      {
+        "name": "Économie",
+        "points": [
+          {
+            "text": "La banque Julius Bär a mis fin aux procédures liées à l'affaire Madoff ; les clients concernés pourraient récupérer une partie des fonds bloqués.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "Face aux cyberattaques, l'argent liquide reste prisé : selon un sondage, plus de 90 % des Suisses veulent conserver le cash.",
+            "source": "Swissinfo",
+            "link": "https://www.swissinfo.ch/fre/toute-l-actu-en-bref/"
+          },
+          {
+            "text": "L'économie suisse termine l'année sur une note solide, mais des défis l'attendent en 2027.",
+            "source": "Swissinfo (EN)",
+            "link": "https://www.swissinfo.ch/eng/swiss-economy/swiss-economy-ends-year-on-strong-note-but-challenges-loom-in-2027/92565514"
+          },
+          {
+            "text": "Les Bourses asiatiques évoluent sans direction claire, les investisseurs pesant les perspectives de l'IA, la situation à Cuba et la Réserve fédérale américaine.",
+            "source": "France 24 (EN)",
+            "link": "https://www.france24.com/en/live-news/20261230-asian-stocks-mixed-as-traders-weigh-ai-outlook-cuba-and-fed"
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "un échange de prisonniers",
+        "la libération réciproque de captifs entre deux camps en guerre"
+      ],
+      [
+        "former un gouvernement",
+        "choisir les ministres et réunir une majorité pour gouverner"
+      ],
+      [
+        "le travail dissimulé",
+        "l'emploi de personnes sans les déclarer aux autorités"
+      ],
+      [
+        "un maliciel",
+        "un logiciel malveillant (en Suisse et au Québec)"
+      ],
+      [
+        "une fuite de données",
+        "la divulgation ou le vol d'informations confidentielles"
+      ],
+      [
+        "une trêve",
+        "un arrêt temporaire des combats"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-29",
     "added": "2026-12-29T05:43:44Z",
     "title": "29 déc. : frappes sur Cuba, missile en Finlande, Lausanne",
@@ -2404,140 +2538,6 @@
       [
         "une restructuration",
         "une réorganisation d'une entreprise, souvent accompagnée de suppressions de postes"
-      ]
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "added": "2026-12-09T05:43:35Z",
-    "title": "9 déc. : AfD au pouvoir, 49.3 sur la Sécu, Chiesa",
-    "lede": "L'extrême droite prend la tête d'un Land allemand pour la première fois depuis la guerre, Sébastien Lecornu recourt au 49.3 pour le budget de la Sécurité sociale et la course au Conseil fédéral accueille Marco Chiesa.",
-    "sections": [
-      {
-        "name": "Europe",
-        "points": [
-          {
-            "text": "Allemagne : avec l'élection d'Ulrich Siegmund en Saxe-Anhalt, l'AfD prend la tête d'un Land. Le chancelier Friedrich Merz parle d'« une césure profonde », tandis que des milliers d'opposants défilent à Magdebourg.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/europe/20261208-en-direct-allemagne-milliers-opposants-afd-d%C3%A9filent-magdebourg-apr%C3%A8s-%C3%A9lection-ulrich-siegmund-saxe-anhalt"
-          },
-          {
-            "text": "Guerre en Ukraine : des pays européens promettent 100 millions d'euros pour la protection civile ukrainienne, alors que Donald Trump menace de réduire l'aide américaine.",
-            "source": "France 24",
-            "link": "https://france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine"
-          },
-          {
-            "text": "Une frappe russe a fait au moins trois morts et 13 blessés dans le centre de l'Ukraine.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/08/frappe-russe-au-moins-trois-morts-et-13-blesses-dans-le-centre-de-lukraine"
-          },
-          {
-            "text": "Royaume-Uni : les moins de 16 ans seront bannis des réseaux sociaux à partir du 26 mai 2027.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/08/royaume-uni-les-moins-de-16-ans-bannis-des-reseaux-sociaux-a-partir-du-26-mai-2027"
-          }
-        ]
-      },
-      {
-        "name": "France",
-        "points": [
-          {
-            "text": "Budget de la Sécurité sociale : le Premier ministre Sébastien Lecornu engage la responsabilité du gouvernement avec l'article 49.3 ; l'opposition de gauche dépose des motions de censure.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale"
-          },
-          {
-            "text": "Emmanuel Macron donne le coup d'envoi du nouveau programme nucléaire français, dont il veut faire l'un des grands héritages de sa présidence.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261208-macron-va-donner-le-coup-d-envoi-du-nouveau-programme-nucl%C3%A9aire-en-france"
-          },
-          {
-            "text": "Agriculture : le congrès de la Coordination rurale prend des allures d'épreuve du feu pour ce syndicat, hésitant sur l'opportunité de se mobiliser.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/info-en-continu/20261208-un-congr%C3%A8s-sous-forme-d-%C3%A9preuve-du-feu-pour-la-coordination-rurale-h%C3%A9sitante-sur-la-mobilisation"
-          }
-        ]
-      },
-      {
-        "name": "Suisse",
-        "points": [
-          {
-            "text": "Élection au Conseil fédéral : l'ancien président de l'UDC Marco Chiesa rejoint le ticket du parti pour la succession de Guy Parmelin.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29439601.html"
-          },
-          {
-            "text": "Budget 2027 de la Confédération : le Conseil national a rejeté le projet par 113 voix contre 65.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/suisse/2026/article/budget-2027-le-national-rejette-le-projet-a-113-voix-contre-65-29436823.html"
-          },
-          {
-            "text": "De son côté, le Conseil des États a approuvé le budget 2027.",
-            "source": "Swissinfo",
-            "link": "https://www.swissinfo.ch/fre/le-conseil-des-etats-approuve-le-budget-2027/92505067"
-          },
-          {
-            "text": "Relations avec l'UE : le Conseil des États a rejeté l'accord sur l'électricité, tandis que le Parlement s'oriente vers un référendum à la double majorité pour l'ensemble des nouveaux accords.",
-            "source": "RTS",
-            "link": "https://www.rts.ch/info/suisse/2026/minute-par-minute/29432632.html"
-          }
-        ]
-      },
-      {
-        "name": "Économie",
-        "points": [
-          {
-            "text": "Nucléaire : la France a obtenu de la Commission européenne le feu vert au financement de son programme de réacteurs EPR2.",
-            "source": "France 24",
-            "link": "https://www.france24.com/fr/france/20261208-co%C3%BBt-financement-prix-ce-que-contient-nouveau-programme-nucl%C3%A9aire-epr2-france"
-          },
-          {
-            "text": "L'Union européenne soumet les services cloud d'Amazon et de Microsoft aux règles du règlement sur les marchés numériques (DMA).",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/08/ue-soumet-les-clouds-damazon-et-microsoft-aux-regles-du-dma"
-          },
-          {
-            "text": "Le géant alimentaire suisse Nestlé a peut-être été victime d'une cyberattaque.",
-            "source": "Swissinfo (EN)",
-            "link": "https://www.swissinfo.ch/eng/agribusiness/nestl%C3%A9-may-have-been-the-victim-of-a-cyberattack/92505123"
-          },
-          {
-            "text": "Le gouvernement allemand repousse sa réforme des retraites, très attendue.",
-            "source": "France 24 (EN)",
-            "link": "https://www.france24.com/en/live-news/20261208-german-government-delays-long-awaited-pension-reform"
-          },
-          {
-            "text": "Tourisme : l'Europe a enregistré près de 650 millions d'arrivées internationales de janvier à septembre 2026, soit une hausse de 3 %.",
-            "source": "Euronews",
-            "link": "https://fr.euronews.com/2026/12/08/europe-enregistre-pres-de-650-millions-darrivees-internationales-3-de-janvier-a-septembre"
-          }
-        ]
-      }
-    ],
-    "terms": [
-      [
-        "un Land",
-        "un des seize États fédérés qui composent l'Allemagne"
-      ],
-      [
-        "engager le 49.3",
-        "faire adopter un texte sans vote à l'Assemblée, sauf si une motion de censure renverse le gouvernement"
-      ],
-      [
-        "une motion de censure",
-        "un texte par lequel les députés peuvent faire tomber le gouvernement"
-      ],
-      [
-        "un ticket",
-        "la liste des candidats officiels qu'un parti présente pour une élection"
-      ],
-      [
-        "la double majorité",
-        "l'exigence d'obtenir à la fois la majorité du peuple et celle des cantons"
-      ],
-      [
-        "une césure",
-        "une rupture nette entre deux périodes"
       ]
     ]
   }
