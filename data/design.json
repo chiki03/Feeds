@@ -1,5 +1,59 @@
 [
   {
+    "title": "Insect-made resin shaped into collectible lights",
+    "link": "https://www.dezeen.com/2026/12/29/made-by-insects-ori-orisun-merhav/",
+    "source": "Dezeen",
+    "date": "2026-12-29",
+    "added": "2026-12-30T05:53:49Z",
+    "summary": "Designer Ori Orisun Merhav's studio Made By Insects turns lac, a resin produced by insects and related to shellac, into blown, sculpted and 3D-printed lamps and objects.",
+    "terms": [
+      [
+        "biomaterial",
+        "a material made by or from living things"
+      ],
+      [
+        "collectible design",
+        "pieces made in small numbers and bought like art"
+      ]
+    ]
+  },
+  {
+    "title": "Net-zero artist campus in coastal Maine",
+    "link": "https://www.dezeen.com/2026/12/29/baird-architects-ellis-beauregard-foundation-maine/",
+    "source": "Dezeen",
+    "date": "2026-12-29",
+    "added": "2026-12-30T05:53:49Z",
+    "summary": "Baird Architects designed two buildings around a courtyard for the Ellis-Beauregard Foundation, with live-work studios, green roofs and solar panels meant to produce more energy than the campus uses.",
+    "terms": [
+      [
+        "net-zero",
+        "producing as much energy as it uses"
+      ],
+      [
+        "live-work studio",
+        "a space where an artist both lives and works"
+      ]
+    ]
+  },
+  {
+    "title": "Oak extension joins old French farmhouse",
+    "link": "https://www.dezeen.com/2026/12/29/france-farmhouse-renovation-dusapin-associes-architectes",
+    "source": "Dezeen",
+    "date": "2026-12-29",
+    "added": "2026-12-30T05:53:49Z",
+    "summary": "Dusapin & Associés Architectes renovated a 1930 stone farmhouse south of Paris by inserting an oak volume between two barns, adding a bedroom, office and double-height living room with a mezzanine.",
+    "terms": [
+      [
+        "mezzanine",
+        "a partial floor built between two main floors"
+      ],
+      [
+        "double-height",
+        "a room twice as tall as a normal storey"
+      ]
+    ]
+  },
+  {
     "title": "A MacBook that senses colour via its screen",
     "link": "https://a90.com/nocamera",
     "source": "Sidebar",
@@ -32,6 +86,24 @@
       [
         "anthology",
         "a book that brings together pieces from different moments or authors"
+      ]
+    ]
+  },
+  {
+    "title": "Dezeen's top 10 UK projects of 2026",
+    "link": "https://www.dezeen.com/2026/12/28/top-uk-architecture-projects-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-28",
+    "added": "2026-12-30T05:53:49Z",
+    "summary": "A year-end list of the ten best UK architecture projects completed in 2026, from a Victorian boathouse in Scotland to a brick market pavilion in London.",
+    "terms": [
+      [
+        "year in review",
+        "a look back at the highlights of the past year"
+      ],
+      [
+        "pavilion",
+        "a small, often open building in a public space"
       ]
     ]
   },
@@ -1004,78 +1076,6 @@
       [
         "round-up",
         "a collection of the best examples of something"
-      ]
-    ]
-  },
-  {
-    "title": "Why you need a design factory",
-    "link": "https://josefrichter.design/blog/design-factories",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-17T05:52:53Z",
-    "summary": "A post arguing that designers, too, need a 'design factory', shared on Sidebar.",
-    "terms": [
-      [
-        "workflow",
-        "the series of steps used to get a piece of work done"
-      ],
-      [
-        "scale",
-        "to grow output without a matching growth in effort"
-      ]
-    ]
-  },
-  {
-    "title": "The 'can't they just' accessibility conundrum",
-    "link": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-17T05:52:53Z",
-    "summary": "An accessibility article on the 'can't they just' conundrum, shared on Sidebar.",
-    "terms": [
-      [
-        "accessibility",
-        "designing so people with disabilities can use something"
-      ],
-      [
-        "conundrum",
-        "a confusing and difficult problem"
-      ]
-    ]
-  },
-  {
-    "title": "Asko's laundry unit in under one square metre",
-    "link": "https://www.dezeen.com/2026/12/16/asko-scandinavian-laundry-care/",
-    "source": "Dezeen",
-    "date": "2026-12-16",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "Appliance brand Asko has packed washing, drying, ironing and clothes storage into a unit taking up about 0.76 square metres.",
-    "terms": [
-      [
-        "footprint",
-        "the floor area an object takes up"
-      ],
-      [
-        "appliance",
-        "a machine used at home, like a washer"
-      ]
-    ]
-  },
-  {
-    "title": "Molo's flexible Soft collection on Showroom",
-    "link": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting",
-    "source": "Dezeen",
-    "date": "2026-12-16",
-    "added": "2026-12-17T05:52:53Z",
-    "summary": "Molo has listed five products from its Soft collection, including room dividers, seating and a light, all built from a flexible honeycomb structure.",
-    "terms": [
-      [
-        "room divider",
-        "a movable screen used to split one space into areas"
-      ],
-      [
-        "honeycomb structure",
-        "a pattern of many small six-sided cells that is light but strong"
       ]
     ]
   }
