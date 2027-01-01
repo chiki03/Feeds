@@ -6,13 +6,13 @@
 <atom:link href="https://chiki03.github.io/Feeds/design.xml" rel="self" type="application/rss+xml"/>
 <description>Kikichou's morning read: le point du jour en français, then design picks in English.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 05:43:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 05:53:44 +0000</lastBuildDate>
 <ttl>180</ttl>
 <item>
 <title>1er janv. : trêve en Ukraine, Crans-Montana, tempête Éric</title>
 <link>https://chiki03.github.io/Feeds/actu/2027-01-01.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2027-01-01.html</guid>
-<pubDate>Fri, 01 Jan 2027 05:44:49 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 05:54:44 +0000</pubDate>
 <category>Le point du jour</category>
 <description>La trêve du Nouvel An entre l'Ukraine et la Russie est entrée en vigueur malgré des accusations de violations, la Suisse se souvient des victimes de Crans-Montana un an après l'incendie, et la tempête Éric perturbe la France et la Suisse.
 
@@ -43,10 +43,22 @@ SUISSE
 Mots clés : une médiation — l'intervention d'un tiers pour aider deux parties à trouver un accord ; la vigilance orange — un niveau d'alerte météo qui signale un danger important ; une commémoration — une cérémonie pour rappeler le souvenir d'un événement ou de personnes disparues ; présenter ses vœux — souhaiter une bonne année, notamment dans un discours officiel ; à titre préventif — pour éviter un problème avant qu'il ne se produise ; la Saint-Sylvestre — la soirée du 31 décembre</description>
 </item>
 <item>
+<title>A designer's year with Duolingo</title>
+<link>https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb</link>
+<guid isPermaLink="true">https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb</guid>
+<pubDate>Fri, 01 Jan 2027 05:53:44 +0000</pubDate>
+<category>UX Collective</category>
+<description>A UX designer reviews a year of using Duolingo, arguing that streaks, timed boosts and guilt-inducing mascot animations reward speed over real learning, while praising its daily-habit design.
+
+Key terms: gamification — using game elements like points and streaks in non-game products; intrinsic motivation — doing something because you enjoy it, not for rewards
+
+Source: UX Collective</description>
+</item>
+<item>
 <title>31 déc. : trêve en Ukraine, cyberattaques, budget 2027</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-31.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-31.html</guid>
-<pubDate>Thu, 31 Dec 2026 05:49:41 +0000</pubDate>
+<pubDate>Thu, 31 Dec 2026 06:01:00 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Russes et Ukrainiens échangent frappes et prisonniers avant la trêve du Nouvel An, tandis qu'une vague de cyberattaques touche l'Assemblée nationale, Genève et Lausanne.
 
@@ -75,6 +87,78 @@ SUISSE
 • La Mobilière indique que la cyberattaque du 11 décembre a eu des conséquences plus graves qu'estimé au départ. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : une trêve — un arrêt temporaire des combats ; un échange de prisonniers — la libération réciproque de soldats capturés par chaque camp ; un parrainage — la signature d'un élu nécessaire pour être candidat à l'élection présidentielle ; une terre déboisée — un terrain dont on a abattu la forêt ; le réveillon — le repas de fête de la nuit de Noël ou du 31 décembre ; une séance (boursière) — une journée de cotation à la Bourse</description>
+</item>
+<item>
+<title>Dezeen's top ten videos of 2026</title>
+<link>https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dezeen rounds up ten of the best architecture and design videos it produced this year, including interviews with Es Devlin, Lanza Atelier and Tola Ojuolape.
+
+Key terms: roundup — a collection of highlights gathered in one place; interview — a conversation in which one person asks another questions
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>A wine glass that slows your drinking</title>
+<link>https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Berlin student Toni Müller designed a wine glass and carafe that encourage slower drinking. A sphere inside the glass blocks the opening after each small sip, and the carafe nudges drinkers to alternate wine with water.
+
+Key terms: carafe — a glass container for serving wine or water; nudge — a gentle design prompt that steers behaviour
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>UNS completes a lingering-friendly bridge in Baku</title>
+<link>https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/</link>
+<guid isPermaLink="true">https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<category>Dezeen</category>
+<description>Dutch studio UNS has finished a 230-metre pedestrian bridge in Baku's White City district. Its wide deck has benches and viewpoints so people stay rather than just cross.
+
+Key terms: cable-stayed — a bridge held up by cables running straight from tall towers; pylon — a tall tower that supports a bridge or cables
+
+Source: Dezeen</description>
+</item>
+<item>
+<title>Five playful career goals for 2027</title>
+<link>https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e</link>
+<guid isPermaLink="true">https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Rita Kind-Envy suggests five tongue-in-cheek professional goals for UX writers to set for the new year.
+
+Key terms: tongue-in-cheek — said jokingly while seeming serious; liberating — giving a feeling of freedom
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Designing for agents that act for us</title>
+<link>https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15</link>
+<guid isPermaLink="true">https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Aurélie Radom starts a series on what designers should build when AI agents act on people's behalf without waiting for a tap or click.
+
+Key terms: agency — a person's ability to make their own choices; autonomy — the ability to act independently
+
+Source: UX Collective</description>
+</item>
+<item>
+<title>Why a human voice matters more now</title>
+<link>https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d</link>
+<guid isPermaLink="true">https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d</guid>
+<pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
+<category>UX Collective</category>
+<description>Dan Maccarone looks back on a year of contradictory AI predictions and argues that, as writing becomes homogenised, a distinctive human voice is increasingly valuable.
+
+Key terms: homogenised — made uniform so everything looks or sounds the same; pundit — an expert who gives opinions in the media
+
+Source: UX Collective</description>
 </item>
 <item>
 <title>30 déc. : Zaporijjia, 700 prisonniers, Julius Bär</title>
@@ -1053,34 +1137,10 @@ Key terms: premium — an extra amount paid above the usual price; risk-averse �
 Source: UX Collective</description>
 </item>
 <item>
-<title>How apps lose loyal streak users</title>
-<link>https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9</link>
-<guid isPermaLink="true">https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9</guid>
-<pubDate>Sat, 19 Dec 2026 05:57:45 +0000</pubDate>
-<category>Sidebar</category>
-<description>A UX essay, picked by Sidebar, on how streak features can end up driving away an app's most loyal users.
-
-Key terms: streak — a run of consecutive days doing something; churn — when users stop using a product
-
-Source: Sidebar</description>
-</item>
-<item>
-<title>Does accessibility cut the cost of AI?</title>
-<link>https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/</link>
-<guid isPermaLink="true">https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/</guid>
-<pubDate>Sat, 19 Dec 2026 05:57:45 +0000</pubDate>
-<category>Sidebar</category>
-<description>Accessibility expert Karl Groves asks whether accessible design can reduce the cost of running AI.
-
-Key terms: accessible design — design that people with disabilities can use; overhead — ongoing costs of running something
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>18 déc. : Zelensky contre Trump, BCE, budget genevois</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-18.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-18.html</guid>
-<pubDate>Fri, 18 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:50:42 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Reçu par les dirigeants européens à Bruxelles, Volodymyr Zelensky accuse Donald Trump de prendre le parti de la Russie, la BCE relève ses taux une dernière fois cette année, et le Grand Conseil genevois a entamé l'examen d'un budget 2027 lourdement déficitaire.
 
@@ -1111,58 +1171,10 @@ SUISSE
 Mots clés : une perquisition — une fouille d'un lieu ordonnée par la justice pour chercher des preuves ; être relaxé — être déclaré non coupable par un tribunal correctionnel ; un choc énergétique — une hausse brutale et durable du prix de l'énergie ; la péréquation — un système de redistribution financière entre collectivités riches et pauvres ; un report de charges — le transfert de dépenses d'une collectivité vers une autre ; une amende — une somme d'argent à payer comme sanction</description>
 </item>
 <item>
-<title>NN/g's most popular UX articles of 2026</title>
-<link>https://www.nngroup.com/articles/top-articles-2026/</link>
-<guid isPermaLink="true">https://www.nngroup.com/articles/top-articles-2026/</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-<category>Nielsen Norman Group</category>
-<description>Nielsen Norman Group rounds up the ten most-read UX articles it published in 2026, plus five older pieces that found a big audience this year.
-
-Key terms: roundup — a summary collecting several items in one place; readership — the people who read a publication
-
-Source: Nielsen Norman Group</description>
-</item>
-<item>
-<title>Dezeen Showroom's top products of 2026</title>
-<link>https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/</link>
-<guid isPermaLink="true">https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/</guid>
-<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
-<category>Dezeen</category>
-<description>Dezeen lists the ten most popular products featured on its Dezeen Showroom platform this year.
-
-Key terms: showroom — a space where products are displayed for buyers; year in review — a look back at the highlights of a year
-
-Source: Dezeen</description>
-</item>
-<item>
-<title>Why AI can't replace real user research</title>
-<link>https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca</link>
-<guid isPermaLink="true">https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca</guid>
-<pubDate>Fri, 18 Dec 2026 05:58:16 +0000</pubDate>
-<category>UX Collective</category>
-<description>Dan Maccarone argues that AI synthetic users and interview bots mostly echo a team's assumptions, so open-ended discovery still needs human researchers.
-
-Key terms: synthetic user — an AI-simulated person used in place of a real participant; discovery — early research to understand what people actually need
-
-Source: UX Collective</description>
-</item>
-<item>
-<title>The most interesting question right now</title>
-<link>https://michaelrbock.com/most/</link>
-<guid isPermaLink="true">https://michaelrbock.com/most/</guid>
-<pubDate>Fri, 18 Dec 2026 05:58:16 +0000</pubDate>
-<category>Sidebar</category>
-<description>A Sidebar pick titled 'The most interesting question in the world right now'.
-
-Key terms: curated — selected and organised by an expert; compelling — very interesting and hard to ignore
-
-Source: Sidebar</description>
-</item>
-<item>
 <title>17 déc. : intercepteurs, budget adopté, BCE</title>
 <link>https://chiki03.github.io/Feeds/actu/2026-12-17.html</link>
 <guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-17.html</guid>
-<pubDate>Thu, 17 Dec 2026 06:01:00 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 05:49:45 +0000</pubDate>
 <category>Le point du jour</category>
 <description>Emmanuel Macron promet des intercepteurs à l'Ukraine lors de la visite de Volodymyr Zelensky à Paris, le budget de l'État est adopté à l'Assemblée après l'échec des motions de censure, et Pablo Hernández de Cos est officiellement nommé à la tête de la BCE.
 
@@ -1191,18 +1203,6 @@ SUISSE
 • Le Premier ministre indien Narendra Modi a signé un traité de libre-échange majeur avec l'Union européenne. (France 24: https://www.france24.com/fr/vid%C3%A9o/20261216-inde-narendra-modi-signe-un-trait%C3%A9-de-libre-%C3%A9change-majeur-avec-l-union-europ%C3%A9enne)
 
 Mots clés : une motion de censure — un vote par lequel les députés peuvent renverser le gouvernement ; un intercepteur — un missile conçu pour détruire un autre missile en vol ; la double majorité — l'exigence d'une majorité du peuple et d'une majorité des cantons lors d'un vote ; une ingérence — une intervention illégitime dans les affaires d'un autre pays ; les prix de gros — les prix pratiqués entre professionnels, avant la vente au consommateur</description>
-</item>
-<item>
-<title>Using UX work as context for AI</title>
-<link>https://www.nngroup.com/videos/ux-context-design/</link>
-<guid isPermaLink="true">https://www.nngroup.com/videos/ux-context-design/</guid>
-<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
-<category>Nielsen Norman Group</category>
-<description>This NN/g video argues that as AI generates more designs, research and design outputs should become context that steers those tools. It introduces the idea of UX context design and a proposed ux.md file.
-
-Key terms: context — background information that helps someone, or a tool, understand a situation; steer — to guide something in a particular direction
-
-Source: Nielsen Norman Group</description>
 </item>
 <item>
 <title>16 déc. : Zelensky à Paris, prisonniers, BCE</title>
@@ -1373,40 +1373,6 @@ SUISSE
 • En Suisse, la hausse des loyers a ralenti en novembre : +0,2 % sur un mois et +2,2 % sur douze mois, selon Homegate.ch. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
 
 Mots clés : un cessez-le-feu — l'arrêt, souvent provisoire, des combats décidé par les belligérants ; une motion de censure — un vote des députés qui peut renverser le gouvernement s'il obtient la majorité ; le 49.3 — l'article de la Constitution qui permet d'adopter un texte sans vote, sauf si une censure est votée ; une voiture piégée — un véhicule dans lequel on a caché une bombe ; un cortège — un groupe de personnes qui défilent ensemble dans la rue ; la protection des salaires — les règles qui empêchent de payer les travailleurs en dessous des conditions locales</description>
-</item>
-<item>
-<title>11 déc. : Poutine, la BNS, les Écologistes et LFI</title>
-<link>https://chiki03.github.io/Feeds/actu/2026-12-11.html</link>
-<guid isPermaLink="true">https://chiki03.github.io/Feeds/actu/2026-12-11.html</guid>
-<pubDate>Fri, 11 Dec 2026 05:50:21 +0000</pubDate>
-<category>Le point du jour</category>
-<description>Vladimir Poutine refuse de fixer une échéance à la guerre tout en tendant la main au futur président français, la BNS garde son taux à zéro et, en France, les Écologistes se prononcent sur une coalition avec LFI.
-
-EUROPE
-• Lors de sa conférence de presse annuelle, Vladimir Poutine a refusé d'évoquer la fin de la guerre en Ukraine et a assuré que l'économie russe était stable. (Euronews: https://fr.euronews.com/2026/12/10/poutine-refuse-devoquer-la-fin-de-la-guerre-et-assure-que-leconomie-russe-est-stable)
-• Le président russe se dit favorable au rétablissement de « relations pleines et entières » avec Paris et affirme que la Russie est prête à travailler avec le prochain président français. (Euronews: https://fr.euronews.com/2026/12/10/presidentielle-2027-poutine-se-dit-favorable-au-retablissement-de-relations-pleines-et-ent)
-• Le chef de la diplomatie française appelle Pékin à aider à éviter une « escalade » dans la guerre en Ukraine. (France 24: https://www.france24.com/fr/europe/20261211-en-direct-ukraine-russie-frappes-zelensky-poutine-chine)
-• L'euro numérique est présenté comme une solution européenne pour réduire la dépendance à Visa et Mastercard. (France 24: https://www.france24.com/fr/info-en-continu/20261210-l-euro-num%C3%A9rique-une-solution-europ%C3%A9enne-pour-contrer-visa-et-mastercard)
-
-FRANCE
-• Présidentielle 2027 : les adhérents des Écologistes votent jusqu'à dimanche sur l'accord de coalition conclu avec La France insoumise. (France 24: https://www.france24.com/fr/info-en-continu/20261210-les-%C3%A9cologistes-votent-jusqu-%C3%A0-dimanche-sur-l-accord-de-coalition-avec-lfi)
-• Selon l'Insee, 343 000 personnes étaient sans domicile en France en 2025, dont près d'un tiers de mineurs. (France 24: https://france24.com/fr/info-en-continu/20261210-en-france-343-000-personnes-sans-domicile-en-2025-dont-pr%C3%A8s-d-un-tiers-de-mineurs-selon-l-insee)
-• Marine Le Pen affirme qu'elle ne parlera pas anglais si elle est élue présidente. (France 24 (EN): https://www.france24.com/en/live-news/20261210-france-s-le-pen-says-won-t-speak-english-if-president)
-• Emmanuel Macron appelle l'Europe à soutenir la start-up française Mistral AI, qu'il qualifie de « bien public européen ». (France 24: https://www.france24.com/fr/info-en-continu/20261210-macron-appelle-l-europe-%C3%A0-soutenir-mistral-ai-bien-public-europ%C3%A9en)
-
-SUISSE
-• Au lendemain de l'élection de Marco Chiesa au Conseil fédéral, la RTS revient sur les clés pour comprendre ce choix du Parlement. (RTS: https://www.rts.ch/info/suisse/2026/article/conseil-federal-comment-comprendre-l-election-de-marco-chiesa-29444480.html)
-• Genève : un bronze inédit du « Penseur » de Rodin, conservé par la même famille depuis près d'un siècle, a été vendu 6,7 millions de francs, selon la maison Piguet, qui signe là son record. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
-• Le canton de Genève a classé onze installations ferroviaires au titre du patrimoine. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
-
-ÉCONOMIE
-• La Banque nationale suisse maintient son taux directeur à zéro, mais se montre plus vigilante face à l'accélération de l'inflation. (RTS: https://www.rts.ch/info/economie/2026/article/la-bns-maintient-son-taux-directeur-a-zero-mais-accroit-sa-vigilance-envers-l-inflation-29443890.html)
-• Nestlé confirme avoir été la cible d'une cyberattaque, après que des pirates ont réclamé une rançon de 80 millions de dollars. (France 24: https://www.france24.com/fr/info-en-continu/20261210-nestl%C3%A9-confirme-avoir-%C3%A9t%C3%A9-clibl%C3%A9-par-une-cyberattaque)
-• Le groupe belge Rossel rachète Sud Ouest et devient le numéro 3 de la presse régionale française. (France 24: https://france24.com/fr/info-en-continu/20261210-rossel-rach%C3%A8te-sud-ouest-pour-former-le-num%C3%A9ro-3-de-la-presse-r%C3%A9gionale-fran%C3%A7aise)
-• Les valeurs technologiques entraînent une nouvelle chute des Bourses asiatiques, sur fond de craintes liées à l'intelligence artificielle. (France 24 (EN): https://www.france24.com/en/live-news/20261211-tech-leads-fresh-rout-across-asian-markets-as-ai-fears-grow)
-• Le groupe pharmaceutique bâlois Roche rachète la société Progentos. (Swissinfo: https://www.swissinfo.ch/fre/toute-l-actu-en-bref/)
-
-Mots clés : une coalition — une alliance entre plusieurs partis pour gouverner ou se présenter ensemble à une élection ; une personne sans domicile — quelqu'un qui n'a pas de logement personnel et dort dans la rue ou en hébergement d'urgence ; le taux directeur — le taux d'intérêt fixé par une banque centrale, qui influence le coût du crédit ; une rançon — une somme d'argent exigée en échange de la libération de personnes ou de données ; une escalade — une aggravation progressive d'un conflit ; une vente aux enchères — une vente publique où l'objet revient à celui qui offre le prix le plus élevé</description>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,131 @@
 [
   {
+    "title": "A designer's year with Duolingo",
+    "link": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb",
+    "source": "UX Collective",
+    "date": "",
+    "added": "2027-01-01T05:53:44Z",
+    "summary": "A UX designer reviews a year of using Duolingo, arguing that streaks, timed boosts and guilt-inducing mascot animations reward speed over real learning, while praising its daily-habit design.",
+    "terms": [
+      [
+        "gamification",
+        "using game elements like points and streaks in non-game products"
+      ],
+      [
+        "intrinsic motivation",
+        "doing something because you enjoy it, not for rewards"
+      ]
+    ]
+  },
+  {
+    "title": "Dezeen's top ten videos of 2026",
+    "link": "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
+    "source": "Dezeen",
+    "date": "2026-12-31",
+    "added": "2027-01-01T05:53:44Z",
+    "summary": "Dezeen rounds up ten of the best architecture and design videos it produced this year, including interviews with Es Devlin, Lanza Atelier and Tola Ojuolape.",
+    "terms": [
+      [
+        "roundup",
+        "a collection of highlights gathered in one place"
+      ],
+      [
+        "interview",
+        "a conversation in which one person asks another questions"
+      ]
+    ]
+  },
+  {
+    "title": "A wine glass that slows your drinking",
+    "link": "https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware",
+    "source": "Dezeen",
+    "date": "2026-12-31",
+    "added": "2027-01-01T05:53:44Z",
+    "summary": "Berlin student Toni Müller designed a wine glass and carafe that encourage slower drinking. A sphere inside the glass blocks the opening after each small sip, and the carafe nudges drinkers to alternate wine with water.",
+    "terms": [
+      [
+        "carafe",
+        "a glass container for serving wine or water"
+      ],
+      [
+        "nudge",
+        "a gentle design prompt that steers behaviour"
+      ]
+    ]
+  },
+  {
+    "title": "UNS completes a lingering-friendly bridge in Baku",
+    "link": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+    "source": "Dezeen",
+    "date": "2026-12-31",
+    "added": "2027-01-01T05:53:44Z",
+    "summary": "Dutch studio UNS has finished a 230-metre pedestrian bridge in Baku's White City district. Its wide deck has benches and viewpoints so people stay rather than just cross.",
+    "terms": [
+      [
+        "cable-stayed",
+        "a bridge held up by cables running straight from tall towers"
+      ],
+      [
+        "pylon",
+        "a tall tower that supports a bridge or cables"
+      ]
+    ]
+  },
+  {
+    "title": "Five playful career goals for 2027",
+    "link": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e",
+    "source": "UX Collective",
+    "date": "2026-12-31",
+    "added": "2027-01-01T05:53:44Z",
+    "summary": "Rita Kind-Envy suggests five tongue-in-cheek professional goals for UX writers to set for the new year.",
+    "terms": [
+      [
+        "tongue-in-cheek",
+        "said jokingly while seeming serious"
+      ],
+      [
+        "liberating",
+        "giving a feeling of freedom"
+      ]
+    ]
+  },
+  {
+    "title": "Designing for agents that act for us",
+    "link": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15",
+    "source": "UX Collective",
+    "date": "2026-12-31",
+    "added": "2027-01-01T05:53:44Z",
+    "summary": "Aurélie Radom starts a series on what designers should build when AI agents act on people's behalf without waiting for a tap or click.",
+    "terms": [
+      [
+        "agency",
+        "a person's ability to make their own choices"
+      ],
+      [
+        "autonomy",
+        "the ability to act independently"
+      ]
+    ]
+  },
+  {
+    "title": "Why a human voice matters more now",
+    "link": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d",
+    "source": "UX Collective",
+    "date": "2026-12-31",
+    "added": "2027-01-01T05:53:44Z",
+    "summary": "Dan Maccarone looks back on a year of contradictory AI predictions and argues that, as writing becomes homogenised, a distinctive human voice is increasingly valuable.",
+    "terms": [
+      [
+        "homogenised",
+        "made uniform so everything looks or sounds the same"
+      ],
+      [
+        "pundit",
+        "an expert who gives opinions in the media"
+      ]
+    ]
+  },
+  {
     "title": "Stepwell-inspired revamp of a London home",
     "link": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
     "source": "Dezeen",
@@ -950,132 +1076,6 @@
       [
         "risk-averse",
         "preferring to avoid danger or blame"
-      ]
-    ]
-  },
-  {
-    "title": "How apps lose loyal streak users",
-    "link": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "A UX essay, picked by Sidebar, on how streak features can end up driving away an app's most loyal users.",
-    "terms": [
-      [
-        "streak",
-        "a run of consecutive days doing something"
-      ],
-      [
-        "churn",
-        "when users stop using a product"
-      ]
-    ]
-  },
-  {
-    "title": "Does accessibility cut the cost of AI?",
-    "link": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "Accessibility expert Karl Groves asks whether accessible design can reduce the cost of running AI.",
-    "terms": [
-      [
-        "accessible design",
-        "design that people with disabilities can use"
-      ],
-      [
-        "overhead",
-        "ongoing costs of running something"
-      ]
-    ]
-  },
-  {
-    "title": "NN/g's most popular UX articles of 2026",
-    "link": "https://www.nngroup.com/articles/top-articles-2026/",
-    "source": "Nielsen Norman Group",
-    "date": "2026-12-18",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "Nielsen Norman Group rounds up the ten most-read UX articles it published in 2026, plus five older pieces that found a big audience this year.",
-    "terms": [
-      [
-        "roundup",
-        "a summary collecting several items in one place"
-      ],
-      [
-        "readership",
-        "the people who read a publication"
-      ]
-    ]
-  },
-  {
-    "title": "Dezeen Showroom's top products of 2026",
-    "link": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
-    "source": "Dezeen",
-    "date": "2026-12-18",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "Dezeen lists the ten most popular products featured on its Dezeen Showroom platform this year.",
-    "terms": [
-      [
-        "showroom",
-        "a space where products are displayed for buyers"
-      ],
-      [
-        "year in review",
-        "a look back at the highlights of a year"
-      ]
-    ]
-  },
-  {
-    "title": "Why AI can't replace real user research",
-    "link": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-12-18T05:58:16Z",
-    "summary": "Dan Maccarone argues that AI synthetic users and interview bots mostly echo a team's assumptions, so open-ended discovery still needs human researchers.",
-    "terms": [
-      [
-        "synthetic user",
-        "an AI-simulated person used in place of a real participant"
-      ],
-      [
-        "discovery",
-        "early research to understand what people actually need"
-      ]
-    ]
-  },
-  {
-    "title": "The most interesting question right now",
-    "link": "https://michaelrbock.com/most/",
-    "source": "Sidebar",
-    "date": "",
-    "added": "2026-12-18T05:58:16Z",
-    "summary": "A Sidebar pick titled 'The most interesting question in the world right now'.",
-    "terms": [
-      [
-        "curated",
-        "selected and organised by an expert"
-      ],
-      [
-        "compelling",
-        "very interesting and hard to ignore"
-      ]
-    ]
-  },
-  {
-    "title": "Using UX work as context for AI",
-    "link": "https://www.nngroup.com/videos/ux-context-design/",
-    "source": "Nielsen Norman Group",
-    "date": "2026-12-17",
-    "added": "2026-12-24T05:58:00Z",
-    "summary": "This NN/g video argues that as AI generates more designs, research and design outputs should become context that steers those tools. It introduces the idea of UX context design and a proposed ux.md file.",
-    "terms": [
-      [
-        "context",
-        "background information that helps someone, or a tool, understand a situation"
-      ],
-      [
-        "steer",
-        "to guide something in a particular direction"
       ]
     ]
   }
