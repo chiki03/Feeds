@@ -1,5 +1,77 @@
 [
   {
+    "title": "CrazyGames gets a bold rebrand",
+    "link": "https://www.creativereview.co.uk/article/crazygames-stakes-its-claim-in-the-web-rush-with-bold-rebrand/4kj156j8rkmmc1ycrhvc7tbbcy",
+    "source": "Creative Review",
+    "date": "",
+    "summary": "Agency DixonBaxi has rebranded the browser gaming platform CrazyGames, positioning it as a top destination for a growing global player base.",
+    "terms": [
+      [
+        "rebrand",
+        "a change to a company's name, logo or visual identity"
+      ],
+      [
+        "positioning",
+        "how a brand wants people to see it compared with rivals"
+      ]
+    ],
+    "added": "2027-01-02T05:58:37Z"
+  },
+  {
+    "title": "NN/g's UX quiz on 2026",
+    "link": "https://www.nngroup.com/articles/ux-quiz/",
+    "source": "Nielsen Norman Group",
+    "date": "2027-01-01",
+    "summary": "A quiz that tests your usability knowledge using questions drawn from the group's articles published over the past year.",
+    "terms": [
+      [
+        "usability",
+        "how easy and pleasant something is to use"
+      ],
+      [
+        "year in review",
+        "a look back at the main events or work of the past year"
+      ]
+    ],
+    "added": "2027-01-02T05:58:37Z"
+  },
+  {
+    "title": "Will convenience beat authenticity in design?",
+    "link": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3",
+    "source": "UX Collective",
+    "date": "2027-01-01",
+    "summary": "Using the shift from real to artificial Christmas trees as a metaphor, the author argues that convenience often wins over authenticity. He suggests AI-generated design may follow the same path, since many consumers cannot tell AI-made ads from human-made ones.",
+    "terms": [
+      [
+        "authenticity",
+        "the quality of being real or genuine"
+      ],
+      [
+        "metaphor",
+        "a comparison that describes one thing as another to explain it"
+      ]
+    ],
+    "added": "2027-01-02T05:58:37Z"
+  },
+  {
+    "title": "Dezeen's New Year greeting with disco ball",
+    "link": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
+    "source": "Dezeen",
+    "date": "2027-01-01",
+    "summary": "Dezeen's New Year post points readers to its review of the best architecture, design and interiors of 2026. It is illustrated with a giant disco ball installed on a Miami beach during art week.",
+    "terms": [
+      [
+        "installation",
+        "an artwork built for a specific space, often large"
+      ],
+      [
+        "art week",
+        "a period of fairs, shows and events centred on art in a city"
+      ]
+    ],
+    "added": "2027-01-02T05:58:37Z"
+  },
+  {
     "title": "A designer's year with Duolingo",
     "link": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb",
     "source": "UX Collective",
@@ -124,6 +196,24 @@
         "an expert who gives opinions in the media"
       ]
     ]
+  },
+  {
+    "title": "Five qualities designers need with AI",
+    "link": "https://www.nngroup.com/videos/5-qualities-designers-need-in-age-of-ai/",
+    "source": "Nielsen Norman Group",
+    "date": "2026-12-30",
+    "summary": "A short video describing five traits, grouped under the acronym SUITS, that designers need when working alongside AI tools.",
+    "terms": [
+      [
+        "acronym",
+        "a word formed from the first letters of other words"
+      ],
+      [
+        "trait",
+        "a personal quality or characteristic"
+      ]
+    ],
+    "added": "2027-01-02T05:58:37Z"
   },
   {
     "title": "Stepwell-inspired revamp of a London home",
@@ -986,96 +1076,6 @@
       [
         "events guide",
         "a listing of upcoming shows and happenings"
-      ]
-    ]
-  },
-  {
-    "title": "Editors pick the best interiors of 2026",
-    "link": "https://www.dezeen.com/2026/12/21/best-interiors-2026-review",
-    "source": "Dezeen",
-    "date": "2026-12-21",
-    "added": "2026-12-22T05:53:27Z",
-    "summary": "Dezeen editors each choose the interior that caught their eye in 2026, from a Backrooms set for A24 to a Brazilian apartment and a New York wine bar.",
-    "terms": [
-      [
-        "interior",
-        "the inside space of a building and its design"
-      ],
-      [
-        "set design",
-        "creating the physical setting for a film or show"
-      ]
-    ]
-  },
-  {
-    "title": "Why AI still cannot really see",
-    "link": "https://mattstromawn.com/writing/ai-cant-see/",
-    "source": "Sidebar",
-    "date": "2026-12-19",
-    "added": "2026-12-26T05:53:51Z",
-    "summary": "A designer explains that AI models turn images into language-like tokens, so they can describe a picture without truly understanding spatial relationships. He says this is why AI struggles with visual work like design.",
-    "terms": [
-      [
-        "multimodal",
-        "able to handle several kinds of input, such as text and images"
-      ],
-      [
-        "spatial",
-        "relating to position and space"
-      ]
-    ]
-  },
-  {
-    "title": "Dezeen's top ten home interiors of 2026",
-    "link": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
-    "source": "Dezeen",
-    "date": "2026-12-19",
-    "added": "2026-12-23T05:53:18Z",
-    "summary": "Dezeen rounds up its ten best home interiors of the year, from Sabine Marcelis's Rotterdam loft to an old sailor's house in Spain. The picks favour purposeful choices over needless decoration.",
-    "terms": [
-      [
-        "loft",
-        "an open living space, often in a converted industrial building"
-      ],
-      [
-        "round-up",
-        "an article that gathers several examples on one theme"
-      ]
-    ]
-  },
-  {
-    "title": "US web accessibility rule explained",
-    "link": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "An explainer on the US Justice Department's ADA Title II rule for web accessibility, covering its deadlines and exceptions.",
-    "terms": [
-      [
-        "accessibility",
-        "making products usable by people with disabilities"
-      ],
-      [
-        "compliance deadline",
-        "the date by which rules must be followed"
-      ]
-    ]
-  },
-  {
-    "title": "Why the 'safe' AI choice costs more",
-    "link": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce",
-    "source": "UX Collective",
-    "date": "",
-    "added": "2026-12-19T05:57:45Z",
-    "summary": "The author argues that picking the AI tool nobody can blame you for can cost extra money and still leave a team behind.",
-    "terms": [
-      [
-        "premium",
-        "an extra amount paid above the usual price"
-      ],
-      [
-        "risk-averse",
-        "preferring to avoid danger or blame"
       ]
     ]
   }
